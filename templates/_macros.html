@@ -1,0 +1,52 @@
+{% macro meta_line(it, rel_label) -%}
+<div class="meta">
+  <span class="src">{{ it.source_short }}</span>
+  <span class="tag">{{ it.design_zh }}</span>
+  {%- if it.sample_size %}<span>N={{ it.sample_size | n }}</span>{% endif %}
+  {%- if it.title_level %}<span class="tag warn">标题级判断</span>{% endif %}
+  {%- if it.fill %}<span class="tag">次优精选</span>{% endif %}
+  {%- if it.levels %}<span class="score" title="研究设计 {{ it.levels.design }} · 样本量 {{ it.levels.scale }} · 实践含义 {{ it.levels.practice }} · {{ rel_label }} {{ it.levels.relevance }}{% if it.title_level %} · 无摘要 ×0.9{% endif %}">评分 {{ it.score }}</span>{% endif %}
+</div>
+{%- endmacro %}
+
+{% macro title_block(it) -%}
+{%- if it.title_zh -%}{{ it.title_zh }}{%- else -%}<span lang="en">{{ it.title_en }}</span>{%- endif -%}
+{%- endmacro %}
+
+{% macro summary_p(it) -%}
+{% if it.summary %}<p class="summary"{% if it.summary_lang == 'en' %} lang="en"{% endif %}>{% if it.summary_lang == 'en' %}<span class="src-note">原文摘录</span>{% endif %}{{ it.summary }}</p>{% endif %}
+{%- endmacro %}
+
+{% macro must_item(it, n, rel_label) -%}
+<li class="core" id="{{ it.anchor }}">
+  <div class="core-num">{{ "%02d" | format(n) }}</div>
+  <div>
+    {{ meta_line(it, rel_label) }}
+    <h3>{{ title_block(it) }}</h3>
+    {% if it.title_zh %}<p class="title-en" lang="en">{{ it.title_en }}</p>{% endif %}
+    {{ summary_p(it) }}
+    {% if it.takeaway %}<p class="take"{% if it.summary_lang == 'en' %} lang="en"{% endif %}><b>{% if it.summary_lang == 'en' %}作者结论{% else %}💡 一句话{% endif %}</b>{{ it.takeaway }}</p>{% endif %}
+    {% if it.rationale %}<p class="why"><b>入选依据</b>{{ it.rationale }}</p>{% endif %}
+    <div class="foot"><a class="doi" href="{{ it.url }}" target="_blank" rel="noopener">{{ it.url | replace("https://", "") }} ↗</a></div>
+  </div>
+</li>
+{%- endmacro %}
+
+{% macro glance_item(it, rel_label) -%}
+<li class="item" id="{{ it.anchor }}">
+  {{ meta_line(it, rel_label) }}
+  <p class="item-title"><a href="{{ it.url }}" target="_blank" rel="noopener">{{ title_block(it) }}</a></p>
+  {% if it.title_zh %}<p class="title-en" lang="en">{{ it.title_en }}</p>{% endif %}
+  {% if not it.title_level %}{{ summary_p(it) }}{% endif %}
+</li>
+{%- endmacro %}
+
+{% macro sub_item(it, rel_label) -%}
+<li class="item" id="{{ it.anchor }}">
+  {{ meta_line(it, rel_label) }}
+  <p class="item-title"><a href="{{ it.url }}" target="_blank" rel="noopener">{{ title_block(it) }}</a></p>
+  {% if it.title_zh %}<p class="title-en" lang="en">{{ it.title_en }}</p>{% endif %}
+  {{ summary_p(it) }}
+  {% if it.rationale %}<p class="why"><b>入选依据</b>{{ it.rationale }}</p>{% endif %}
+</li>
+{%- endmacro %}

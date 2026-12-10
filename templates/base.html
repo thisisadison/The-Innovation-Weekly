@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="{{ root_prefix }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="light">
+  <title>{% block title %}{{ site.brand }} {{ site.title_zh }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ site.subtitle_zh }}{% endblock %}">
+  <style>
+    :root {
+      --paper: #ffffff;
+      --canvas: #f7faff;
+      --ink: #1a2332;
+      --ink-2: #475874;
+      --muted: #56657f;
+      --faint: #8593aa;
+      --rule: #dbe3ef;
+      --rule-2: #c2cee2;
+      --panel: #f3f6fb;
+      --panel-2: #e8eef7;
+      --navy: #0b2253;
+      --link: #1e4fd8;
+      --amber: #b45309;
+      --amber-wash: #fffaf0;
+      --amber-line: #f3d9b1;
+      --up: #047857;
+      --down: #b91c1c;
+      --accent: #0b2253;
+      --serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "Noto Serif SC", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    [id] { scroll-margin-top: 116px; }
+    [hidden] { display: none !important; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    @media (max-width: 600px) { .wrap { padding: 0 16px; } }
+    .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; background: var(--accent); flex: none; }
+
+    /* ---- Top bar ---- */
+    .topbar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .topbar .wrap { display: flex; align-items: center; gap: 10px; height: 52px; }
+    .wordmark { display: flex; align-items: baseline; gap: 9px; color: var(--navy); font-family: var(--serif); font-weight: 700; font-size: 18px; white-space: nowrap; }
+    .wordmark:hover { text-decoration: none; }
+    .wordmark small { font-family: var(--sans); font-weight: 500; font-size: 13px; color: var(--muted); padding-left: 9px; border-left: 1px solid var(--rule-2); }
+    .topnav { margin-left: auto; display: flex; gap: 2px; }
+    .topnav a, .topnav button, .linkbtn { font: inherit; font-size: 14px; color: var(--ink-2); background: none; border: 0; padding: 6px 10px; border-radius: 4px; cursor: pointer; }
+    .topnav a:hover, .topnav button:hover { background: var(--canvas); color: var(--navy); text-decoration: none; }
+    .topnav a, .topnav button { white-space: nowrap; }
+    @media (max-width: 360px) {
+      .wordmark small { display: none; }
+      .topnav a, .topnav button { padding: 6px 7px; }
+    }
+
+    /* ---- Masthead ---- */
+    .masthead { padding: 34px 0 22px; border-bottom: 3px double var(--rule-2); margin-bottom: 26px; }
+    .kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; color: var(--accent); }
+    .kicker .zh { font-weight: 500; letter-spacing: 0.02em; color: var(--ink-2); }
+    .issue-title { font-family: var(--serif); font-weight: 700; color: var(--navy); font-size: 36px; line-height: 1.2; margin: 10px 0 8px; }
+    .issue-meta { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+    .sep { color: var(--rule-2); margin: 0 7px; }
+    .dek { margin: 8px 0 0; color: var(--muted); font-size: 14.5px; }
+    .issue-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; font-size: 14px; }
+    .issue-nav .disabled { color: var(--faint); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .btn { font: inherit; font-size: 13.5px; line-height: 1; display: inline-flex; align-items: center; padding: 9px 13px; border: 1px solid var(--rule-2); background: var(--paper); color: var(--ink); border-radius: 4px; cursor: pointer; }
+    .btn:hover { border-color: var(--navy); text-decoration: none; }
+    .btn.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .permalink { margin: 12px 0 0; font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 600px) {
+      .masthead { padding-top: 24px; }
+      .issue-title { font-size: 28px; }
+    }
+
+    /* ---- Issue body ---- */
+    .disclaimer { margin: 0 0 22px; font-size: 12.5px; color: var(--muted); }
+    .lead { margin: 0 0 34px; }
+    .label { margin: 0 0 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); }
+    .lead-text.sub-intro { margin: 10px 0 14px; font-size: 16px; line-height: 1.85; }
+    .lead-text { margin: 0; padding-left: 16px; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 18px; line-height: 1.9; color: var(--ink); }
+    @media (max-width: 600px) { .lead-text { font-size: 16.5px; } }
+
+    .sec { margin: 0 0 34px; }
+    .sec-h { display: flex; align-items: baseline; gap: 9px; margin: 0 0 4px; padding-top: 12px; border-top: 2px solid var(--ink); font-family: var(--serif); font-size: 21px; font-weight: 700; color: var(--navy); }
+    .mark { font-family: var(--sans); font-size: 15px; color: var(--accent); }
+    .count { margin-left: auto; font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--muted); white-space: nowrap; }
+    .masthead + .sec > .sec-h { border-top: 0; padding-top: 0; }
+    .sub-h { margin: 26px 0 4px; font-size: 15px; color: var(--ink-2); }
+    .sec-sub { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-bottom: 6px; font-size: 12.5px; color: var(--muted); }
+    .meta .src { font-weight: 700; color: var(--ink-2); }
+    .tag { border: 1px solid var(--rule-2); border-radius: 3px; padding: 0 6px; font-size: 11.5px; line-height: 1.7; color: var(--ink-2); white-space: nowrap; }
+    .tag.warn { border-color: var(--amber-line); color: var(--amber); background: var(--amber-wash); }
+    .meta .score { margin-left: auto; font-variant-numeric: tabular-nums; }
+
+    .core-list, .items, .briefs, .idx-list { list-style: none; margin: 0; padding: 0; }
+    .core-list { display: grid; gap: 18px; margin-top: 14px; }
+    .core { display: grid; grid-template-columns: 54px minmax(0, 1fr); padding: 20px 20px 18px 16px; border: 1px solid var(--rule-2); border-top: 4px solid var(--accent); border-radius: 0 0 6px 6px; background: var(--paper); }
+    .core-num { font-family: var(--serif); font-size: 30px; line-height: 1; font-weight: 700; color: var(--accent); padding-top: 2px; }
+    .core h3 { margin: 0; font-family: var(--serif); font-size: 19.5px; line-height: 1.45; font-weight: 700; color: var(--ink); }
+    @media (max-width: 600px) {
+      .core { grid-template-columns: minmax(0, 1fr); padding: 16px 14px 14px; }
+      .core-num { font-size: 22px; margin-bottom: 8px; }
+      .core h3 { font-size: 18px; }
+    }
+    .title-en { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; font-style: italic; color: var(--muted); }
+    .summary { margin: 12px 0 0; font-size: 15.5px; line-height: 1.85; color: var(--ink); }
+    .summary[lang="en"] { font-size: 14.5px; line-height: 1.7; color: var(--ink-2); }
+    .src-note { display: inline-block; margin-right: 6px; padding: 0 5px; border: 1px solid var(--rule-2); border-radius: 3px; font-size: 11px; line-height: 1.6; color: var(--muted); vertical-align: 1px; }
+    .take { margin: 12px 0 0; padding: 9px 12px; background: var(--amber-wash); border-left: 3px solid var(--amber); font-size: 15px; line-height: 1.75; color: var(--ink); }
+    .take[lang="en"] { font-size: 14px; color: var(--ink-2); }
+    .take b { margin-right: 8px; font-size: 12.5px; font-weight: 700; color: var(--amber); }
+    .why { margin: 10px 0 0; font-size: 13px; line-height: 1.7; color: var(--ink-2); }
+    .why b { margin-right: 6px; font-weight: 600; color: var(--muted); }
+    .foot { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+    .foot .inst { flex: 1 1 260px; }
+    .doi { font-family: var(--mono); font-size: 12px; word-break: break-all; }
+
+    .items { display: grid; gap: 10px; }
+    .item { padding: 14px 16px; border: 1px solid var(--rule); border-left: 3px solid var(--rule-2); border-radius: 0 4px 4px 0; background: var(--paper); }
+    .item:hover, .item:target { border-left-color: var(--accent); }
+    .core:target { box-shadow: 0 0 0 2px var(--accent); }
+    @media (max-width: 600px) { .item { padding: 12px 12px; } }
+    .item-title { margin: 0; font-size: 16px; line-height: 1.55; font-weight: 600; }
+    .item-title a { color: var(--ink); }
+    .item .summary { margin-top: 8px; font-size: 14.5px; line-height: 1.75; }
+    .item .summary[lang="en"] { font-size: 13.5px; }
+    .item .take { font-size: 14px; padding: 7px 10px; }
+
+    .briefs li { display: flex; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; line-height: 1.6; }
+    .briefs li:last-child { border-bottom: 0; }
+    .briefs .tag { margin-top: 2px; height: fit-content; }
+    .briefs .en { display: block; font-size: 12.5px; color: var(--muted); font-style: italic; }
+
+    /* ---- Collapsible sections ---- */
+    .folds-label { margin: 6px 0 10px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.1em; color: var(--muted); }
+    .fold { margin: 0 0 10px; border: 1px solid var(--rule-2); border-radius: 6px; background: var(--paper); overflow: hidden; }
+    .fold > summary { list-style: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .fold > summary::-webkit-details-marker { display: none; }
+    .fold > summary { display: flex; align-items: center; gap: 9px; padding: 13px 14px 13px 16px; background: var(--panel); font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--navy); }
+    .fold > summary:hover { background: var(--panel-2); }
+    .fold[open] > summary { background: var(--panel-2); border-bottom: 1px solid var(--rule-2); box-shadow: inset 4px 0 0 var(--accent); }
+    .fold > summary .count { margin-left: auto; }
+    .fold > summary .hint { font-family: var(--sans); font-size: 12.5px; font-weight: 400; color: var(--muted); }
+    .fold > summary::after { content: "+"; display: inline-flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border: 1px solid var(--rule-2); border-radius: 50%; background: var(--paper); font-family: var(--sans); font-size: 17px; font-weight: 400; line-height: 1; color: var(--ink-2); }
+    .fold[open] > summary::after { border-color: var(--accent); color: var(--accent); }
+    .fold[open] > summary::after { content: "\2212"; }
+    .fold > summary:hover::after { border-color: var(--navy); color: var(--navy); }
+    .fold-body { padding: 14px 16px 16px; }
+    .fold.quiet > summary { font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--ink-2); background: var(--paper); }
+    .fold.quiet[open] > summary { background: var(--panel); }
+    @media (max-width: 600px) { .fold > summary { padding: 12px 12px; font-size: 17px; } .fold-body { padding: 12px 12px 14px; } }
+
+    .dgroup { margin: 0 0 20px; }
+    .dgroup:last-child { margin-bottom: 4px; }
+    .dg-h { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule-2); font-size: 15px; font-weight: 700; color: var(--ink); }
+    .dg-h .de { font-size: 12.5px; font-weight: 400; color: var(--muted); }
+    .dg-h .ds { margin-left: auto; font-size: 12.5px; font-weight: 400; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .dg-h .up { color: var(--up); }
+    .dg-h .down { color: var(--down); }
+    .see-also { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+    @media (max-width: 600px) { .dg-h .de { display: none; } }
+
+    .idx-group h4 { display: flex; justify-content: space-between; gap: 10px; margin: 14px 0 4px; font-size: 13.5px; color: var(--ink-2); }
+    .idx-group h4 span { font-weight: 400; color: var(--muted); }
+    .idx-list li { padding: 6px 0; border-bottom: 1px dotted var(--rule-2); font-size: 13.5px; line-height: 1.55; }
+    .idx-list .d { margin-left: 6px; font-size: 12px; color: var(--muted); }
+    .idx-list .in { margin-left: 6px; font-size: 12px; white-space: nowrap; }
+    .notes p { margin: 0 0 10px; font-size: 13.5px; line-height: 1.8; color: var(--ink-2); }
+    .notes ol { margin: 0 0 12px; padding-left: 20px; font-size: 13px; color: var(--muted); }
+    .notes .gen { font-size: 12px; color: var(--muted); }
+
+    /* ---- Week page: sliding journal tabs ---- */
+    .week-head { margin-bottom: 0; padding-bottom: 18px; border-bottom: 0; }
+    .week-btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; padding: 8px 15px; border: 1px solid var(--navy); border-radius: 999px; background: var(--paper); color: var(--navy); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+    .week-btn:hover { background: var(--navy); color: #fff; }
+    .week-btn span { font-size: 11px; }
+    .jtabs { position: sticky; top: 52px; z-index: 15; margin: 0 -20px 26px; padding: 0 20px; background: var(--paper); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule-2); }
+    .jtabs-track { position: relative; display: flex; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .jtabs-track::-webkit-scrollbar { display: none; }
+    .jtab { flex: 1 0 auto; display: inline-flex; align-items: baseline; justify-content: center; gap: 6px; padding: 14px 14px 12px; color: var(--muted); font-size: 16px; font-weight: 600; white-space: nowrap; -webkit-tap-highlight-color: transparent; transition: color 0.2s; }
+    .jtab small { font-size: 12px; font-weight: 500; color: var(--faint); }
+    .jtab:hover { color: var(--ink); text-decoration: none; }
+    .jtab[aria-selected="true"] { color: var(--accent); }
+    .jtab[aria-selected="true"] small { color: inherit; opacity: 0.8; }
+    .jtabs-ink { position: absolute; left: 0; bottom: 0; width: 0; height: 3px; border-radius: 3px 3px 0 0; background: var(--navy); transition: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), width 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.28s; }
+    .jp-h { margin: 0 0 26px; padding-bottom: 18px; border-bottom: 3px double var(--rule-2); }
+    .jp-h .issue-meta { margin-top: 8px; }
+    .issue-nav .next { margin-left: auto; }
+    @media (max-width: 600px) {
+      .jtabs { margin: 0 -16px 22px; padding: 0 16px; }
+      .jtab { padding: 13px 10px 11px; font-size: 15px; }
+      .jtab small { font-size: 11px; }
+    }
+
+    /* ---- 选择周次 sheet ---- */
+    .wk-title { flex: 1; align-self: center; font-family: var(--serif); font-size: 19px; color: var(--navy); }
+    .wk-years { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--rule); }
+    .wk-year { font: inherit; font-family: var(--serif); font-size: 16px; font-weight: 700; padding: 5px 16px; border: 1px solid var(--rule-2); border-radius: 999px; background: var(--paper); color: var(--ink-2); cursor: pointer; }
+    .wk-year[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .wk-month { margin: 18px 0 8px; font-family: var(--serif); font-size: 16px; color: var(--navy); }
+    .wk-group { display: grid; gap: 6px; }
+    .wrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 11px 12px; border: 1px solid var(--rule); border-radius: 6px; color: var(--ink); }
+    .wrow:hover { border-color: var(--navy); background: var(--panel); text-decoration: none; }
+    .wrow b { font-family: var(--serif); font-size: 16px; color: var(--navy); }
+    .wrow .wd { font-size: 13.5px; color: var(--muted); }
+    .wrow .wnow { padding: 0 8px; border-radius: 999px; background: var(--navy); color: #fff; font-size: 12px; }
+    .wrow .wj { display: flex; gap: 10px; margin-left: auto; font-size: 12.5px; color: var(--ink-2); }
+    .wrow .wj i { display: inline-block; width: 7px; height: 7px; margin-right: 4px; border-radius: 2px; vertical-align: 1px; }
+    .wrow.cur { border-color: var(--navy); box-shadow: inset 3px 0 0 var(--navy); }
+
+    /* ---- Search ---- */
+    .search { position: fixed; inset: 0; z-index: 50; display: none; background: rgba(11, 34, 83, 0.3); }
+    .search.open { display: block; }
+    .search-panel { display: flex; flex-direction: column; max-width: 760px; height: 100%; margin: 0 auto; background: var(--paper); }
+    @media (min-width: 761px) { .search-panel { height: 84vh; margin-top: 7vh; border-radius: 6px; overflow: hidden; } }
+    .search-head { display: flex; gap: 8px; padding: 14px 16px; border-bottom: 1px solid var(--rule); }
+    .search-head input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 9px 12px; border: 1px solid var(--rule-2); border-radius: 4px; color: var(--ink); }
+    .search-head input:focus { outline: 2px solid var(--link); outline-offset: -1px; }
+    .search-count { padding: 8px 16px; font-size: 12.5px; color: var(--muted); border-bottom: 1px solid var(--rule); }
+    .search-results { flex: 1; overflow: auto; padding: 0 16px 24px; -webkit-overflow-scrolling: touch; }
+    .sr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+    .sr-t { display: block; font-size: 15px; font-weight: 600; line-height: 1.5; color: var(--ink); }
+    .sr-e { display: block; font-size: 12.5px; font-style: italic; color: var(--muted); }
+    .sr-m { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
+    .sr-m a { margin-left: 8px; }
+    .sr-empty { padding: 28px 0; text-align: center; font-size: 14px; color: var(--muted); }
+
+    .toast { position: fixed; left: 50%; bottom: 26px; z-index: 60; transform: translateX(-50%); padding: 10px 16px; border-radius: 4px; background: var(--ink); color: #fff; font-size: 13.5px; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+    .toast.show { opacity: 1; }
+
+    .colophon { margin-top: 46px; padding: 22px 0 44px; border-top: 1px solid var(--rule); font-size: 12.5px; line-height: 1.8; color: var(--muted); }
+    .colophon p { margin: 0 0 6px; }
+
+    @media print {
+      .topbar, .actions, .no-print, .search, .toast { display: none !important; }
+      body { font-size: 10.5pt; }
+      .wrap { max-width: none; padding: 0; }
+      .masthead { padding-top: 0; }
+      .core, .item, .wcard, .briefs li { break-inside: avoid; page-break-inside: avoid; }
+      .fold > summary::after { display: none; }
+      a { color: var(--ink); }
+      .doi { color: var(--link); }
+    }
+    @page { margin: 14mm 13mm; }
+  </style>
+</head>
+<body style="--accent: {{ accent | default('#0b2253') }}"{% block body_attrs %}{% endblock %}>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="wordmark" href="{{ root_prefix }}index.html">{{ site.brand }}<small>{{ site.title_zh }}</small></a>
+      <nav class="topnav" aria-label="全站">
+        <button type="button" data-open-weeks>选择周次</button>
+        <button type="button" data-open-search>检索</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="wrap colophon">
+    <p>{{ site.brand }} · {{ site.title_zh }} — 每周一期，每期的固定链接永久有效。</p>
+    <p>数据来源：OpenAlex、Crossref、Europe PMC、medRxiv。题录与摘要版权归原出版方所有，所有链接均指向 DOI 原文。</p>
+  </footer>
+
+  <div class="search" id="search" role="dialog" aria-modal="true" aria-label="检索全部周报" aria-hidden="true">
+    <div class="search-panel">
+      <div class="search-head">
+        <input type="search" id="searchInput" placeholder="关键词：robotic、肿瘤免疫、Lancet、随机对照、机构名" autocomplete="off">
+        <button type="button" class="btn" data-close-search>关闭</button>
+      </div>
+      <div class="search-count" id="searchCount">正在载入检索数据…</div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+  <div class="search" id="weeks" role="dialog" aria-modal="true" aria-label="选择周次" aria-hidden="true">
+    <div class="search-panel">
+      <div class="search-head">
+        <b class="wk-title">选择周次</b>
+        <button type="button" class="btn" data-close-weeks>关闭</button>
+      </div>
+      <div class="wk-years" id="weeksYears" role="group" aria-label="年份"></div>
+      <div class="search-results" id="weeksList"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+  (function () {
+    var ROOT = document.documentElement.getAttribute("data-root") || "./";
+
+    /* Sister-journal tabs: slide between the journals published this week. #surgery selects a tab;
+       on the home page the reader's last choice is remembered. */
+    var body = document.body;
+    var track = document.querySelector(".jtabs-track");
+    var ink = document.querySelector(".jtabs-ink");
+    var jtabs = document.querySelectorAll(".jtab[data-j]");
+    var jpanels = document.querySelectorAll(".jpanel[data-j]");
+    var currentJ = null;
+    var PREF = "innovation-weekly-journal";
+
+    function hasJournal(j) {
+      for (var i = 0; i < jpanels.length; i++) if (jpanels[i].getAttribute("data-j") === j) return true;
+      return false;
+    }
+    function moveInk() {
+      if (!ink) return;
+      var sel = track.querySelector('.jtab[aria-selected="true"]');
+      if (!sel) return;
+      ink.style.width = sel.offsetWidth + "px";
+      ink.style.transform = "translateX(" + sel.offsetLeft + "px)";
+      ink.style.backgroundColor = getComputedStyle(sel).color;
+      var l = sel.offsetLeft, r = l + sel.offsetWidth;
+      if (l < track.scrollLeft || r > track.scrollLeft + track.clientWidth) track.scrollLeft = Math.max(0, l - 16);
+    }
+    function selectJournal(j, remember) {
+      if (!hasJournal(j)) return false;
+      for (var i = 0; i < jpanels.length; i++) jpanels[i].hidden = jpanels[i].getAttribute("data-j") !== j;
+      for (var t = 0; t < jtabs.length; t++) {
+        var on = jtabs[t].getAttribute("data-j") === j;
+        jtabs[t].setAttribute("aria-selected", on ? "true" : "false");
+        if (on) {
+          document.title = jtabs[t].getAttribute("data-title");
+          body.style.setProperty("--accent", jtabs[t].style.getPropertyValue("--accent"));
+        }
+      }
+      currentJ = j;
+      moveInk();
+      if (remember) { try { localStorage.setItem(PREF, j); } catch (e) {} }
+      return true;
+    }
+    function initJournal() {
+      var j = body.getAttribute("data-default");
+      if (body.hasAttribute("data-home")) {
+        try { var saved = localStorage.getItem(PREF); if (saved && hasJournal(saved)) j = saved; } catch (e) {}
+      }
+      selectJournal(j, false);
+    }
+    if (track) {
+      track.addEventListener("click", function (e) {
+        var a = e.target.closest ? e.target.closest(".jtab") : null;
+        if (!a) return;
+        e.preventDefault();
+        var j = a.getAttribute("data-j");
+        if (j === currentJ) return;
+        selectJournal(j, true);
+        if (window.history && history.replaceState) history.replaceState(null, "", "#" + j);
+        /* If the reader is deep in the previous journal, start the new one at its top */
+        var bar = document.querySelector(".jtabs");
+        var panel = document.getElementById("j-" + j);
+        var top = panel.offsetTop - 52 - bar.offsetHeight - 12;
+        if (window.pageYOffset > top) window.scrollTo(0, top);
+      });
+      window.addEventListener("resize", moveInk);
+      window.addEventListener("load", moveInk);
+    }
+
+    /* Open any collapsed section (and the journal tab) that contains the linked item */
+    function revealHash() {
+      var id = decodeURIComponent((location.hash || "").slice(1));
+      if (jpanels.length) {
+        if (id === "weeks") { if (!currentJ) initJournal(); openWeeks(); return; }
+        if (hasJournal(id)) { selectJournal(id, false); return; }
+        var target = id && document.getElementById(id);
+        var panel = target && target.closest ? target.closest(".jpanel[data-j]") : null;
+        if (panel) selectJournal(panel.getAttribute("data-j"), false);
+        else if (!currentJ) initJournal();
+      }
+      if (!id) return;
+      var el = document.getElementById(id);
+      if (!el) return;
+      for (var p = el; p; p = p.parentElement) { if (p.tagName === "DETAILS") p.open = true; }
+      setTimeout(function () { el.scrollIntoView(); }, 0);
+    }
+    window.addEventListener("hashchange", revealHash);
+
+    function toast(msg) {
+      var el = document.getElementById("toast");
+      el.textContent = msg;
+      el.className = "toast show";
+      setTimeout(function () { el.className = "toast"; }, 2400);
+    }
+
+    function legacyCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "0";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    function copyText(text, done) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+      } else {
+        done(legacyCopy(text));
+      }
+    }
+
+    /* Print / PDF: expand everything first, restore afterwards */
+    var closedForPrint = [];
+    function openAll() {
+      closedForPrint = [];
+      var ds = document.querySelectorAll("details");
+      for (var i = 0; i < ds.length; i++) { if (!ds[i].open) { closedForPrint.push(ds[i]); ds[i].open = true; } }
+    }
+    function restore() {
+      for (var i = 0; i < closedForPrint.length; i++) closedForPrint[i].open = false;
+      closedForPrint = [];
+    }
+    window.addEventListener("beforeprint", openAll);
+    window.addEventListener("afterprint", restore);
+
+    /* Search (data is loaded only when the panel is first opened) */
+    var modal = document.getElementById("search");
+    var input = document.getElementById("searchInput");
+    var box = document.getElementById("searchResults");
+    var countEl = document.getElementById("searchCount");
+    var dataState = "idle";
+
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c];
+      });
+    }
+    function loadData(cb) {
+      if (window.__INNOVATION_SEARCH__) { dataState = "ready"; cb(); return; }
+      if (dataState === "loading") return;
+      dataState = "loading";
+      var s = document.createElement("script");
+      s.src = ROOT + "search-data.js";
+      s.onload = function () { dataState = "ready"; cb(); };
+      s.onerror = function () { dataState = "idle"; countEl.textContent = "检索数据载入失败，请检查网络后重试。"; };
+      document.head.appendChild(s);
+    }
+    function render() {
+      var items = window.__INNOVATION_SEARCH__ || [];
+      var q = (input.value || "").trim().toLowerCase();
+      if (!q) {
+        countEl.textContent = "可检索 " + items.length + " 篇文章，覆盖全部子刊与往期。";
+        box.innerHTML = "";
+        return;
+      }
+      var tokens = q.split(/\s+/);
+      var hits = [];
+      for (var i = 0; i < items.length; i++) {
+        var it = items[i];
+        var hay = (it.t + " " + (it.tz || "") + " " + it.s + " " + it.jl + " " + it.jn + " " + it.wl + " " + it.w + " " +
+          it.doi + " " + (it.i || []).join(" ") + " " + (it.th || []).join(" ") + " " + (it.g || "") + " " + (it.k || "")).toLowerCase();
+        var ok = true;
+        for (var t = 0; t < tokens.length; t++) { if (hay.indexOf(tokens[t]) === -1) { ok = false; break; } }
+        if (ok) hits.push(it);
+      }
+      hits.sort(function (a, b) {
+        if (!!a.k !== !!b.k) return a.k ? -1 : 1;
+        return a.w < b.w ? 1 : a.w > b.w ? -1 : 0;
+      });
+      var shown = hits.slice(0, 60);
+      countEl.textContent = "找到 " + hits.length + " 篇" + (hits.length > 60 ? "，显示前 60 篇" : "") + "（本期收录条目优先）";
+      if (!shown.length) { box.innerHTML = '<div class="sr-empty">没有匹配的文章，换个中英文关键词试试。</div>'; return; }
+      box.innerHTML = shown.map(function (it) {
+        var page = ROOT + it.j + "/archive/" + it.w + "/index.html" + (it.a ? "#" + it.a : "");
+        var title = it.tz ? esc(it.tz) + '<span class="sr-e">' + esc(it.t) + "</span>" : esc(it.t);
+        return '<div class="sr"><a class="sr-t" href="' + page + '">' + title + "</a>" +
+          '<div class="sr-m">' + esc(it.jl) + " · " + esc(it.wl) + " · " + esc(it.s) +
+          (it.k ? " · " + esc(it.k) : "") + (it.g ? " · " + esc(it.g) : "") +
+          '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">原文 ↗</a></div></div>';
+      }).join("");
+    }
+    function openSearch() {
+      modal.className = "search open";
+      modal.setAttribute("aria-hidden", "false");
+      loadData(render);
+      setTimeout(function () { input.focus(); }, 30);
+    }
+    function closeSearch() {
+      modal.className = "search";
+      modal.setAttribute("aria-hidden", "true");
+    }
+    input.addEventListener("input", function () { if (dataState === "ready") render(); });
+    modal.addEventListener("click", function (e) { if (e.target === modal) closeSearch(); });
+    box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a.sr-t")) closeSearch(); });
+    /* 选择周次: year -> month -> week. The week list is loaded on first open. */
+    var weeksModal = document.getElementById("weeks");
+    var weeksYears = document.getElementById("weeksYears");
+    var weeksList = document.getElementById("weeksList");
+    var weeksYear = null;
+
+    function renderWeeks() {
+      var data = window.__INNOVATION_WEEKS__;
+      if (!data) return;
+      var cur = body.getAttribute("data-week");
+      var years = [];
+      for (var i = 0; i < data.weeks.length; i++) if (years.indexOf(data.weeks[i].y) === -1) years.push(data.weeks[i].y);
+      if (weeksYear === null) {
+        weeksYear = years[0];
+        for (var c = 0; c < data.weeks.length; c++) if (data.weeks[c].w === cur) weeksYear = data.weeks[c].y;
+      }
+      weeksYears.innerHTML = years.map(function (y) {
+        return '<button type="button" class="wk-year" data-year="' + y + '" aria-pressed="' + (y === weeksYear) + '">' + y + " 年</button>";
+      }).join("");
+      var html = "", month = null;
+      for (var k = 0; k < data.weeks.length; k++) {
+        var w = data.weeks[k];
+        if (w.y !== weeksYear) continue;
+        if (w.m !== month) {
+          if (month !== null) html += "</div>";
+          month = w.m;
+          html += '<h3 class="wk-month">' + w.m + ' 月</h3><div class="wk-group">';
+        }
+        var j = currentJ && w.j.indexOf(currentJ) !== -1 ? currentJ : w.j[0];
+        var labels = w.j.map(function (s) {
+          var jj = data.journals[s] || {};
+          return '<span><i style="background:' + esc(jj.c) + '"></i>' + esc(jj.l) + "</span>";
+        }).join("");
+        html += '<a class="wrow' + (w.w === cur ? " cur" : "") + '" href="' + ROOT + j + "/archive/" + w.w + '/index.html">' +
+          "<b>第 " + w.n + " 周</b>" + '<span class="wd">' + esc(w.d) + "</span>" +
+          (w.w === cur ? '<span class="wnow">当前</span>' : "") + '<span class="wj">' + labels + "</span></a>";
+      }
+      if (month !== null) html += "</div>";
+      weeksList.innerHTML = html;
+      var curRow = weeksList.querySelector(".wrow.cur");
+      weeksList.scrollTop = curRow ? Math.max(0, curRow.offsetTop - weeksList.offsetTop - 90) : 0;
+    }
+    function openWeeks() {
+      weeksModal.className = "search open";
+      weeksModal.setAttribute("aria-hidden", "false");
+      if (window.__INNOVATION_WEEKS__) { renderWeeks(); return; }
+      weeksList.innerHTML = '<div class="sr-empty">正在载入周次…</div>';
+      var s = document.createElement("script");
+      s.src = ROOT + "weeks-data.js";
+      s.onload = renderWeeks;
+      s.onerror = function () { weeksList.innerHTML = '<div class="sr-empty">周次数据载入失败，请检查网络后重试。</div>'; };
+      document.head.appendChild(s);
+    }
+    function closeWeeks() {
+      if (weeksModal.className.indexOf("open") === -1) return;
+      weeksModal.className = "search";
+      weeksModal.setAttribute("aria-hidden", "true");
+      if (location.hash === "#weeks" && window.history && history.replaceState) {
+        history.replaceState(null, "", location.pathname + location.search + (currentJ ? "#" + currentJ : ""));
+      }
+    }
+    weeksModal.addEventListener("click", function (e) { if (e.target === weeksModal) closeWeeks(); });
+
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closeSearch(); closeWeeks(); } });
+
+    document.addEventListener("click", function (e) {
+      var t = e.target;
+      if (!t.closest) return;
+      var c = t.closest("[data-copy]");
+      if (c) {
+        e.preventDefault();
+        var src = document.getElementById(c.getAttribute("data-copy"));
+        if (src) copyText(src.value, function (ok) { toast(ok ? "已复制，可直接粘贴到微信" : "复制失败，请长按页面文字手动复制"); });
+        return;
+      }
+      if (t.closest("[data-print]")) { openAll(); window.print(); return; }
+      if (t.closest("[data-open-search]")) { e.preventDefault(); openSearch(); return; }
+      if (t.closest("[data-close-search]")) { closeSearch(); return; }
+      if (t.closest("[data-open-weeks]")) { e.preventDefault(); closeSearch(); openWeeks(); return; }
+      if (t.closest("[data-close-weeks]")) { closeWeeks(); return; }
+      var yb = t.closest(".wk-year");
+      if (yb) { weeksYear = +yb.getAttribute("data-year"); renderWeeks(); return; }
+    });
+
+    revealHash();
+  })();
+  </script>
+</body>
+</html>

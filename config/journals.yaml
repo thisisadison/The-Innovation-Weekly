@@ -1,0 +1,249 @@
+site:
+  brand: "The Innovation"
+  title_zh: "顶刊周报"
+  subtitle_zh: "每周从顶级期刊里挑出真正值得读的研究，附数据与一句话判断"
+  subtitle_en: "Weekly Briefing"
+  # GitHub repo that serves the site (python -m pipeline.publish_pages), e.g. "git@github.com:owner/innovation-weekly.git".
+  pages_repo: "https://github.com/thisisadison/The-Innovation-Weekly.git"
+  # Public address of the site, used for the link at the end of the WeChat text.
+  # Leave empty to use the GitHub Pages address of pages_repo; set it if the site moves to its own domain.
+  base_url: ""
+
+# ---------------------------------------------------------------------------
+# Editorial standard, from the editor's surgery-journal-tracker skill v1.0 (2026-12).
+# Every section follows it; only the journals and the relevance wording differ.
+# ---------------------------------------------------------------------------
+selection:
+  must_read_max: 5          # ★ 本周必读
+  must_read_score: 78       # 必读线
+  must_read_fill_score: 65  # 达线不足 5 篇时，可补入 ≥ 此分的次优研究（在筛选口径中注明）
+  glance_max: 10            # ● 值得速览
+  glance_score: 52
+  express_max: 10           # ▲ 速递：skill 未设硬顶；此处设上限以保持篇幅
+  sub_per_journal: 3        # 亚专科刊每刊最多收录（论文 + 新闻合计）
+  sub_rss_max: 12           # 亚专科刊每刊 RSS 新闻最多保留
+  rejected_preview: 6       # 微信文本里列出的落选标题数（网页上列全部）
+  title_level_factor: 0.9   # 无摘要条目：总分 × 0.9，最高只进 ●
+
+# Article-type weights + journal weights give the deterministic score, used only to break ties.
+type_weights:
+  "randomized controlled trial": 100
+  "clinical trial": 90
+  "guideline": 95
+  "practice guideline": 95
+  "meta-analysis": 85
+  "systematic review": 80
+  "review": 50
+  "multicenter study": 75
+  "observational study": 60
+  "comparative study": 65
+  "editorial": 40
+  "comment": 35
+  "letter": 20
+  "news": 30
+  "case reports": 10
+  _default: 45
+
+# Pubtypes for which no design is inferred from the text (a comment on an RCT is not an RCT).
+inference_block_pubtypes: ["editorial", "comment", "letter", "news", "case reports"]
+
+journals:
+  - slug: medicine
+    name: "The Innovation Medicine"
+    short_code: "TIME"
+    zh_title: "医学顶刊周报"
+    label_zh: "医学"
+    subtitle: "聚焦全球顶级医学与转化研究进展、临床试验突破与公共卫生趋势"
+    accent: "#1e4fd8"
+    accent_soft: "#eff5ff"
+    relevance_label: "临床相关性"
+    relevance_levels:
+      25: "直接影响临床诊疗决策（用药、诊断、筛查或治疗流程）"
+      18: "涉及重要疾病的诊治、预防或公共卫生"
+      12: "医学研究方法学、医疗质量、卫生政策与学科建设"
+      6: "仅边缘相关（如纯机制研究、非临床话题）"
+    # tier A = every article of the journal; B = only articles matching filter.pubmed_query; S = subspecialty group
+    sources:
+      - { name: "New England Journal of Medicine", short: "NEJM", ta: "N Engl J Med", tier: A, weight: 15 }
+      - { name: "The Lancet", short: "Lancet", ta: "Lancet", tier: A, weight: 15 }
+      - { name: "JAMA", short: "JAMA", ta: "JAMA", tier: A, weight: 10 }
+      - { name: "BMJ", short: "BMJ", ta: "BMJ", tier: A, weight: 15 }
+      - { name: "Nature Medicine", short: "Nat Med", ta: "Nat Med", tier: A, weight: 10 }
+      - { name: "Science Translational Medicine", short: "Sci Transl Med", ta: "Sci Transl Med", tier: A, weight: 8 }
+      - { name: "Cell Reports Medicine", short: "Cell Rep Med", ta: "Cell Rep Med", tier: A, weight: 5 }
+    # Keyword lists: only used to judge relevance when the AI scorer is unavailable
+    themes:
+      - id: "clinical_trials"
+        name_zh: "临床试验与循证医学"
+        name_en: "Clinical Trials & Evidence"
+        color: "#1e4fd8"
+        keywords: ["randomized", "phase 3", "phase 2", "placebo", "clinical trial", "multicenter", "efficacy", "safety", "cohort", "mortality", "primary endpoint"]
+      - id: "ai_digital_health"
+        name_zh: "医学人工智能与数字健康"
+        name_en: "Medical AI & Digital Health"
+        color: "#7c3aed"
+        keywords: ["artificial intelligence", "machine learning", "deep learning", "foundation model", "large language model", "llm", "digital health", "wearable", "predictive model", "algorithm"]
+      - id: "immunology_infectious"
+        name_zh: "免疫与感染性疾病"
+        name_en: "Immunology & Infectious Disease"
+        color: "#0f766e"
+        keywords: ["vaccine", "virus", "viral", "infection", "infectious", "antibiotic", "antimicrobial", "immune", "autoimmune", "sepsis", "tuberculosis", "hiv", "influenza", "covid", "mpox"]
+      - id: "cardio_metabolic"
+        name_zh: "心血管与代谢疾病"
+        name_en: "Cardiometabolic Medicine"
+        color: "#ea580c"
+        keywords: ["cardiovascular", "heart failure", "hypertension", "stroke", "coronary", "atrial fibrillation", "diabetes", "obesity", "glp-1", "semaglutide", "tirzepatide", "metabolic", "lipid"]
+      - id: "genomics_precision"
+        name_zh: "基因组与精准医学"
+        name_en: "Genomics & Precision Medicine"
+        color: "#0891b2"
+        keywords: ["genome", "genomic", "genetic", "crispr", "gene therapy", "multi-omics", "single-cell", "transcriptom", "biomarker", "proteom", "rare disease"]
+      - id: "neuro_psychiatry"
+        name_zh: "神经科学与精神健康"
+        name_en: "Neuro & Psychiatry"
+        color: "#4f46e5"
+        keywords: ["alzheimer", "parkinson", "dementia", "neurodegenerat", "brain", "depression", "psychiatric", "schizophrenia", "epilepsy", "neurolog"]
+      - id: "public_health"
+        name_zh: "公共卫生与流行病学"
+        name_en: "Public Health & Epidemiology"
+        color: "#65a30d"
+        keywords: ["epidemiolog", "public health", "global burden", "surveillance", "health policy", "screening", "disparity", "air pollution", "climate", "maternal", "pediatric"]
+      - id: "translational_therapeutics"
+        name_zh: "转化治疗与新药机制"
+        name_en: "Translational Therapeutics"
+        color: "#be123c"
+        keywords: ["therapeutic", "monoclonal antibody", "small molecule", "drug delivery", "nanoparticle", "preclinical", "organoid", "regenerative", "stem cell", "fibrosis"]
+  - slug: surgery
+    name: "The Innovation Surgery"
+    short_code: "TIS"
+    zh_title: "外科顶刊周报"
+    label_zh: "外科"
+    subtitle: "11 本综合与外科顶刊 + 6 本亚专科顶刊，每周精选外科相关研究"
+    accent: "#0f766e"
+    accent_soft: "#f0fdfa"
+    relevance_label: "外科相关性"
+    relevance_levels:
+      25: "直接涉及术式、围手术期管理、手术团队流程"
+      18: "涉及外科病种的诊治（肿瘤、创伤、移植等）"
+      12: "外科研究方法学、质量改进、学科建设"
+      6: "仅边缘相关（如非外科科室的操作）"
+    filter:
+      # Applied to tier B journals (PubMed syntax), exactly as in the editor's skill
+      pubmed_query: '("surgical procedures, operative"[mh] OR surger*[tiab] OR surgical[tiab] OR perioperative[tiab] OR postoperative[tiab] OR intraoperative[tiab] OR resection[tiab] OR transplantation[tiab] OR "minimally invasive"[tiab] OR "robotic surgery"[tiab] OR laparoscop*[tiab] OR anastomosis[tiab] OR "operating room"[tiab] OR "global surgery"[tiab])'
+      rss_keywords: [surgery, surgical, operation, perioperative, postoperative, transplant, resection, operating room]
+    sources:
+      - { name: "New England Journal of Medicine", short: "NEJM", ta: "N Engl J Med", tier: B, weight: 15, rss: "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss" }
+      - { name: "The Lancet", short: "Lancet", ta: "Lancet", tier: B, weight: 15, rss: "https://www.thelancet.com/rssfeed/lancet_current.xml" }
+      - { name: "JAMA", short: "JAMA", ta: "JAMA", tier: B, weight: 10, rss: "https://jamanetwork.com/rss/site_3/67.xml" }
+      - { name: "BMJ", short: "BMJ", ta: "BMJ", tier: B, weight: 15 }  # skill's RSS address now returns 404
+      - { name: "Nature", short: "Nature", ta: "Nature", tier: B, weight: 10, rss: "https://feeds.nature.com/nature/rss/current" }
+      - { name: "Science", short: "Science", ta: "Science", tier: B, weight: 10, rss: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science" }
+      - { name: "Cell", short: "Cell", ta: "Cell", tier: B, weight: 10, rss: "https://www.cell.com/cell/current.rss" }
+      - { name: "Nature Medicine", short: "Nat Med", ta: "Nat Med", tier: B, weight: 10, rss: "https://feeds.nature.com/nm/rss/current" }
+      - { name: "JAMA Surgery", short: "JAMA Surg", ta: "JAMA Surg", tier: A, weight: 10, rss: "https://jamanetwork.com/rss/site_20/76.xml" }
+      - { name: "Annals of Surgery", short: "Ann Surg", ta: "Ann Surg", tier: A, weight: 10 }  # LWW blocks RSS
+      - { name: "British Journal of Surgery", short: "BJS", ta: "Br J Surg", tier: B, weight: 0, rss: "https://bjssjournals.onlinelibrary.wiley.com/feed/13652168/most-recent" }
+      # tier S: subspecialty journals, grouped per journal, never compete for ★/●
+      - { name: "Endoscopy", short: "Endoscopy", ta: "Endoscopy", tier: S, specialty: "消化内镜" }
+      - { name: "Gastrointestinal Endoscopy", short: "GIE", ta: "Gastrointest Endosc", tier: S, specialty: "消化内镜" }
+      - { name: "Neurosurgery", short: "Neurosurgery", ta: "Neurosurgery", tier: S, specialty: "神经外科" }
+      - { name: "Journal of Neurosurgery", short: "J Neurosurg", ta: "J Neurosurg", tier: S, specialty: "神经外科" }
+      - { name: "JTCVS", short: "JTCVS", ta: "J Thorac Cardiovasc Surg", tier: S, specialty: "胸外科" }
+      - { name: "Ophthalmology", short: "Ophthalmology", ta: "Ophthalmology", tier: S, specialty: "眼科" }
+    # Keyword lists: only used to judge relevance when the AI scorer is unavailable
+    themes:
+      - id: "robotic_mis"
+        name_zh: "机器人与微创外科"
+        name_en: "Robotic & Minimally Invasive"
+        color: "#0f766e"
+        keywords: ["robotic", "robot-assisted", "laparoscop", "minimally invasive", "endoscop", "thoracoscop", "vats", "single-port", "arthroscop"]
+      - id: "surgical_oncology"
+        name_zh: "肿瘤外科与综合治疗"
+        name_en: "Surgical Oncology"
+        color: "#be123c"
+        keywords: ["resection", "lymphadenectomy", "neoadjuvant", "adjuvant", "mastectomy", "breast cancer", "melanoma", "sarcoma", "margin", "oncologic", "recurrence", "survival"]
+      - id: "gi_hepatobiliary"
+        name_zh: "胃肠与肝胆胰外科"
+        name_en: "GI & Hepatobiliary Surgery"
+        color: "#1e4fd8"
+        keywords: ["hepatectomy", "pancreatic", "pancreatoduodenectomy", "colorectal", "gastrectomy", "bariatric", "esophageal", "biliary", "liver", "anastomosis", "hernia", "cholecystectomy"]
+      - id: "perioperative_outcomes"
+        name_zh: "围术期管理与手术安全"
+        name_en: "Perioperative Outcomes & Safety"
+        color: "#ea580c"
+        keywords: ["perioperative", "postoperative", "complication", "readmission", "enhanced recovery", "eras", "anesthesia", "bleeding", "transfusion", "surgical site infection", "frailty"]
+      - id: "transplant_vascular"
+        name_zh: "器官移植与血管外科"
+        name_en: "Transplant & Vascular Surgery"
+        color: "#7c3aed"
+        keywords: ["transplant", "allograft", "donor", "ischemia", "perfusion", "vascular", "aortic", "aneurysm", "bypass", "endovascular", "cardiac surgery", "valve"]
+      - id: "ai_navigation"
+        name_zh: "术中导航与外科人工智能"
+        name_en: "Intraoperative AI & Navigation"
+        color: "#0891b2"
+        keywords: ["artificial intelligence", "machine learning", "deep learning", "computer vision", "navigation", "augmented reality", "fluorescence", "icg", "indocyanine green", "3d reconstruction", "imaging"]
+      - id: "trauma_acute"
+        name_zh: "创伤与急症外科"
+        name_en: "Trauma & Acute Care Surgery"
+        color: "#65a30d"
+        keywords: ["trauma", "emergency surgery", "acute care", "appendicitis", "hemorrhage", "fracture", "orthopedic", "spine", "burn", "wound"]
+  - slug: oncology
+    name: "The Innovation Oncology"
+    short_code: "TIO"
+    zh_title: "肿瘤顶刊周报"
+    label_zh: "肿瘤"
+    subtitle: "聚焦肿瘤免疫治疗、靶向耐药机制、微环境代谢与早筛临床试验"
+    accent: "#7c3aed"
+    accent_soft: "#f5f3ff"
+    relevance_label: "肿瘤临床相关性"
+    relevance_levels:
+      25: "直接涉及肿瘤治疗方案、用药或诊疗流程"
+      18: "涉及肿瘤筛查、诊断、预后或转化研究"
+      12: "肿瘤研究方法学、质量改进、学科建设"
+      6: "仅边缘相关（如与临床距离较远的机制研究）"
+    sources:
+      - { name: "Cancer Cell", short: "Cancer Cell", ta: "Cancer Cell", tier: A, weight: 15 }
+      - { name: "Nature Cancer", short: "Nat Cancer", ta: "Nat Cancer", tier: A, weight: 15 }
+      - { name: "Cancer Discovery", short: "Cancer Discov", ta: "Cancer Discov", tier: A, weight: 15 }
+      - { name: "Journal of Clinical Oncology", short: "JCO", ta: "J Clin Oncol", tier: A, weight: 12 }
+      - { name: "The Lancet Oncology", short: "Lancet Oncol", ta: "Lancet Oncol", tier: A, weight: 15 }
+      - { name: "Annals of Oncology", short: "Ann Oncol", ta: "Ann Oncol", tier: A, weight: 12 }
+      - { name: "JAMA Oncology", short: "JAMA Oncol", ta: "JAMA Oncol", tier: A, weight: 12 }
+      - { name: "Molecular Cancer", short: "Mol Cancer", ta: "Mol Cancer", tier: A, weight: 6 }
+    # Keyword lists: only used to judge relevance when the AI scorer is unavailable
+    themes:
+      - id: "immunotherapy"
+        name_zh: "肿瘤免疫与细胞治疗"
+        name_en: "Immunotherapy & Cell Therapy"
+        color: "#7c3aed"
+        keywords: ["immunotherapy", "checkpoint", "pd-1", "pd-l1", "car-t", "car t", "tcr", "t cell", "nk cell", "bispecific", "tumor vaccine", "neoantigen"]
+      - id: "targeted_therapy"
+        name_zh: "靶向治疗与耐药机制"
+        name_en: "Targeted Therapy & Resistance"
+        color: "#1e4fd8"
+        keywords: ["targeted therapy", "inhibitor", "resistance", "adc", "antibody-drug conjugate", "egfr", "kras", "braf", "alk", "parp", "kinase", "protac"]
+      - id: "tme_metabolism"
+        name_zh: "肿瘤微环境与代谢调控"
+        name_en: "Tumor Microenvironment & Metabolism"
+        color: "#0f766e"
+        keywords: ["microenvironment", "stroma", "fibroblast", "macrophage", "metabolism", "metabolic", "lactate", "ferroptosis", "hypoxia", "angiogenesis", "microbiome"]
+      - id: "liquid_biopsy"
+        name_zh: "液体活检与肿瘤早筛"
+        name_en: "Liquid Biopsy & Early Detection"
+        color: "#0891b2"
+        keywords: ["liquid biopsy", "ctdna", "circulating tumor", "early detection", "screening", "mrd", "minimal residual", "biomarker", "exosome", "methylation"]
+      - id: "clinical_oncology"
+        name_zh: "肿瘤临床试验与规范"
+        name_en: "Clinical Oncology Trials"
+        color: "#ea580c"
+        keywords: ["phase 3", "phase 2", "randomized", "progression-free", "overall survival", "chemotherapy", "radiotherapy", "palliative", "toxicity", "multicenter"]
+      - id: "cancer_genomics"
+        name_zh: "肿瘤基因组与表观遗传"
+        name_en: "Cancer Genomics & Epigenetics"
+        color: "#4f46e5"
+        keywords: ["mutation", "genomic", "epigenetic", "single-cell", "spatial transcriptom", "clonal", "chromatin", "rna", "non-coding", "circrna"]
+      - id: "solid_tumors"
+        name_zh: "实体瘤与血液肿瘤转化"
+        name_en: "Solid & Hematologic Malignancies"
+        color: "#be123c"
+        keywords: ["lung cancer", "nsclc", "breast cancer", "hepatocellular", "gastric", "colorectal", "pancreatic", "glioblastoma", "leukemia", "lymphoma", "myeloma", "metastasis"]

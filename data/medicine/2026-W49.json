@@ -1,0 +1,1749 @@
+{
+  "schema": 3,
+  "journal": {
+    "slug": "medicine",
+    "name": "The Innovation Medicine",
+    "short_code": "TIME",
+    "label_zh": "医学",
+    "zh_title": "医学顶刊周报",
+    "subtitle": "聚焦全球顶级医学与转化研究进展、临床试验突破与公共卫生趋势",
+    "accent": "#1e4fd8",
+    "accent_soft": "#eff5ff",
+    "relevance_label": "临床相关性"
+  },
+  "week_id": "2026-W49",
+  "week_label": "2026 年第 49 周",
+  "date_short": "11.30–12.6",
+  "date_range": "2026-11-30 ~ 2026-12-06",
+  "generated_at": "2026-12-10T07:14:07.063892+00:00",
+  "synthesizer_mode": "partial",
+  "llm_stats": {
+    "screen_cached": 166,
+    "copy_cached": 23,
+    "copy_retried": 1,
+    "copy_failed": 2
+  },
+  "disclaimer": "摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。",
+  "must_read": [
+    {
+      "id": "43123667",
+      "anchor": "medicine-m1",
+      "kind": "must",
+      "pmid": "43123667",
+      "doi": "10.1001/jama.2026.25893",
+      "url": "https://doi.org/10.1001/jama.2026.25893",
+      "title_en": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.",
+      "title_zh": "9–10 岁 vs 11–12 岁启动 HPV 疫苗接种：整群随机临床试验",
+      "source_name": "JAMA",
+      "source_short": "JAMA",
+      "specialty": "",
+      "pub_date": "2026-12-02",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 62246,
+      "n_label": "6.2 万",
+      "score": 100,
+      "levels": {
+        "design": 30,
+        "scale": 20,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "美国加州与科罗拉多州 31 家儿科诊所整群随机试验，纳入 62 246 例患者，比较 9–10 岁与 11–12 岁启动 HPV 疫苗接种的策略。9–10 岁组完成两剂系列的中位年龄更早（12.2 岁 vs 13.3 岁，差值 -1.1 岁，95% CI -1.9 至 -0.3；校正 HR 2.37，95% CI 1.94–2.89），13 岁前完成率 61.7% vs 45.1%（差值 16.5%，95% CI 4.1%–29.2%",
+      "summary_lang": "zh",
+      "takeaway": "提前到 9–10 岁启动，13 岁前完成两剂的比例高出约 16 个百分点。",
+      "rationale": "整群 RCT，n=62 246，完成年龄更早、13 岁前完成率更高 → 支持优先 9–10 岁接种",
+      "authors": "Allison Kempe 等",
+      "generated": true
+    },
+    {
+      "id": "43112877",
+      "anchor": "medicine-m2",
+      "kind": "must",
+      "pmid": "43112877",
+      "doi": "10.1016/s0140-6736(26)01728-9",
+      "url": "https://doi.org/10.1016/s0140-6736(26)01728-9",
+      "title_en": "Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial.",
+      "title_zh": "瑞典 ScreenTrustMRI：AI 识别高风险女性后补充 MRI 乳腺癌筛查的随机对照试验",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-11-30",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 1315,
+      "n_label": "1,315",
+      "score": 96,
+      "levels": {
+        "design": 30,
+        "scale": 16,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "瑞典卡罗林斯卡大学医院的实用性随机对照试验，对 59 810 例 40–74 岁乳腺筛查阴性女性行 AI 风险分层，高危者 1315 例入组，随机分入补充 MRI（663 例）或不加 MRI（652 例）。27 个月内早期检出失败（间期癌、>15 mm 浸润癌或淋巴结阳性）为 4.8 vs 26.1/1000 女性，绝对风险差 -21.3/1000（95% CI -34.9 至 -7.7；p=0.0021）。",
+      "summary_lang": "zh",
+      "takeaway": "AI 筛出的高危女性加做 MRI，早期检出失败明显减少。",
+      "rationale": "RCT，n=1315，早期检出失败 4.8 vs 26.1/1000 → 支持 AI 指导的 MRI 补充筛查",
+      "authors": "Mattie Salim 等",
+      "generated": true
+    },
+    {
+      "id": "43111415",
+      "anchor": "medicine-m3",
+      "kind": "must",
+      "pmid": "43111415",
+      "doi": "10.1056/nejmoa2608669",
+      "url": "https://doi.org/10.1056/nejmoa2608669",
+      "title_en": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.",
+      "title_zh": "Giredestrant 治疗 ER 阳性、HER2 阴性早期乳腺癌",
+      "source_name": "New England Journal of Medicine",
+      "source_short": "NEJM",
+      "specialty": "",
+      "pub_date": "2026-11-25",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 4170,
+      "n_label": "4,170",
+      "score": 96,
+      "levels": {
+        "design": 30,
+        "scale": 16,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "3 期开放标签随机试验纳入 ER 阳性、HER2 阴性早期乳腺癌患者，giredestrant 组 2084 例、标准内分泌治疗组 2086 例。中位随访 32.3 个月，侵袭性疾病复发或死亡 6.7% vs 9.4%（分层 HR 0.70，95% CI 0.57–0.87；P=0.001）。总生存首次中期分析死亡 2.7% vs 3.4%（HR 0.79，95% CI 0.56–1.12）；任何级别不良事件 94.9% vs 94.4%。",
+      "summary_lang": "zh",
+      "takeaway": "口服 SERD 在早期乳腺癌辅助治疗中头对头优于标准内分泌治疗。",
+      "rationale": "3 期 RCT，n=4170，iDFS HR 0.70 → 支持 giredestrant 作为辅助内分泌新选择",
+      "authors": "Charles E Geyer 等",
+      "generated": true
+    },
+    {
+      "id": "43112882",
+      "anchor": "medicine-m4",
+      "kind": "must",
+      "pmid": "43112882",
+      "doi": "10.1016/s0140-6736(26)02036-2",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02036-2",
+      "title_en": "Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.",
+      "title_zh": "中重度活动性溃疡性结肠炎的治疗目标（VERDICT）：4 期随机对照试验",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-11-30",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 672,
+      "n_label": "672",
+      "score": 92,
+      "levels": {
+        "design": 30,
+        "scale": 12,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "10 国多中心 4 期 RCT，672 例中重度活动性溃疡性结肠炎患者按 2:3:5 随机分为症状缓解、症状+内镜缓解、症状+内镜+组织学缓解三组治疗目标，以维得利珠单抗为基础方案。48 周达标者 400 例，达标后至溃疡性结肠炎相关并发症时间组 3 长于组 1（HR 0.33，95% CI 0.17–0.67；p=0.0014）；严重不良事件 78/665（12%），各组相近。",
+      "summary_lang": "zh",
+      "takeaway": "把组织学缓解也纳入治疗目标，与并发症风险下降相关。",
+      "rationale": "4 期 RCT，n=672，组织学达标组并发症 HR 0.33 → 支持更严格治疗目标",
+      "authors": "Vipul Jairath 等",
+      "generated": true
+    },
+    {
+      "id": "43112883",
+      "anchor": "medicine-m5",
+      "kind": "must",
+      "pmid": "43112883",
+      "doi": "10.1016/s0140-6736(26)02194-x",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02194-x",
+      "title_en": "Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial.",
+      "title_zh": "中国复发小细胞肺癌：risvutatug rezetecan 对比拓扑替康（ARTEMIS-008）3 期随机对照试验",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-11-30",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 461,
+      "n_label": "461",
+      "score": 92,
+      "levels": {
+        "design": 30,
+        "scale": 12,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "中国 57 家医院开放标签 3 期 RCT，461 例一线铂类治疗后进展或复发的 SCLC 患者 1:1 随机接受 risvutatug rezetecan（B7-H3 抗体偶联药物）或拓扑替康。预设中期分析中位随访 12.2 个月，中位总生存 18.5 个月 vs 10.3 个月（HR 0.46，95% CI 0.35–0.62；p<0.0001）；≥3 级治疗相关不良事件 61% vs 78%，间质性肺病事件 12% vs 2%。",
+      "summary_lang": "zh",
+      "takeaway": "复发 SCLC 中位总生存延长约 8 个月，间质性肺病需留意。",
+      "rationale": "3 期 RCT，n=461，OS 18.5 vs 10.3 个月 → 复发 SCLC 新增治疗选择",
+      "authors": "Linlin Wang 等",
+      "generated": true
+    }
+  ],
+  "must_read_reached": 5,
+  "glance": [
+    {
+      "id": "43132082",
+      "anchor": "medicine-g1",
+      "kind": "glance",
+      "pmid": "43132082",
+      "doi": "10.1016/s0140-6736(26)01764-2",
+      "url": "https://doi.org/10.1016/s0140-6736(26)01764-2",
+      "title_en": "Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial.",
+      "title_zh": "围术期氯胺酮预防慢性术后疼痛：多中心随机对照试验",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-12-03",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 4884,
+      "n_label": "4,884",
+      "score": 92,
+      "levels": {
+        "design": 30,
+        "scale": 16,
+        "practice": 21,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "澳新及香港 36 家医院纳入 4884 例拟行大手术成人，随机接受围术期静脉氯胺酮或安慰剂",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Philip J Peyton 等",
+      "generated": true
+    },
+    {
+      "id": "43139048",
+      "anchor": "medicine-g2",
+      "kind": "glance",
+      "pmid": "43139048",
+      "doi": "10.1016/s0140-6736(26)02337-8",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02337-8",
+      "title_en": "SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China.",
+      "title_zh": "SYS6010 对比化疗用于 EGFR-TKI 耐药、EGFR 突变晚期非小细胞肺癌（SYNSTAR01）：中国多中心、开放标签、3 期随机试验中期分析",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-12-04",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 399,
+      "n_label": "399",
+      "score": 92,
+      "levels": {
+        "design": 30,
+        "scale": 12,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Ziming Li 等",
+      "generated": true
+    },
+    {
+      "id": "43111799",
+      "anchor": "medicine-g3",
+      "kind": "glance",
+      "pmid": "43111799",
+      "doi": "10.1001/jama.2026.22301",
+      "url": "https://doi.org/10.1001/jama.2026.22301",
+      "title_en": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial.",
+      "title_zh": "头孢吡肟-齐德巴坦对比美罗培南治疗复杂性尿路感染或急性肾盂肾炎：随机临床试验",
+      "source_name": "JAMA",
+      "source_short": "JAMA",
+      "specialty": "",
+      "pub_date": "2026-11-30",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 530,
+      "n_label": "530",
+      "score": 92,
+      "levels": {
+        "design": 30,
+        "scale": 12,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "全球 9 国 44 中心 3 期双盲 RCT 纳入 530 例住院复杂性尿路感染或急性肾盂肾炎成人",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Pencho P Genov 等",
+      "generated": true
+    },
+    {
+      "id": "43132083",
+      "anchor": "medicine-g4",
+      "kind": "glance",
+      "pmid": "43132083",
+      "doi": "10.1016/s0140-6736(26)02024-6",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02024-6",
+      "title_en": "High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial.",
+      "title_zh": "英国初产妇引产高剂量与低剂量缩宫素比较（iHOLDs）：双盲随机对照试验",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-12-03",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 976,
+      "n_label": "976",
+      "score": 88,
+      "levels": {
+        "design": 30,
+        "scale": 12,
+        "practice": 21,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "英国 16 个产科单位双盲 RCT 纳入 976 例需缩宫素引产的初产妇，1:1 随机接受高剂量或标准剂量缩宫素。",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "William Parry-Smith 等",
+      "generated": true
+    },
+    {
+      "id": "43123572",
+      "anchor": "medicine-g5",
+      "kind": "glance",
+      "pmid": "43123572",
+      "doi": "10.1001/jama.2026.22376",
+      "url": "https://doi.org/10.1001/jama.2026.22376",
+      "title_en": "Comprehensive Sequencing vs Variant Set-Based Screening for Cystic Fibrosis Carrier Detection.",
+      "title_zh": "CFTR 全基因测序与变异位点组合筛查用于囊性纤维化携带者检出比较",
+      "source_name": "JAMA",
+      "source_short": "JAMA",
+      "specialty": "",
+      "pub_date": "2026-12-02",
+      "is_news": false,
+      "design_zh": "回顾性研究",
+      "sample_size": 175858,
+      "n_label": "17.6 万",
+      "score": 88,
+      "levels": {
+        "design": 18,
+        "scale": 20,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "回顾性队列分析 175 858 份常规生殖携带者筛查样本，3.5% 检出致病/可能致病变异。",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Mona M Makhamreh 等",
+      "generated": true
+    },
+    {
+      "id": "43117132",
+      "anchor": "medicine-g6",
+      "kind": "glance",
+      "pmid": "43117132",
+      "doi": "10.1001/jama.2026.19750",
+      "url": "https://doi.org/10.1001/jama.2026.19750",
+      "title_en": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel.",
+      "title_zh": "HIV 与性传播感染的生物医学预防：国际抗病毒学会-美国专家组 2026 年建议",
+      "source_name": "JAMA",
+      "source_short": "JAMA",
+      "specialty": "",
+      "pub_date": "2026-12-01",
+      "is_news": false,
+      "design_zh": "临床研究",
+      "sample_size": null,
+      "n_label": "",
+      "score": 86,
+      "levels": {
+        "design": 30,
+        "scale": 6,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "国际抗病毒学会-美国 13 人专家组基于 2024 年 1 月至 2026 年 7 月文献与会议数据更新建议。",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Susan P Buchbinder 等",
+      "generated": true
+    },
+    {
+      "id": "43117133",
+      "anchor": "medicine-g7",
+      "kind": "glance",
+      "pmid": "43117133",
+      "doi": "10.1001/jama.2026.19722",
+      "url": "https://doi.org/10.1001/jama.2026.19722",
+      "title_en": "Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel.",
+      "title_zh": "成人HIV感染抗逆转录病毒治疗：国际抗病毒学会-美国专家组2026年建议",
+      "source_name": "JAMA",
+      "source_short": "JAMA",
+      "specialty": "",
+      "pub_date": "2026-12-01",
+      "is_news": false,
+      "design_zh": "共识/指南",
+      "sample_size": null,
+      "n_label": "",
+      "score": 86,
+      "levels": {
+        "design": 30,
+        "scale": 6,
+        "practice": 25,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "国际专家组基于2024年10月至2026年9月的文献、厂商数据与会议报告更新共识建议。",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Rajesh T Gandhi 等",
+      "generated": true
+    },
+    {
+      "id": "43124246",
+      "anchor": "medicine-g8",
+      "kind": "glance",
+      "pmid": "43124246",
+      "doi": "10.1126/scitranslmed.aeh1371",
+      "url": "https://doi.org/10.1126/scitranslmed.aeh1371",
+      "title_en": "Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy.",
+      "title_zh": "",
+      "source_name": "Science Translational Medicine",
+      "source_short": "Sci Transl Med",
+      "specialty": "",
+      "pub_date": "2026-12-02",
+      "is_news": false,
+      "design_zh": "回顾性研究",
+      "sample_size": 75000000,
+      "n_label": "75 百万",
+      "score": 83,
+      "levels": {
+        "design": 24,
+        "scale": 20,
+        "practice": 14,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "Using data from more than 75 million adults aged 55 years or older, we found that sodium channel blockers were associated with a 27% lower hazard of incident…",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Carolina Ferreira-Atuesta 等",
+      "generated": false
+    },
+    {
+      "id": "43112881",
+      "anchor": "medicine-g9",
+      "kind": "glance",
+      "pmid": "43112881",
+      "doi": "10.1016/s0140-6736(26)01499-6",
+      "url": "https://doi.org/10.1016/s0140-6736(26)01499-6",
+      "title_en": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials.",
+      "title_zh": "非耗竭性抗OX40配体抗体amlitelimab单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-11-30",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 589,
+      "n_label": "589",
+      "score": 81,
+      "levels": {
+        "design": 30,
+        "scale": 12,
+        "practice": 14,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "两项24周双盲安慰剂对照3期试验分别纳入601例和589例≥12岁中重度特应性皮炎患者",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Linda Stein Gold 等",
+      "generated": true
+    },
+    {
+      "id": "43126528",
+      "anchor": "medicine-g10",
+      "kind": "glance",
+      "pmid": "43126528",
+      "doi": "10.1136/bmj-2026-091648",
+      "url": "https://doi.org/10.1136/bmj-2026-091648",
+      "title_en": "Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial.",
+      "title_zh": "长期运动对非永久性房颤患者心律失常负荷的影响（NEXAF）：随机对照试验",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-02",
+      "is_news": false,
+      "design_zh": "随机对照试验",
+      "sample_size": 295,
+      "n_label": "295",
+      "score": 81,
+      "levels": {
+        "design": 30,
+        "scale": 12,
+        "practice": 14,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": false,
+      "fill": false,
+      "summary": "挪威多中心RCT纳入295例阵发性或持续性房颤且运动量不足的患者",
+      "summary_lang": "zh",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Bjarne M Nes 等",
+      "generated": true
+    }
+  ],
+  "express": [
+    {
+      "id": "43132498",
+      "anchor": "medicine-e1",
+      "kind": "express",
+      "pmid": "43132498",
+      "doi": "10.1136/bmj-2026-101094",
+      "url": "https://doi.org/10.1136/bmj-2026-101094",
+      "title_en": "Practical Prescribing: GLP-1 receptor agonists for type 2 diabetes and weight management.",
+      "title_zh": "实用处方：GLP-1受体激动剂用于2型糖尿病与体重管理",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-03",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 48,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 14,
+        "relevance": 25
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Ali A Hosin 等",
+      "generated": true
+    },
+    {
+      "id": "43139501",
+      "anchor": "medicine-e2",
+      "kind": "express",
+      "pmid": "43139501",
+      "doi": "10.1136/bmj-2026-101684",
+      "url": "https://doi.org/10.1136/bmj-2026-101684",
+      "title_en": "Vaginal lasers are no better than \"sham\" devices for postmenopausal symptoms, review finds.",
+      "title_zh": "综述发现：阴道激光对绝经后症状不优于假装置",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-04",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 36,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 8,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Rosa Furneaux",
+      "generated": true
+    },
+    {
+      "id": "43139481",
+      "anchor": "medicine-e3",
+      "kind": "express",
+      "pmid": "43139481",
+      "doi": "10.1136/bmj-2026-101686",
+      "url": "https://doi.org/10.1136/bmj-2026-101686",
+      "title_en": "Hepatitis B: England saw record number of diagnoses last year.",
+      "title_zh": "乙肝：英格兰去年诊断数创历史新高",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-04",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 36,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 8,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Rosa Furneaux",
+      "generated": true
+    },
+    {
+      "id": "43139480",
+      "anchor": "medicine-e4",
+      "kind": "express",
+      "pmid": "43139480",
+      "doi": "10.1136/bmj-2026-101677",
+      "url": "https://doi.org/10.1136/bmj-2026-101677",
+      "title_en": "Flu and covid rise in hospitals as NHS grapples with early influx of patients.",
+      "title_zh": "流感与新冠住院人数上升，NHS应对患者提前涌入",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-04",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 36,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 8,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Gareth Iacobucci",
+      "generated": true
+    },
+    {
+      "id": "43139049",
+      "anchor": "medicine-e5",
+      "kind": "express",
+      "pmid": "43139049",
+      "doi": "10.1016/s0140-6736(26)02397-4",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02397-4",
+      "title_en": "Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer.",
+      "title_zh": "EGFR突变非小细胞肺癌奥希替尼后的标准治疗",
+      "source_name": "The Lancet",
+      "source_short": "Lancet",
+      "specialty": "",
+      "pub_date": "2026-12-04",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 41,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 14,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Olivier Bylicki 等",
+      "generated": true
+    },
+    {
+      "id": "43132507",
+      "anchor": "medicine-e6",
+      "kind": "express",
+      "pmid": "43132507",
+      "doi": "10.1136/bmj-2026-101667",
+      "url": "https://doi.org/10.1136/bmj-2026-101667",
+      "title_en": "Wegovy is recommended for NHS patients with serious fatty liver disease.",
+      "title_zh": "Wegovy获推荐用于NHS严重脂肪肝患者",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-03",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 41,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 14,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Elisabeth Mahase",
+      "generated": true
+    },
+    {
+      "id": "43132503",
+      "anchor": "medicine-e7",
+      "kind": "express",
+      "pmid": "43132503",
+      "doi": "10.1136/bmj-2026-101548",
+      "url": "https://doi.org/10.1136/bmj-2026-101548",
+      "title_en": "GLP1-RAs for obesity in children . . . and other research.",
+      "title_zh": "GLP-1受体激动剂用于儿童肥胖及其他研究",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-03",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 36,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 8,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Tom Nolan",
+      "generated": true
+    },
+    {
+      "id": "43132502",
+      "anchor": "medicine-e8",
+      "kind": "express",
+      "pmid": "43132502",
+      "doi": "10.1136/bmj-2026-101671",
+      "url": "https://doi.org/10.1136/bmj-2026-101671",
+      "title_en": "Dengue cases surge 12-fold globally since 1990, driven by climate change and urbanisation.",
+      "title_zh": "全球登革热病例自1990年增12倍，气候变化与城市化驱动",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-03",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 36,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 8,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Jacqui Wise",
+      "generated": true
+    },
+    {
+      "id": "43126564",
+      "anchor": "medicine-e9",
+      "kind": "express",
+      "pmid": "43126564",
+      "doi": "10.1136/bmj-2026-101522",
+      "url": "https://doi.org/10.1136/bmj-2026-101522",
+      "title_en": "Over 43 000 women give birth without clean water or hygiene facilities every day.",
+      "title_zh": "",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-02",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 36,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 8,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Elisabeth Mahase",
+      "generated": false
+    },
+    {
+      "id": "43126525",
+      "anchor": "medicine-e10",
+      "kind": "express",
+      "pmid": "43126525",
+      "doi": "10.1136/bmj-2026-101664",
+      "url": "https://doi.org/10.1136/bmj-2026-101664",
+      "title_en": "AI tool that can predict heart attacks is approved for NHS use in England.",
+      "title_zh": "可预测心脏病的AI工具获准在英格兰NHS使用",
+      "source_name": "BMJ",
+      "source_short": "BMJ",
+      "specialty": "",
+      "pub_date": "2026-12-02",
+      "is_news": false,
+      "design_zh": "述评/观点",
+      "sample_size": null,
+      "n_label": "",
+      "score": 36,
+      "levels": {
+        "design": 8,
+        "scale": 6,
+        "practice": 8,
+        "relevance": 18
+      },
+      "screened_by": "ai",
+      "title_level": true,
+      "fill": false,
+      "summary": "",
+      "summary_lang": "en",
+      "takeaway": "",
+      "rationale": "",
+      "authors": "Jacqui Wise",
+      "generated": true
+    }
+  ],
+  "subspecialty": [],
+  "sub_intro": "",
+  "rejected": [
+    {
+      "title_en": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04764-1",
+      "score": 72
+    },
+    {
+      "title_en": "Emergency department visits due to cannabis and risk of subsequent visits for falls: population based cohort study.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101251",
+      "score": 70
+    },
+    {
+      "title_en": "Integrated multi-omics analysis of cfDNA and protein biomarkers for multi-cancer early detection from a single blood draw.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103181",
+      "score": 70
+    },
+    {
+      "title_en": "Balloon Angioplasty vs Aggressive Medical Management for Symptomatic Intracranial Atherosclerotic Stenosis: A Secondary Analysis of the BASIS Randomized Clinical Trial.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.23893",
+      "score": 62
+    },
+    {
+      "title_en": "Tongue coating metabolites as a tool for the diagnosis of gastric cancer: A large-scale, multicenter prospective study.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103195",
+      "score": 62
+    },
+    {
+      "title_en": "Discrepant effect estimates for the same outcomes designated as primary versus secondary in randomized trials: A meta-epidemiological study.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103197",
+      "score": 62
+    },
+    {
+      "title_en": "Autism.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)01545-x",
+      "score": 46
+    },
+    {
+      "title_en": "Comprehensive Cancer Pain Management.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmra2514107",
+      "score": 46
+    },
+    {
+      "title_en": "Profiling the antibody response to variant surface glycoproteins in Trypanosoma brucei infections reveals potential diagnostic targets.",
+      "source_short": "Sci Transl Med",
+      "url": "https://doi.org/10.1126/scitranslmed.aec7907",
+      "score": 46
+    },
+    {
+      "title_en": "Cord-blood-derived natural killer cells plus cetuximab for ctDNA-positive molecular residual disease in colorectal cancer: a phase 1 trial.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04727-6",
+      "score": 42
+    },
+    {
+      "title_en": "Inflammatory and metabolic programs shape response to atezolizumab, cobimetinib, and eribulin: A phase 2 clinical and translational analysis.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103190",
+      "score": 42
+    },
+    {
+      "title_en": "Oral and Injectable HIV PrEP Use Among Commercially Insured Adolescents and Young Adults.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.26143",
+      "score": 41
+    },
+    {
+      "title_en": "New technologies for One Health surveillance.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04773-0",
+      "score": 40
+    },
+    {
+      "title_en": "Integrin intermediate affinity state links platelet priming to thrombosis in myeloproliferative neoplasms.",
+      "source_short": "Sci Transl Med",
+      "url": "https://doi.org/10.1126/scitranslmed.aeh5147",
+      "score": 40
+    },
+    {
+      "title_en": "Stabilization of Lactobacillus crispatus by an extremophilic formulation for cold chain-independent intravaginal biotherapeutics.",
+      "source_short": "Sci Transl Med",
+      "url": "https://doi.org/10.1126/scitranslmed.aea0984",
+      "score": 40
+    },
+    {
+      "title_en": "Selective activation of vascular endothelial growth factor receptor 2 ameliorates preeclampsia in rat models.",
+      "source_short": "Sci Transl Med",
+      "url": "https://doi.org/10.1126/scitranslmed.aeg0420",
+      "score": 40
+    },
+    {
+      "title_en": "ALK1-BMPRII agonism by clustering bispecific antibodies treats hereditary hemorrhagic telangiectasia.",
+      "source_short": "Sci Transl Med",
+      "url": "https://doi.org/10.1126/scitranslmed.aeb8295",
+      "score": 40
+    },
+    {
+      "title_en": "Tell me what to expect post-sepsis.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101159",
+      "score": 36
+    },
+    {
+      "title_en": "Meningitis B: Cluster of cases is confirmed in southeast London.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101650",
+      "score": 36
+    },
+    {
+      "title_en": "Formula milk: Government repeatedly met with manufacturers before rejecting watchdog's recommendations to curb marketing and protect families.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101606",
+      "score": 36
+    },
+    {
+      "title_en": "Announcing the Lancet Series on foreign policy and global health in an era of geopolitical crisis.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02420-7",
+      "score": 36
+    },
+    {
+      "title_en": "Weight loss jabs: Is it safe to drink alcohol when taking a GLP-1?",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101550",
+      "score": 36
+    },
+    {
+      "title_en": "Half of NHS areas in England use pain level to restrict hip and knee surgery.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101638",
+      "score": 36
+    },
+    {
+      "title_en": "Domestic abuse: Avoid \"personal biases\" that can hinder identifying victims, says NICE.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101647",
+      "score": 36
+    },
+    {
+      "title_en": "NHS England rolls out blood test to identify \"mystery\" cancers.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101633",
+      "score": 36
+    },
+    {
+      "title_en": "Treatment targets in ulcerative colitis: how far to go?",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02293-2",
+      "score": 36
+    },
+    {
+      "title_en": "OX40-OX40 ligand axis in atopic dermatitis: a compelling pathway still seeking its place.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)01711-3",
+      "score": 36
+    },
+    {
+      "title_en": "AI-based supplemental MRI for risk-based breast cancer screening.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02037-4",
+      "score": 36
+    },
+    {
+      "title_en": "Selective Estrogen Receptor Degraders for Early-Stage ER-Positive Breast Cancer - Dawn of a New Era?",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejme2613377",
+      "score": 36
+    },
+    {
+      "title_en": "Post-CAR T enterocolitis and the risks of living drugs.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04769-w",
+      "score": 36
+    },
+    {
+      "title_en": "FDA Approves First Generic Injectable Lenacapavir for HIV Prevention.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24057",
+      "score": 36
+    },
+    {
+      "title_en": "The US Lost Measles Elimination Status-What Now?",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.26655",
+      "score": 36
+    },
+    {
+      "title_en": "COVID-19 May Be Tied to Fewer Long-Term Effects Than Previously Reported.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24058",
+      "score": 36
+    },
+    {
+      "title_en": "Three Bird Flu Cases and 1 Death Reported in Washington State.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24056",
+      "score": 36
+    },
+    {
+      "title_en": "Dengue Cases Climb in Florida After First Reported Death.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24060",
+      "score": 36
+    },
+    {
+      "title_en": "Canadian, European Regulators Approve Combination Flu and COVID-19 Shot.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24061",
+      "score": 36
+    },
+    {
+      "title_en": "Wolbachia adds to the growing evidence for dengue control.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04767-y",
+      "score": 36
+    },
+    {
+      "title_en": "Anticoagulation Monotherapy After TAVI-Reply.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.23093",
+      "score": 36
+    },
+    {
+      "title_en": "Anticoagulation Monotherapy After TAVI.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.23090",
+      "score": 36
+    },
+    {
+      "title_en": "What Is Acute Ischemic Stroke?",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24159",
+      "score": 36
+    },
+    {
+      "title_en": "The Case for Shorter Antibiotic Therapy in Orthopedic Infections.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejme2614319",
+      "score": 36
+    },
+    {
+      "title_en": "Exercise and atrial fibrillation.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101596",
+      "score": 36
+    },
+    {
+      "title_en": "The cost of being born without clean water.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101610",
+      "score": 36
+    },
+    {
+      "title_en": "HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: Research Summary.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.25908",
+      "score": 36
+    },
+    {
+      "title_en": "Moving the Introduction of HPV Vaccine to Ages 9 to 10 Years.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.26527",
+      "score": 36
+    },
+    {
+      "title_en": "Osimertinib Plus Chemotherapy for Advanced NSCLC With EGFR and TP53 Variants-Reply.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.23044",
+      "score": 36
+    },
+    {
+      "title_en": "Treatment of Pulmonary Tuberculosis.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.21776",
+      "score": 36
+    },
+    {
+      "title_en": "State-Level Psychotropic Medication Use and Polypharmacy Among Youths With Public Insurance.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.23295",
+      "score": 36
+    },
+    {
+      "title_en": "Flu vaccination is a professional responsibility for healthcare staff.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101639",
+      "score": 36
+    },
+    {
+      "title_en": "Treatment Decisions in Multiple Myeloma. Reply.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2613249",
+      "score": 36
+    },
+    {
+      "title_en": "Treatment Decisions in Multiple Myeloma.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2613249",
+      "score": 36
+    },
+    {
+      "title_en": "Talquetamab-Daratumumab in Relapsed or Refractory Myeloma. Reply.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2612091",
+      "score": 36
+    },
+    {
+      "title_en": "Talquetamab-Daratumumab in Relapsed or Refractory Myeloma.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2612091",
+      "score": 36
+    },
+    {
+      "title_en": "Daraxonrasib for RAS-Mutant Non-Small-Cell Lung Cancer. Reply.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2612934",
+      "score": 36
+    },
+    {
+      "title_en": "Daraxonrasib for RAS-Mutant Non-Small-Cell Lung Cancer.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2612934",
+      "score": 36
+    },
+    {
+      "title_en": "IVUS or Angiography to Guide Complex High-Risk PCI. Reply.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2609390",
+      "score": 36
+    },
+    {
+      "title_en": "IVUS or Angiography to Guide Complex High-Risk PCI.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2609390",
+      "score": 36
+    },
+    {
+      "title_en": "Combination Weight Loss Drugs, Food Noise, Pediatric GLP-1 Medications, and More From ObesityWeek.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.25990",
+      "score": 36
+    },
+    {
+      "title_en": "One year since the ceasefire: Gaza's patients are still waiting.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02285-3",
+      "score": 36
+    },
+    {
+      "title_en": "Fatal Anaphylaxis from Occult Alpha-Gal Allergy.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2611002",
+      "score": 36
+    },
+    {
+      "title_en": "Fatal Cerebral Edema after Blood-Brain Barrier-Targeted Gene Therapy.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmc2613054",
+      "score": 36
+    },
+    {
+      "title_en": "Restrict Calories or Time? Choosing an Initial Dietary Strategy for Weight Loss.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmclde2600661",
+      "score": 36
+    },
+    {
+      "title_en": "Acute Retinal Necrosis Due to Varicella-Zoster Virus.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmicm2610150",
+      "score": 36
+    },
+    {
+      "title_en": "Rethinking trial design to evaluate digital interventions for multimorbidity.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101405",
+      "score": 34
+    },
+    {
+      "title_en": "Incorporating standardised data on multimorbidity into clinical trial reporting for digital and other healthcare interventions.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101350",
+      "score": 34
+    },
+    {
+      "title_en": "Building an evidence base for equitable use of digital rehabilitation in multimorbidity.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101466",
+      "score": 34
+    },
+    {
+      "title_en": "Co-designing digital technology to optimise access to care and minimise burden for people with multimorbidity.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101378",
+      "score": 34
+    },
+    {
+      "title_en": "Consider equity throughout research on digital support for multimorbidity.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-100968",
+      "score": 34
+    },
+    {
+      "title_en": "Realising the potential of electronic health records to improve care of patients with multimorbidity in hospital.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101344",
+      "score": 34
+    },
+    {
+      "title_en": "Precision imaging drug trials to assess target engagement of CNS therapeutics.",
+      "source_short": "Sci Transl Med",
+      "url": "https://doi.org/10.1126/scitranslmed.aee9231",
+      "score": 34
+    },
+    {
+      "title_en": "Integrated, seamless digital care to support patients is still a long way off.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101318",
+      "score": 34
+    },
+    {
+      "title_en": "Unwarranted influence.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02418-9",
+      "score": 31
+    },
+    {
+      "title_en": "GMC: Government reconsults on regulator's right to appeal decisions after backlash from doctors.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101680",
+      "score": 31
+    },
+    {
+      "title_en": "GPs in England escalate collective action as talks with government stall.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101681",
+      "score": 31
+    },
+    {
+      "title_en": "Fewer overseas doctors are coming to work in UK, GMC report finds.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101670",
+      "score": 31
+    },
+    {
+      "title_en": "UK-US drug agreement: Peers urge government to publish impact assessment.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101666",
+      "score": 31
+    },
+    {
+      "title_en": "Ketamine for prevention of chronic post-surgical pain: what we learned from the ROCKet trial.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)01920-3",
+      "score": 31
+    },
+    {
+      "title_en": "Oxytocin for induction of labour: when more is not better.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02366-4",
+      "score": 31
+    },
+    {
+      "title_en": "The \"Food Is Medicine\" Movement - Historical Roots and Current Approaches.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmp2612982",
+      "score": 31
+    },
+    {
+      "title_en": "Metabolic Liver Disease and Alcohol-Related Semaglutide Coverage Restrictions.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmp2612255",
+      "score": 31
+    },
+    {
+      "title_en": "Extreme care: New lessons for paramedics.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101631",
+      "score": 31
+    },
+    {
+      "title_en": "Private GPs: As poll suggests increased appetite, what will be the impact on NHS patients?",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101656",
+      "score": 31
+    },
+    {
+      "title_en": "Medical training prioritisation: Bapio launches legal challenge against changes.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101653",
+      "score": 31
+    },
+    {
+      "title_en": "Texas hospital is sued over refusal to recover organs from registered donor after family objects.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101641",
+      "score": 31
+    },
+    {
+      "title_en": "BMA demands pause of \"ill judged\" plan to cut Scotland's health boards from 14 to two.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101644",
+      "score": 31
+    },
+    {
+      "title_en": "Lula's victory is a defeat for neofascism and a guarantee for democracy and the universal right to health.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02350-0",
+      "score": 31
+    },
+    {
+      "title_en": "Prioritise evidence, equity, and burden in digital health for multimorbidity.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101461",
+      "score": 31
+    },
+    {
+      "title_en": "Offline: Why the Ottawa Charter still matters.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02443-8",
+      "score": 31
+    },
+    {
+      "title_en": "Don't leave public health leaders isolated and exposed.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04778-9",
+      "score": 31
+    },
+    {
+      "title_en": "Ebola Bundibugyo: Global health governance needs re-evaluation.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101627",
+      "score": 31
+    },
+    {
+      "title_en": "JAMA Editors' Summary Podcast: December 4, 2026.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.20870",
+      "score": 31
+    },
+    {
+      "title_en": "HHS Announces Second Year of Rural Health Transformation Awards.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24059",
+      "score": 31
+    },
+    {
+      "title_en": "Is medicine ready for agentic AI?",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04795-8",
+      "score": 31
+    },
+    {
+      "title_en": "Notable advances 2026.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04790-z",
+      "score": 31
+    },
+    {
+      "title_en": "Digital interventions for multimorbidity need more evidence, and some patients will still need human support.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101345",
+      "score": 31
+    },
+    {
+      "title_en": "What Happens When Medical AI Meets the Patient?: A Conversation With Cameron Chen and Mike Schaekermann.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.15716",
+      "score": 31
+    },
+    {
+      "title_en": "Physician Health Programs Need Legislative Reforms.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24396",
+      "score": 31
+    },
+    {
+      "title_en": "Canada's approach to cannabis legalisation is a cautionary tale for other countries.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101593",
+      "score": 31
+    },
+    {
+      "title_en": "Making clinical ethics a priority in healthcare systems.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101626",
+      "score": 31
+    },
+    {
+      "title_en": "Scarlett McNally: In praise of appraisals.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101600",
+      "score": 31
+    },
+    {
+      "title_en": "David Oliver: Health system leaders can't shift the blame for the urgent care crisis they created.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101577",
+      "score": 31
+    },
+    {
+      "title_en": "Clinical Trials Among People Experiencing Incarceration and Housing Instability-Evidence, Equity, and Establishing What Works: Clinical Trials in Context.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.23006",
+      "score": 31
+    },
+    {
+      "title_en": "Beyond Prescribing-Measuring What Matters.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24579",
+      "score": 31
+    },
+    {
+      "title_en": "Strengthening cancer surveillance with health-insurance claim data in low- and middle-income countries: lessons from China.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04794-9",
+      "score": 31
+    },
+    {
+      "title_en": "Polygenic embryo screening for complex traits is scientifically and ethically dubious.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101630",
+      "score": 31
+    },
+    {
+      "title_en": "Helen Salisbury: When to stop investigating.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101628",
+      "score": 31
+    },
+    {
+      "title_en": "Preparing health systems for the next El Niño.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04805-9",
+      "score": 31
+    },
+    {
+      "title_en": "Health politics and policy in the United States after the 2026 midterm election.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101582",
+      "score": 31
+    },
+    {
+      "title_en": "The NHS benefits from good bureaucracy.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101594",
+      "score": 31
+    },
+    {
+      "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking-Reply.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.22330",
+      "score": 31
+    },
+    {
+      "title_en": "Nicotine E-Cigarettes for Cessation of Cigarette Smoking.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.22335",
+      "score": 31
+    },
+    {
+      "title_en": "Durability of Clinical Response in Complicated UTI Trials: The Missing Patient-Centered Outcome.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.22623",
+      "score": 31
+    },
+    {
+      "title_en": "Eleven clinical trials that will shape medicine in 2027.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04791-y",
+      "score": 31
+    },
+    {
+      "title_en": "LatAm-FINGERS: from evidence to equitable implementation - Authors' reply.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02288-9",
+      "score": 31
+    },
+    {
+      "title_en": "LatAm-FINGERS: from evidence to equitable implementation.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)01992-6",
+      "score": 31
+    },
+    {
+      "title_en": "The future of medical research: human-inspired, AI-conducted.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02144-6",
+      "score": 31
+    },
+    {
+      "title_en": "Guiding principles for health information integrity.",
+      "source_short": "Nat Med",
+      "url": "https://doi.org/10.1038/s41591-026-04770-3",
+      "score": 31
+    },
+    {
+      "title_en": "Gene dosage effects and tumor-immune co-evolution shape resistance to immune checkpoint blockade in melanoma.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103194",
+      "score": 30
+    },
+    {
+      "title_en": "Cuproptosis in cancer immunity and immunotherapy resistance.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103191",
+      "score": 28
+    },
+    {
+      "title_en": "Metabolic and epigenetic reprogramming of dendritic cell senescence and tolerogenic function to boost tumor immunity and immunotherapy.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103182",
+      "score": 28
+    },
+    {
+      "title_en": "Targeting misshapen/NIK-related kinase MINK1 potentiates sustained anti-tumor CD8+ T cell response.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103198",
+      "score": 28
+    },
+    {
+      "title_en": "SPTBN2 promotes an immunosuppressive tumor microenvironment and cross-resistance to anti-cancer therapies.",
+      "source_short": "Cell Rep Med",
+      "url": "https://doi.org/10.1016/j.xcrm.2026.103192",
+      "score": 28
+    },
+    {
+      "title_en": "Felton James Earls.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02419-0",
+      "score": 25
+    },
+    {
+      "title_en": "Ramani Atkuri: a forever optimist in rural India.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02416-5",
+      "score": 25
+    },
+    {
+      "title_en": "GMC data leak: Regulator should hold itself to same standards it expects from doctors, say lawyers.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101675",
+      "score": 25
+    },
+    {
+      "title_en": "Nature and health at the midpoint of the Global Biodiversity Framework.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02408-6",
+      "score": 25
+    },
+    {
+      "title_en": "Unmatched.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmp2606463",
+      "score": 25
+    },
+    {
+      "title_en": "US Army's Iowa lead explosion raises concerns over long term exposure.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101632",
+      "score": 25
+    },
+    {
+      "title_en": "Resident doctors could strike again, new BMA committee chair warns.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101629",
+      "score": 25
+    },
+    {
+      "title_en": "Gaza: Two MSF workers killed by Israeli drone strike, charity says.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101635",
+      "score": 25
+    },
+    {
+      "title_en": "Half a Chance.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.23807",
+      "score": 25
+    },
+    {
+      "title_en": "Overhyped or Understudied? Unpacking Mind-Body Connections: A Healthy Dialogue With Kevin Tracey.",
+      "source_short": "JAMA",
+      "url": "https://doi.org/10.1001/jama.2026.24758",
+      "score": 25
+    },
+    {
+      "title_en": "John Launer: Seeing the medical world from the outside.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101601",
+      "score": 25
+    },
+    {
+      "title_en": "Understanding reproductive autonomy in Britain.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02117-3",
+      "score": 25
+    },
+    {
+      "title_en": "Sexual health in Britain after a turbulent decade.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02118-5",
+      "score": 25
+    },
+    {
+      "title_en": "Consolidating institutions without consolidating the room.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02287-7",
+      "score": 25
+    },
+    {
+      "title_en": "Contemporary colonialism and health: manifestations and mechanisms.",
+      "source_short": "Lancet",
+      "url": "https://doi.org/10.1016/s0140-6736(26)02145-8",
+      "score": 25
+    },
+    {
+      "title_en": "Ikigai and social care need not be consolation prizes for biological cure.",
+      "source_short": "BMJ",
+      "url": "https://doi.org/10.1136/bmj-2026-101648",
+      "score": 25
+    },
+    {
+      "title_en": "Collateral Damage.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmcps2516646",
+      "score": 25
+    },
+    {
+      "title_en": "At the Heart of the Matter.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmimc2603116",
+      "score": 25
+    },
+    {
+      "title_en": "Inflammation of a Canal of Nuck Cyst Owing to Incarcerated Appendicitis.",
+      "source_short": "NEJM",
+      "url": "https://doi.org/10.1056/nejmicm2611165",
+      "score": 25
+    }
+  ],
+  "rejected_total": 141,
+  "counts": {
+    "pubmed_hits": 182,
+    "after_dedup": 166,
+    "journals_main": 7,
+    "journals_sub": 0,
+    "must_read": 5,
+    "glance": 10,
+    "express": 10,
+    "subspecialty": 0
+  },
+  "stats_zh": "本期统计：7 刊共筛得 182 篇 → 去重清洗 166 篇 → 收录必读 5 + 速览 10 + 速递 10 条",
+  "method_zh": "筛选口径：候选按「研究设计、样本量、实践含义、临床相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。无摘要条目标「标题级判断」，不进必读。",
+  "rejected_preview": "Long-term dengue control in a hyperendemic setting following a city-…｜Emergency department visits due to cannabis and risk of subsequent v…｜Integrated multi-omics analysis of cfDNA and protein biomarkers for…｜……",
+  "wechat_text": "📋 医学顶刊周报 | 2026 年第 49 周（11.30–12.6）\n\n摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。\n\n━━ ★ 本周必读 ━━\n\n1.【JAMA】9–10 岁 vs 11–12 岁启动 HPV 疫苗接种：整群随机临床试验\n   HPV Vaccine Initiation at 9 to 10 vs 11 to 12 Years of Age: A Cluster Randomized Clinical Trial.\n   美国加州与科罗拉多州 31 家儿科诊所整群随机试验，纳入 62 246 例患者，比较 9–10 岁与 11–12 岁启动 HPV 疫苗接种的策略。9–10 岁组完成两剂系列的中位年龄更早（12.2 岁 vs 13.3 岁，差值 -1.1 岁，95% CI -1.9 至 -0.3；校正 HR 2.37，95% CI 1.94–2.89），13 岁前完成率 61.7% vs 45.1%（差值 16.5%，95% CI 4.1%–29.2%\n   💡 一句话：提前到 9–10 岁启动，13 岁前完成两剂的比例高出约 16 个百分点。\n   入选依据：整群 RCT，n=62 246，完成年龄更早、13 岁前完成率更高 → 支持优先 9–10 岁接种\n   🔗 https://doi.org/10.1001/jama.2026.25893\n\n2.【Lancet】瑞典 ScreenTrustMRI：AI 识别高风险女性后补充 MRI 乳腺癌筛查的随机对照试验\n   Supplemental MRI screening for breast cancer in women identified as high risk using artificial intelligence in Sweden (ScreenTrustMRI): a randomised controlled trial.\n   瑞典卡罗林斯卡大学医院的实用性随机对照试验，对 59 810 例 40–74 岁乳腺筛查阴性女性行 AI 风险分层，高危者 1315 例入组，随机分入补充 MRI（663 例）或不加 MRI（652 例）。27 个月内早期检出失败（间期癌、>15 mm 浸润癌或淋巴结阳性）为 4.8 vs 26.1/1000 女性，绝对风险差 -21.3/1000（95% CI -34.9 至 -7.7；p=0.0021）。\n   💡 一句话：AI 筛出的高危女性加做 MRI，早期检出失败明显减少。\n   入选依据：RCT，n=1315，早期检出失败 4.8 vs 26.1/1000 → 支持 AI 指导的 MRI 补充筛查\n   🔗 https://doi.org/10.1016/s0140-6736(26)01728-9\n\n3.【NEJM】Giredestrant 治疗 ER 阳性、HER2 阴性早期乳腺癌\n   Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer.\n   3 期开放标签随机试验纳入 ER 阳性、HER2 阴性早期乳腺癌患者，giredestrant 组 2084 例、标准内分泌治疗组 2086 例。中位随访 32.3 个月，侵袭性疾病复发或死亡 6.7% vs 9.4%（分层 HR 0.70，95% CI 0.57–0.87；P=0.001）。总生存首次中期分析死亡 2.7% vs 3.4%（HR 0.79，95% CI 0.56–1.12）；任何级别不良事件 94.9% vs 94.4%。\n   💡 一句话：口服 SERD 在早期乳腺癌辅助治疗中头对头优于标准内分泌治疗。\n   入选依据：3 期 RCT，n=4170，iDFS HR 0.70 → 支持 giredestrant 作为辅助内分泌新选择\n   🔗 https://doi.org/10.1056/nejmoa2608669\n\n4.【Lancet】中重度活动性溃疡性结肠炎的治疗目标（VERDICT）：4 期随机对照试验\n   Treatment targets in moderately-to-severely active ulcerative colitis (VERDICT): a phase 4, randomised controlled trial.\n   10 国多中心 4 期 RCT，672 例中重度活动性溃疡性结肠炎患者按 2:3:5 随机分为症状缓解、症状+内镜缓解、症状+内镜+组织学缓解三组治疗目标，以维得利珠单抗为基础方案。48 周达标者 400 例，达标后至溃疡性结肠炎相关并发症时间组 3 长于组 1（HR 0.33，95% CI 0.17–0.67；p=0.0014）；严重不良事件 78/665（12%），各组相近。\n   💡 一句话：把组织学缓解也纳入治疗目标，与并发症风险下降相关。\n   入选依据：4 期 RCT，n=672，组织学达标组并发症 HR 0.33 → 支持更严格治疗目标\n   🔗 https://doi.org/10.1016/s0140-6736(26)02036-2\n\n5.【Lancet】中国复发小细胞肺癌：risvutatug rezetecan 对比拓扑替康（ARTEMIS-008）3 期随机对照试验\n   Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial.\n   中国 57 家医院开放标签 3 期 RCT，461 例一线铂类治疗后进展或复发的 SCLC 患者 1:1 随机接受 risvutatug rezetecan（B7-H3 抗体偶联药物）或拓扑替康。预设中期分析中位随访 12.2 个月，中位总生存 18.5 个月 vs 10.3 个月（HR 0.46，95% CI 0.35–0.62；p<0.0001）；≥3 级治疗相关不良事件 61% vs 78%，间质性肺病事件 12% vs 2%。\n   💡 一句话：复发 SCLC 中位总生存延长约 8 个月，间质性肺病需留意。\n   入选依据：3 期 RCT，n=461，OS 18.5 vs 10.3 个月 → 复发 SCLC 新增治疗选择\n   🔗 https://doi.org/10.1016/s0140-6736(26)02194-x\n\n━━ ● 值得速览 ━━\n\n【Lancet】围术期氯胺酮预防慢性术后疼痛：多中心随机对照试验（澳新及香港 36 家医院纳入 4884 例拟行大手术成人，随机接受围术期静脉氯胺酮或安慰剂）\n   Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial. 🔗 https://doi.org/10.1016/s0140-6736(26)01764-2\n\n【Lancet】SYS6010 对比化疗用于 EGFR-TKI 耐药、EGFR 突变晚期非小细胞肺癌（SYNSTAR01）：中国多中心、开放标签、3 期随机试验中期分析\n   SYS6010 versus chemotherapy in EGFR tyrosine kinase inhibitor-resistant, EGFR-mutated advanced non-small-cell lung cancer (SYNSTAR01): interim analysis of a multicentre, open-label, randomised, phase 3 trial in China. 🔗 https://doi.org/10.1016/s0140-6736(26)02337-8\n\n【JAMA】头孢吡肟-齐德巴坦对比美罗培南治疗复杂性尿路感染或急性肾盂肾炎：随机临床试验（全球 9 国 44 中心 3 期双盲 RCT 纳入 530 例住院复杂性尿路感染或急性肾盂肾炎成人）\n   Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial. 🔗 https://doi.org/10.1001/jama.2026.22301\n\n【Lancet】英国初产妇引产高剂量与低剂量缩宫素比较（iHOLDs）：双盲随机对照试验（英国 16 个产科单位双盲 RCT 纳入 976 例需缩宫素引产的初产妇，1:1 随机接受高剂量或标准剂量缩宫素）\n   High-dose or low-dose oxytocin for induction of labour in nulliparous women in the UK (iHOLDs): a double-blind, randomised controlled trial. 🔗 https://doi.org/10.1016/s0140-6736(26)02024-6\n\n【JAMA】CFTR 全基因测序与变异位点组合筛查用于囊性纤维化携带者检出比较（回顾性队列分析 175 858 份常规生殖携带者筛查样本，3.5% 检出致病/可能致病变异）\n   Comprehensive Sequencing vs Variant Set-Based Screening for Cystic Fibrosis Carrier Detection. 🔗 https://doi.org/10.1001/jama.2026.22376\n\n【JAMA】HIV 与性传播感染的生物医学预防：国际抗病毒学会-美国专家组 2026 年建议（国际抗病毒学会-美国 13 人专家组基于 2024 年 1 月至 2026 年 7 月文献与会议数据更新建议）\n   Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel. 🔗 https://doi.org/10.1001/jama.2026.19750\n\n【JAMA】成人HIV感染抗逆转录病毒治疗：国际抗病毒学会-美国专家组2026年建议（国际专家组基于2024年10月至2026年9月的文献、厂商数据与会议报告更新共识建议）\n   Antiretroviral Drugs for Treatment of HIV Infection in Adults: 2026 Recommendations of the International Antiviral Society-USA Panel. 🔗 https://doi.org/10.1001/jama.2026.19722\n\n【Sci Transl Med】Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy.\n   🔗 https://doi.org/10.1126/scitranslmed.aeh1371\n\n【Lancet】非耗竭性抗OX40配体抗体amlitelimab单药治疗中重度特应性皮炎：COAST-1与COAST-2随机3期试验（两项24周双盲安慰剂对照3期试验分别纳入601例和589例≥12岁中重度特应性皮炎患者）\n   Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials. 🔗 https://doi.org/10.1016/s0140-6736(26)01499-6\n\n【BMJ】长期运动对非永久性房颤患者心律失常负荷的影响（NEXAF）：随机对照试验（挪威多中心RCT纳入295例阵发性或持续性房颤且运动量不足的患者）\n   Effect of long term exercise on arrhythmia burden in patients with non-permanent atrial fibrillation (NEXAF): randomised controlled trial. 🔗 https://doi.org/10.1136/bmj-2026-091648\n\n━━ ▲ 速递 · 观点与新闻 ━━\n\n·【BMJ】实用处方：GLP-1受体激动剂用于2型糖尿病与体重管理 🔗 https://doi.org/10.1136/bmj-2026-101094\n·【BMJ】综述发现：阴道激光对绝经后症状不优于假装置 🔗 https://doi.org/10.1136/bmj-2026-101684\n·【BMJ】乙肝：英格兰去年诊断数创历史新高 🔗 https://doi.org/10.1136/bmj-2026-101686\n·【BMJ】流感与新冠住院人数上升，NHS应对患者提前涌入 🔗 https://doi.org/10.1136/bmj-2026-101677\n·【Lancet】EGFR突变非小细胞肺癌奥希替尼后的标准治疗 🔗 https://doi.org/10.1016/s0140-6736(26)02397-4\n·【BMJ】Wegovy获推荐用于NHS严重脂肪肝患者 🔗 https://doi.org/10.1136/bmj-2026-101667\n·【BMJ】GLP-1受体激动剂用于儿童肥胖及其他研究 🔗 https://doi.org/10.1136/bmj-2026-101548\n·【BMJ】全球登革热病例自1990年增12倍，气候变化与城市化驱动 🔗 https://doi.org/10.1136/bmj-2026-101671\n·【BMJ】Over 43 000 women give birth without clean water or hygiene facilities every day. 🔗 https://doi.org/10.1136/bmj-2026-101522\n·【BMJ】可预测心脏病的AI工具获准在英格兰NHS使用 🔗 https://doi.org/10.1136/bmj-2026-101664\n\n————————————\n\n本期统计：7 刊共筛得 182 篇 → 去重清洗 166 篇 → 收录必读 5 + 速览 10 + 速递 10 条\n\n筛选口径：候选按「研究设计、样本量、实践含义、临床相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。无摘要条目标「标题级判断」，不进必读。\n\n本期落选 141 篇（仅列题，供对照）：Long-term dengue control in a hyperendemic setting following a city-…｜Emergency department visits due to cannabis and risk of subsequent v…｜Integrated multi-omics analysis of cfDNA and protein biomarkers for…｜……\n\n下期见 👋\n"
+}

@@ -1,0 +1,67 @@
+{% import "_macros.html" as m with context %}
+{% set aid = r.journal.slug %}
+{% set rel = r.journal.relevance_label %}
+<div class="issue" style="--accent: {{ r.journal.accent }}">
+  <p class="disclaimer">{{ r.disclaimer }}{% if r.synthesizer_mode != 'extractive' %}文中数字已逐一与原文核对。{% endif %}</p>
+
+  {% if r.must_read %}
+  <section class="sec" id="{{ aid }}-must">
+    <h2 class="sec-h"><span class="mark">★</span>本周必读<span class="count">{{ r.must_read | length }} 篇</span></h2>
+    <ol class="core-list">
+      {% for it in r.must_read %}{{ m.must_item(it, loop.index, rel) }}{% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  {% if r.glance %}
+  <section class="sec" id="{{ aid }}-glance">
+    <h2 class="sec-h"><span class="mark">●</span>值得速览<span class="count">{{ r.glance | length }} 篇</span></h2>
+    <ol class="items">{% for it in r.glance %}{{ m.glance_item(it, rel) }}{% endfor %}</ol>
+  </section>
+  {% endif %}
+
+  {% if r.express %}
+  <section class="sec" id="{{ aid }}-express">
+    <h2 class="sec-h"><span class="mark">▲</span>速递<span class="hint">观点与新闻</span><span class="count">{{ r.express | length }} 条</span></h2>
+    <ul class="briefs">
+      {% for it in r.express %}
+      <li id="{{ it.anchor }}">
+        <span>【{{ it.source_short }}】<a href="{{ it.url }}" target="_blank" rel="noopener">{{ m.title_block(it) }}</a>
+          {% if it.title_zh %}<span class="en" lang="en">{{ it.title_en }}</span>{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if not r.must_read and not r.glance and not r.express %}
+  <p class="sec-sub">本周跟踪期刊在 PubMed 中没有达到收录线的新文章。</p>
+  {% endif %}
+
+  {% set subs = r.subspecialty | selectattr("items") | list %}
+  {% if subs %}
+  <section class="sec" id="{{ aid }}-sub">
+    <h2 class="sec-h"><span class="mark">◆</span>亚专科顶刊<span class="count">{{ r.counts.subspecialty }} 篇</span></h2>
+    {% if r.sub_intro %}<p class="lead-text sub-intro">{{ r.sub_intro }}</p>{% endif %}
+    {% for b in subs %}
+    <details class="fold" id="{{ b.anchor }}">
+      <summary>{{ b.specialty }}<span class="hint">{{ b.journal }}</span><span class="count">{{ b["items"] | length }} 篇</span></summary>
+      <div class="fold-body"><ol class="items">{% for it in b["items"] %}{{ m.sub_item(it, rel) }}{% endfor %}</ol></div>
+    </details>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <details class="fold quiet notes" id="{{ aid }}-method">
+    <summary>本期统计与筛选口径<span class="count">{% if r.rejected_total %}落选 {{ r.rejected_total }} 篇{% endif %}</span></summary>
+    <div class="fold-body">
+      <p>{{ r.stats_zh }}</p>
+      <p>{{ r.method_zh }}</p>
+      {% if r.rejected %}
+      <p><b>本期落选（仅列题，供对照）：</b></p>
+      <ol>{% for x in r.rejected %}<li lang="en"><a href="{{ x.url }}" target="_blank" rel="noopener">{{ x.title_en }}</a>（{{ x.source_short }} · {{ x.score }} 分）</li>{% endfor %}</ol>
+      {% endif %}
+      <p class="gen">生成方式：{{ {'llm': 'AI 语义评分 + AI 中文解读', 'partial': 'AI 中文解读 + 部分原文摘录', 'extractive': '规则评分 + 原文摘录（未启用 AI）'}[r.synthesizer_mode] }} · 来源 PubMed · 生成于 {{ r.generated_at[:16] | replace('T', ' ') }} UTC</p>
+    </div>
+  </details>
+</div>

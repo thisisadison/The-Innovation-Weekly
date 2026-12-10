@@ -1,0 +1,101 @@
+name: Weekly Briefing
+
+on:
+  schedule:
+    # Monday 14:00 Beijing time (06:00 UTC) — after Sunday closes + US PubMed indexing
+    # (Use "0 1 * * 1" for Monday 09:00 Beijing time)
+    - cron: "0 6 * * 1"
+
+concurrency:
+  group: weekly-briefing
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install CJK fonts and verify Chrome
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+          if ! command -v google-chrome && ! command -v chromium-browser && ! command -v chromium; then
+            sudo apt-get install -y --no-install-recommends chromium-browser
+          fi
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Cache PDF renders
+        uses: actions/cache@v4
+        with:
+          path: data/pdf_cache
+          key: pdf-cache-${{ runner.os }}-${{ hashFiles('data/**/*.json') }}
+          restore-keys: |
+            pdf-cache-${{ runner.os }}-
+
+      - name: Generate latest completed week
+        env:
+          LLM_PROVIDER: openai_compat
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: https://api.deepseek.com/v1
+          LLM_MODEL: deepseek-chat
+          PYTHONUTF8: "1"
+        run: python -m pipeline.run
+
+      - name: Save updated data to main
+        run: |
+          git config user.name "Innovation Weekly publisher"
+          git config user.email "publisher@innovation-weekly.invalid"
+          for path in data/medicine data/surgery data/oncology data/llm_cache.json; do
+            if [ -e "$path" ]; then
+              git add "$path"
+            fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Update weekly report data"
+            git push origin HEAD:main
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Publish dist/ to gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          git config --global url."https://x-access-token:${GITHUB_TOKEN}@github.com/".insteadOf "https://github.com/"
+          python - <<'EOF'
+          import datetime as dt
+          import os
+          import tempfile
+          from pathlib import Path
+          from pipeline.publish_pages import newest_week, push_site, stage_site
+
+          dist = Path("dist")
+          repo = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}.git"
+          week = newest_week(dist)
+          stamp = dt.datetime.now().strftime("%Y-%m-%d %H:%M")
+
+          with tempfile.TemporaryDirectory() as td:
+              site = Path(td) / "site"
+              n_files, n_bytes = stage_site(dist, site)
+              print(f"Staging {n_files} files ({n_bytes / 1e6:.1f} MB) for {week}")
+              push_site(site, repo, f"Publish {week} ({stamp})")
+          EOF

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}{{ default_entry.zh_title }} · {{ week_label }}｜{{ site.brand }}{% endblock %}
+{% block description %}{{ default_entry.description }}{% endblock %}
+{% block body_attrs %} data-week="{{ week_id }}" data-default="{{ default_slug }}"{% if is_home %} data-home{% endif %}{% endblock %}
+{% block content %}
+<header class="masthead week-head">
+  <p class="kicker">{{ site.brand }}<span class="zh">{{ site.title_zh }}</span></p>
+  <h1 class="issue-title">{{ week_label }}</h1>
+  <p class="issue-meta">{{ date_short }}<span class="sep">|</span>{{ entries | length }} 本子刊本周出刊</p>
+  <button type="button" class="week-btn no-print" data-open-weeks>选择其他周次<span aria-hidden="true">▾</span></button>
+  {% if is_evergreen %}<p class="permalink">本页始终显示最新一期。</p>{% endif %}
+</header>
+
+<nav class="jtabs no-print" aria-label="子刊">
+  <div class="jtabs-track" role="tablist">
+    {% for e in entries %}
+    <a class="jtab" role="tab" href="#{{ e.slug }}" data-j="{{ e.slug }}" data-title="{{ e.zh_title }} · {{ week_label }}｜{{ site.brand }}" aria-controls="j-{{ e.slug }}" aria-selected="{{ 'true' if e.slug == default_slug else 'false' }}" style="--accent: {{ e.accent }}">{{ e.label_zh }}<small>{{ e.journal_name | replace('The Innovation ', '') }}</small></a>
+    {% endfor %}
+    <span class="jtabs-ink" aria-hidden="true"></span>
+  </div>
+</nav>
+
+{% for e in entries %}
+{% set r = e.report %}
+<section class="jpanel" id="j-{{ e.slug }}" data-j="{{ e.slug }}" role="tabpanel" style="--accent: {{ e.accent }}"{% if e.slug != default_slug %} hidden{% endif %}>
+  <header class="jp-h">
+    <p class="kicker"><span class="sw"></span>{{ r.journal.name }}<span class="zh">{{ r.journal.zh_title }}</span></p>
+    <p class="issue-meta">第 {{ e.number }} 期<span class="sep">|</span>{{ r.counts.journals_main }} 刊{% if r.counts.journals_sub %} + {{ r.counts.journals_sub }} 本亚专科刊{% endif %} · 筛得 {{ r.counts.after_dedup }} 篇，收录 {{ r.counts.must_read + r.counts.glance + r.counts.express + r.counts.subspecialty }} 条</p>
+    <p class="dek">{{ r.journal.subtitle }}</p>
+    <nav class="issue-nav no-print" aria-label="{{ e.label_zh }}上一期与下一期">
+      {% if e.prev %}<a href="{{ root_prefix }}{{ e.prev.path }}">← 上一期 · 第 {{ e.prev.week_num }} 周</a>{% else %}<span class="disabled">← 上一期</span>{% endif %}
+      {% if e.next %}<a class="next" href="{{ root_prefix }}{{ e.next.path }}">下一期 · 第 {{ e.next.week_num }} 周 →</a>{% else %}<span class="disabled next">已是最新一期</span>{% endif %}
+    </nav>
+    <div class="actions no-print">
+      <button type="button" class="btn primary" data-copy="wechat-{{ e.slug }}">复制微信文本</button>
+      {% if e.pdf %}<a class="btn" href="{{ root_prefix }}{{ e.dir }}{{ e.pdf | urlencode }}" download="{{ e.pdf }}">下载 PDF</a>{% else %}<button type="button" class="btn" data-print>导出 PDF</button>{% endif %}
+      {% if e.sub_pdf %}<a class="btn" href="{{ root_prefix }}{{ e.dir }}{{ e.sub_pdf | urlencode }}" download="{{ e.sub_pdf }}">亚专科 PDF</a>{% endif %}
+      {% if e.sub_intro_text %}<button type="button" class="btn" data-copy="subintro-{{ e.slug }}">复制亚专科导读</button>{% endif %}
+    </div>
+    {% if is_evergreen or is_home %}<p class="permalink">本期永久链接：<a href="{{ root_prefix }}{{ e.path }}">{{ e.path | replace('index.html', '') }}</a></p>{% endif %}
+    <textarea id="wechat-{{ e.slug }}" readonly hidden>{{ e.wechat_text }}</textarea>
+    {% if e.sub_intro_text %}<textarea id="subintro-{{ e.slug }}" readonly hidden>{{ e.sub_intro_text }}</textarea>{% endif %}
+  </header>
+  {% with compact=False %}{% include "_issue_body.html" %}{% endwith %}
+</section>
+{% endfor %}
+{% endblock %}
