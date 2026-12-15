@@ -6349,5 +6349,2086 @@
  },
  "v3-2026-12|deepseek-chat|copy-express@c2|43112861": {
   "title_zh": "EMERALD-3研究的死亡与耐受性担忧"
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43181264": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": null,
+  "practice": 25,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43179929": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43179928": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 783,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166511": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166510": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166508": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166507": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166506": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166505": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166504": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166503": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166502": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166501": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166500": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166499": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166498": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172767": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172740": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172736": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172735": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172734": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172733": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172732": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172731": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172678": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 5637,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172233": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 388,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43172232": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171261": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171103": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171089": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171087": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171084": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171076": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171075": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43171074": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43170720": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 262,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43170719": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 258,
+  "practice": 21,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43170718": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43170714": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166948": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166947": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166946": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166945": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166941": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166940": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166939": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166938": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166937": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166934": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166527": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166526": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165351": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165201": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165196": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165193": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165188": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165168": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165165": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165163": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165162": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43165161": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159665": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159664": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159662": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159661": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159658": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159657": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159656": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159655": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159654": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159653": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159652": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159651": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147047": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147046": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147043": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147033": {
+  "kind": "research",
+  "design": 13,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166476": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": 34000,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160837": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160836": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160832": {
+  "kind": "research",
+  "design": 13,
+  "sample_size": 3336,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160831": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160813": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160810": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160809": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160808": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160807": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160804": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160238": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43160237": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159668": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 627,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159451": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159450": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159449": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159448": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159447": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": 17,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159446": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159106": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159102": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159101": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 6595,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159097": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159096": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159070": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43159068": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43158682": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 3448,
+  "practice": 21,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43158683": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43158512": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 537,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43155144": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 1100,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154635": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154634": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154632": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154631": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154630": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154617": {
+  "kind": "research",
+  "design": 26,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154139": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": 242,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43154138": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43153286": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149045": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149032": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149025": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149024": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149023": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149021": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149020": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149019": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43148586": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43148561": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43148560": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147724": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147576": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147571": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147570": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147548": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43147544": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43166477": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": 5898,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43173276": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 3031,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43173275": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43167390": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 15,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43167389": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43167388": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43161440": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": null,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149731": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149730": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-medicine@s2|43149729": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 8,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43158512": {
+  "title_zh": "Sacituzumab tirumotecan 治疗未经治疗的晚期三阴性乳腺癌",
+  "summary_zh": "3 期开放标签试验纳入 537 例未经治疗的晚期三阴性乳腺癌患者，随机接受 sacituzumab tirumotecan 或研究者选择的化疗。中位随访 13.2 个月，中位无进展生存期 12.1 个月 vs 6.0 个月（HR 0.41，95% CI 0.32–0.52；P<0.001）。≥3 级不良事件发生率 53.6% vs 56.3%。",
+  "takeaway_zh": "一线晚期三阴性乳腺癌 PFS 显著延长，但总生存数据尚不成熟。",
+  "rationale_zh": "3 期 RCT，n=537，PFS HR 0.41 → 支持该 ADC 用于未经治疗晚期 TNBC"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43159668": {
+  "title_zh": "阿奇霉素预防霍乱患者家庭接触儿童感染",
+  "summary_zh": "双盲、家庭随机、安慰剂对照试验纳入 402 户家庭 627 名 1–15 岁儿童，随机接受单剂阿奇霉素或安慰剂。7 天内培养确诊霍乱弧菌感染率 8.6% vs 21.4%（HR 0.41，95% CI 0.25–0.68；P<0.001）。未出现阿奇霉素耐药感染，耐药基因变化短暂。",
+  "takeaway_zh": "单剂阿奇霉素可降低家庭接触儿童霍乱感染风险，耐药变化短暂。",
+  "rationale_zh": "家庭随机 RCT，n=627，感染率 8.6% vs 21.4% → 支持家庭接触儿童药物预防"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43179928": {
+  "title_zh": "Iberdomide、达雷妥尤单抗和地塞米松对比达雷妥尤单抗、硼替佐米和地塞米松治疗复发或难治性多发性骨髓瘤（EXCALIBER-RRMM）：无进展生存期和更新微小残留病结果",
+  "summary_zh": "3 期开放标签试验纳入 800 例复发或难治性多发性骨髓瘤患者，随机接受 iberdomide、达雷妥尤单抗和地塞米松或达雷妥尤单抗、硼替佐米和地塞米松。中位随访 23.0 个月，中位无进展生存期 42.1 个月 vs 19.7 个月（HR 0.49，95% CI 0.39–0.61；P<0.0001）。3/4 级治疗中出现不良事件 95% vs 76%，最常见为中性粒细胞减少（82% vs 12%）。",
+  "takeaway_zh": "PFS 显著延长，但血液学毒性更高，需权衡获益与安全性。",
+  "rationale_zh": "3 期 RCT，n=800，PFS HR 0.49 → 支持 iberdomide 三联方案用于早期复发"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43172233": {
+  "title_zh": "Etentamig 对比标准可用疗法治疗复发或难治性多发性骨髓瘤（CERVINO）：一项开放标签、随机、3 期试验的中期分析结果",
+  "summary_zh": "3 期开放标签试验纳入 393 例三重暴露的复发或难治性多发性骨髓瘤患者，随机接受 etentamig 或标准可用疗法。中位随访 11.4 个月，总缓解率 74% vs 46%（率差 28.3 个百分点，95% CI 18.48–37.46；P<0.0001），中位无进展生存期未达到 vs 6.2 个月（HR 0.40，95% CI 0.29–0.54；P<0.0001）。3/4 级不良事件 71% vs 60%，细胞因子释放综合征 16% vs 0。",
+  "takeaway_zh": "Etentamig 显著改善缓解率和 PFS，但需管理 CRS 和感染风险。",
+  "rationale_zh": "3 期 RCT，n=393，ORR 74% vs 46%，PFS HR 0.40 → 支持用于三重暴露 RRMM"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43158682": {
+  "title_zh": "脐带挤奶 vs 早期脐带结扎用于无活力晚期早产儿和足月儿：CORDMILK 随机临床试验",
+  "summary_zh": "脐带挤奶未降低无活力晚期早产儿和足月儿中重度缺氧缺血性脑病或住院死亡复合结局（16.3% vs 15.7%，aOR 1.10）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43170720": {
+  "title_zh": "急性缺血性卒中血管内取栓术中动脉内冷盐水输注：随机临床试验",
+  "summary_zh": "动脉内冷盐水组 90 天功能独立率 54.7%，高于常温盐水组的 39.8%（aRR 1.36）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43181264": {
+  "title_zh": "乌干达东部镰状细胞贫血儿童每周双氢青蒿素-哌喹 vs 磺胺类药物的疟疾化学预防（H-PRIME）：多中心、开放标签、析因随机 3 期试验",
+  "summary_zh": "每周双氢青蒿素-哌喹较每月磺胺多辛-乙胺嘧啶降低疟疾相关住院（RR 0.45）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43170719": {
+  "title_zh": "急性缺血性卒中血管内取栓术中选择性动脉内冷却：FOCUS 随机临床试验",
+  "summary_zh": "取栓术中动脉内冷盐水输注未显著改善 90 天功能结局（aOR 1.16，P=0.51）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43159101": {
+  "title_zh": "他汀用于男性心血管病一级预防的长期遗留效应：西苏格兰冠状动脉预防研究",
+  "summary_zh": "普伐他汀治疗平均 4.9 年，25.9 年后心血管死亡仍低 16%（RR 0.84）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43155144": {
+  "title_zh": "高危 HR+/HER2- 早期乳腺癌新辅助内分泌治疗联合瑞波西利：2 期 RIBOLARIS 试验",
+  "summary_zh": "1,100 例高危 HR+/HER2- 早期乳腺癌接受 6 个月新辅助瑞波西利联合内分泌治疗，1,055 例可评估者中 51.8% 达到复合复发风险低标准并免除辅助化疗。新辅助期间疾病进展 1.9%，≥3 级不良事件 57.6%。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43172678": {
+  "title_zh": "monarchE 试验中 HR+、HER2- 早期乳腺癌辅助阿贝西利获益的多组学决定因素",
+  "summary_zh": "monarchE 试验中位随访 6.3 年，阿贝西利联合内分泌治疗较单用内分泌治疗改善侵袭性疾病无生存（HR 0.73，95% CI 0.66-0.82）。获益在多数基因组改变中保留，但 MYC、CCNE2、RB1 改变者例外。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43173276": {
+  "title_zh": "高负担地区暴露接触者中近即时血液检测预测结核发病的准确性与临床效用",
+  "summary_zh": "3,031 名家庭接触者中 12 个月内 66 例发病；在 WHO 最低 75% 特异性阈值下，Xpert MTB Host Response 敏感性 61%，血红蛋白 37%。Xpert MTB Host Response 与 C 反应蛋白并联将敏感性提高至 76%（特异性 59%）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43148560": {
+  "title_zh": "多组学 cfDNA 分析揭示 dMMR 晚期子宫内膜癌的分子分型与免疫治疗结局",
+  "summary_zh": "PHAEDRA 试验中，cfDNA 分析可区分 MMR 分子亚型：遗传性或散发性 MMR 突变者应答率 100%，MLH1 甲基化者 39%。基线 ctDNA 检出与更差的无进展生存相关，早期治疗动态反映长期获益。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43149729": {
+  "title_zh": "内毛细胞靶向 AAV 基因治疗 DFNB9 先天性耳聋：单臂试验",
+  "summary_zh": "8 例 DFNB9 患者接受低剂量 AAV-WM04-hOTOF 耳蜗内注射，26 周内无剂量限制性毒性，49 例不良事件均完全缓解。所有治疗耳听力改善，ABR 阈值从 94.4±0.6 降至 41.3±6.3 dB nHL。"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43179929": {
+  "title_zh": "Iberdomide为多发性骨髓瘤开辟新获批路径"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43166499": {
+  "title_zh": "Survodutide与心脏：心血管安全性确立，MACE减少未证实"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43172740": {
+  "title_zh": "流感住院达创纪录水平：今年激增原因何在？"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43172736": {
+  "title_zh": "WHO警告：疟疾病例与死亡上升，防控进展停滞"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43172735": {
+  "title_zh": "尼泊尔洪灾：幸存者缺乏清洁用水，霍乱暴发引担忧"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43172232": {
+  "title_zh": "Etentamig靶向BCMA治疗多发性骨髓瘤：平衡安全性与疗效"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43166948": {
+  "title_zh": "NICE批准寄生虫性眼感染新疗法"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43166941": {
+  "title_zh": "产科安全：英格兰承诺为所有孕妇配备指定助产士"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43166938": {
+  "title_zh": "综述提示：英格兰五分之一急诊就诊属“非紧急”"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43166526": {
+  "title_zh": "心肌梗死新通用定义在全球的采用"
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43167950": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 455,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43161963": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 2191,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43159112": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 605529,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43159108": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43159105": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 38577,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43159095": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43159094": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43159654": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43159651": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43161480": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43161368": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43155144": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 1100,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43181258": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43172656": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": null,
+  "practice": 25,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43172655": {
+  "kind": "research",
+  "design": 13,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43172654": {
+  "kind": "research",
+  "design": 13,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43166654": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 307,
+  "practice": 21,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43166542": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43166541": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43160671": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 30,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43160317": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43160316": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43154178": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43148971": {
+  "kind": "research",
+  "design": 26,
+  "sample_size": 5039,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43148970": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43148969": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43144697": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43144696": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43144695": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43144694": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43181340": {
+  "kind": "research",
+  "design": 13,
+  "sample_size": 71,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43181339": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43180142": {
+  "kind": "research",
+  "design": 13,
+  "sample_size": 29,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43180141": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 290,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43180140": {
+  "kind": "research",
+  "design": 26,
+  "sample_size": 4720,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43172449": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43148871": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 397,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43148870": {
+  "kind": "research",
+  "design": 13,
+  "sample_size": 60,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43160600": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 124,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43160599": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 20314,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43179273": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43179272": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43170775": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43166801": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43164799": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43158651": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43154209": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 182814,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43152833": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43152832": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43148863": {
+  "kind": "research",
+  "design": 26,
+  "sample_size": 5248,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43147146": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43147145": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-surgery@s2|43147144": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43161963": {
+  "title_zh": "胃底折叠术后解剖失败模式：反流生理、自然病程与再次手术",
+  "summary_zh": "回顾性分析 2191 例腹腔镜胃底折叠术后患者，278 例（12.7%）出现内镜证实的解剖失败，平均随访 74 个月。复合疝出+断裂型就诊最晚（中位 70.2 个月）、DeMeester 评分最高（41.2）、满意度最低（29.1%）、再次手术率最高（79.8%），且与再次手术独立相关（OR 4.21，95% CI 1.32–13.42）。",
+  "takeaway_zh": "解剖失败分四种表型，复合型反流负担最重、再手术风险最高。",
+  "rationale_zh": "回顾性队列，n=2191，失败率 12.7% → 提示需按解剖表型分层评估再手术"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43155144": {
+  "title_zh": "高危 HR+/HER2- 早期乳腺癌新辅助内分泌治疗联合瑞波西利：2 期 RIBOLARIS 试验",
+  "summary_zh": "2 期 RIBOLARIS 试验纳入 1100 例临床高危 II 期 HR+/HER2- 早期乳腺癌患者，接受 6 个月新辅助瑞波西利联合内分泌治疗。1055 例可评估患者中 547 例（51.8%，95% CI 48.8–54.8）达到复合复发风险低标准并免除辅助化疗；新辅助期间疾病进展 1.9%（95% CI 1.1–2.7）。",
+  "takeaway_zh": "过半高危患者可据治疗后基因组评估免除化疗，但 DMFS 数据尚未成熟。",
+  "rationale_zh": "2 期单臂，n=1100，51.8% 达低风险标准 → 化疗豁免决策的前瞻性整合可行"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43159112": {
+  "title_zh": "关节置换术移出 Medicare 仅住院清单的影响",
+  "summary_zh": "回顾性队列（堆叠双重差分）纳入 605 529 例关节置换术（503 135 名受益人），分析 TKA、THA、TSA 移出 Medicare 仅住院清单前后各 2 年。移出后门诊比例上升 36.0 个百分点（95% CI 35.7–36.3），每例 30 天 Medicare 总支付下降 1778 美元（95% CI −1995 至 −1560），受益人自付增加 85 美元（95% CI 67–103）；30 天复合并发症、再入院及急诊就诊无显著变化。",
+  "takeaway_zh": "移出仅住院清单后医保支出下降，短期结局未变差，但患者自付上升。",
+  "rationale_zh": "大样本队列，n=605 529，门诊比例 +36.0 个百分点 → 政策效果与费用转移证据"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43159105": {
+  "title_zh": "颈动脉内膜切除术 vs 经股动脉支架 vs 经颈动脉血运重建预防卒中",
+  "summary_zh": "回顾性队列纳入 38 577 例无症状颈动脉狭窄患者（CEA 24 917 例、TFCAS 3197 例、TCAR 10 463 例）。Kaplan-Meier 6 年卒中风险 CEA 10.4%、TFCAS 16.3%、TCAR 10.6%；以 CEA 为参照，TFCAS 校正 HR 1.39（95% CI 1.14–1.68），TCAR 0.97（95% CI 0.84–1.13）。",
+  "takeaway_zh": "无症状颈动脉狭窄长期卒中风险 CEA 与 TCAR 相近，TFCAS 较高。",
+  "rationale_zh": "登记队列，n=38 577，TFCAS 卒中风险高于 CEA → 术式选择需权衡"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43161480": {
+  "title_zh": "FDA IDE 跨洲远程手术试验：弥合手术可及性差距",
+  "summary_zh": "FDA IDE 临床试验（NCT07130708）评估美国与安哥拉之间机器人远程手术的可行性与安全性。前瞻性队列中所有手术均完成，无网络相关中断或严重围手术期并发症。",
+  "takeaway_zh": "跨洲远程手术在预设框架下可重复完成，无网络中断或严重并发症。",
+  "rationale_zh": "前瞻性 IDE 试验，跨洲远程手术 → 为偏远地区手术可及性提供框架"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43167950": {
+  "title_zh": "儿童脑损伤指南（kBIG）在区域创伤网络中的前瞻性验证",
+  "summary_zh": "前瞻性多中心研究纳入455例儿童TBI，按kBIG 0-3分级；低危（kBIG 0-1）患者无神经外科干预（0/196，95% CI 0%-1.87%），98%的神经外科干预发生在kBIG 3。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43159651": {
+  "title_zh": "冠状动脉旁路移植术",
+  "summary_zh": "综述指出CABG手术死亡率低，多数患者症状与生活质量显著改善，但多动脉桥、非接触静脉获取等技术未一致改善结局，女性和非白人患者结果有待提高。"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43172656": {
+  "title_zh": "结肠镜检查性能指标：欧洲胃肠内镜学会（ESGE）质量改进倡议——2026年更新",
+  "summary_zh": "ESGE更新结肠镜性能指标：近端锯齿状息肉检出率替代息肉检出率，冷圈套切除用于<10 mm息肉，监测直接相关不良事件，推荐CO2注气并记录，删除切除部位标记和高级成像评估两项指标。",
+  "rationale_zh": "学会指南更新，明确质量指标调整 → 影响结肠镜质控与报告规范"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43148971": {
+  "title_zh": "胃ESD术后钾离子竞争性酸阻滞：伏诺拉生优于质子泵抑制剂？系统综述与荟萃分析",
+  "summary_zh": "荟萃分析纳入21项研究（10项RCT），2550例用伏诺拉生、2489例用PPI；总体延迟出血OR 0.70（95% CI 0.55-0.88），但仅RCT分析OR 0.68（95% CI 0.35-1.34）无统计学意义；穿孔和瘢痕形成无差异。",
+  "rationale_zh": "系统综述/Meta，n=5039，总体OR 0.70但RCT不显著 → 提示需设计良好的RCT验证"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43166654": {
+  "title_zh": "实施基于证据的结直肠内镜切除术后迟发性出血管理算法减少结肠镜使用：前瞻性多中心研究",
+  "summary_zh": "前瞻性多中心前后对照研究纳入307例患者，实施风险分层管理后结肠镜使用率从72.9%降至59.3%（调整绝对风险降低14.5个百分点，95% CI 4.4-24.6），近期出血征象检出比例从56.9%升至72.7%（P=0.019），未增加不良结局。",
+  "rationale_zh": "前瞻性多中心前后对照，n=307，结肠镜使用减少14.5个百分点 → 支持风险分层选择性使用结肠镜"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43180140": {
+  "title_zh": "内镜黏膜下剥离术后选择性当日出院的安全性与可行性：系统综述与荟萃分析",
+  "summary_zh": "系统综述与荟萃分析纳入10项研究共4720例患者，比较内镜黏膜下剥离术（ESD）后当日出院（SDD）与住院。再入院率（RR 0.75，95% CI 0.39–1.44）、重复内镜、术中及术后出血、穿孔均无显著差异；当日出院组需手术（RR 0.36，95% CI 0.15–0.88）和术中穿孔（RR 0.12，95% CI 0.02–0.60）观察率更低。",
+  "rationale_zh": "荟萃分析，n=4720，再入院等无显著增加 → 支持风险分层当日出院路径"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43148871": {
+  "title_zh": "基于眼动追踪周边视野引导的结肠镜检查后监测与息肉切除负担：EYE-SIGHT 随机对照试验事后分析",
+  "summary_zh": "EYE-SIGHT 随机对照试验事后分析纳入397例患者（617处病变），评估周边视野引导对监测分类及非肿瘤性息肉切除的影响。引导组检出任何肿瘤性病变的比值更高（57.1% vs 42.2%），但高危监测分类无显著增加（23.7% vs 21.6%）；非肿瘤性病变切除更频繁（0.30 vs 0.14/次结肠镜），其中83.3%与82.1%为≤5 mm微小病变。",
+  "rationale_zh": "RCT事后分析，n=397，肿瘤检出增加但高危分类未增 → 提示需结合光学诊断减少不必要切除"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43180141": {
+  "title_zh": "球囊内镜与超声内镜引导胆道引流治疗术后复发恶性胆道梗阻的临床结局比较：非随机多中心观察性研究",
+  "summary_zh": "日本16家医院回顾性研究比较超声内镜引导胆道引流（EUS-BD，99例）与球囊内镜辅助ERCP（BE-ERCP，191例）治疗术后复发恶性胆道梗阻。EUS-BD组中位操作时间更短（40 vs 60分钟，P<0.001），技术成功（97% vs 73%）与临床成功（87% vs 67%）更高（均P<0.001）；总体及严重不良事件相当（20% vs 16%，2.0% vs 1.6%）。",
+  "rationale_zh": "多中心回顾性，n=290，EUS-BD成功率高、时间短 → 为改道解剖患者提供替代选择"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43160599": {
+  "title_zh": "多基因风险评分可能改善肺癌筛查中的患者识别与风险分层",
+  "summary_zh": "单中心生物样本库回顾性分析20,314例接受低覆盖全基因组测序者，按吸烟史分层并应用肺癌多基因风险评分（PRS）。肺癌总患病率1.59%（324/20,314）；从不吸烟、吸烟但不符合筛查标准、符合标准者患病率分别为0.48%、2.76%、9.37%（P-trend<0.001）。各吸烟层内PRS越高患病率与相对风险越高；符合筛查标准且高PRS者风险为从不吸烟者的39倍。",
+  "rationale_zh": "回顾性，n=20,314，PRS在各吸烟层内进一步分层 → 提示可识别筛查标准外的高危人群"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43160600": {
+  "title_zh": "基于肿瘤信息的全基因组ctDNA检测预测早期可切除非小细胞肺癌复发的临床性能",
+  "summary_zh": "回顾性分析124例I–III期可切除NSCLC术后早期窗口（术后1周至3个月）ctDNA，12.9%（16/124）为MRD阳性，与更差的无复发生存（HR 6.94，p<0.001）和总生存（HR 6.35，p=0.016）相关；多变量分析中MRD状态为RFS最强预后因素（HR 22.44，p<0.0001）。根治性治疗后监测期182例中17.6%（32/182）MRD阳性，其中84.4%复发，RFS HR 60.45、OS HR 13.66（均p<0.0001）。",
+  "rationale_zh": "回顾性，n=124/182，MRD阳性与复发风险显著相关 → 支持术后风险分层与纵向监测"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43148863": {
+  "title_zh": "儿童青光眼视力预后的预后因素：系统综述与荟萃分析",
+  "summary_zh": "系统综述与荟萃分析纳入25项研究（7,035眼，5,248例患儿）。角膜水平直径>14 mm（aHR 1.32，95% CI 1.03–1.69）、基线眼压每升高1 mmHg（aHR 1.03，1.01–1.05）及≥2次青光眼手术（aOR 12.64，1.97–81.00）与视力不良风险升高相关；双眼发病风险较低（aHR 0.62，0.44–0.86）。证据确定性低至极低。",
+  "rationale_zh": "系统综述/荟萃分析，25项研究、7,035眼 → 提示角膜直径、眼压、手术次数与儿童青光眼视力预后相关"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43166801": {
+  "title_zh": "早产儿视网膜病变抗VEGF治疗与激光治疗的神经发育结局比较",
+  "summary_zh": "回顾性多中心队列（目标试验模拟）纳入3,726例ROP早产儿，倾向评分匹配后抗VEGF组与激光组各1,224例。中位随访2.8年与3.3年，抗VEGF与脑瘫、认知/语言迟缓、ADHD、癫痫及孤独症风险无显著关联；运动迟缓风险轻度升高（20.7% vs 18.4%，HR 1.20，95% CI 1.00–1.44，p=0.05）。",
+  "rationale_zh": "多中心队列，匹配后各1,224例 → 抗VEGF与激光多数神经发育结局相似"
+ },
+ "v3-2026-12|deepseek-chat|copy-sub@c2|43154209": {
+  "title_zh": "房角切开术后快速再手术：美国眼科学会 IRIS® 登记与 Epic Cosmos 研究",
+  "summary_zh": "回顾性队列研究基于 IRIS 与 Epic Cosmos 两个数据库，分别纳入 155,852 眼与 26,962 眼行房角切开术的患者。IRIS 中 832/155,852（0.53%）眼、Epic Cosmos 中 232/26,962（0.86%）眼在术后 6 周内再手术；男性、重度青光眼与较高基线眼压增加再手术风险。",
+  "rationale_zh": "回顾性队列，IRIS 155,852 眼、Epic Cosmos 26,962 眼，快速再手术 0.53% 与 0.86% → 提示再手术少见，风险因素可识别"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43159654": {
+  "title_zh": "膀胱癌围手术期使用恩诺单抗维多汀（Enfortumab Vedotin）"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43159108": {
+  "title_zh": "经股动脉支架置入术落后于 CREST 试验"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43161368": {
+  "title_zh": "人形机器人完成外科首例，下一步走向何方？"
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43181379": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43180180": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 288,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43180178": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43179919": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 255,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43180456": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43172883": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": 537,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43172212": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43171549": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43171547": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 487,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43171163": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": 12,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43167396": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43167395": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 126,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43166518": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43166517": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43166516": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165839": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165838": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165837": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165825": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165736": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 1125,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165199": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165171": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 2366603,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165169": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 616562,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43165167": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43164535": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 195,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43164149": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": 27,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43161460": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43161459": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43161458": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43161457": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43160379": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 412,
+  "practice": 25,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43160232": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 670,
+  "practice": 21,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43160202": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43160201": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43159681": {
+  "kind": "research",
+  "design": 30,
+  "sample_size": 450,
+  "practice": 21,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43159635": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43159634": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43159633": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43158273": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": 28,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43158177": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43155189": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43154254": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43154253": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43154167": {
+  "kind": "research",
+  "design": 26,
+  "sample_size": 3704,
+  "practice": 14,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43153608": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43153595": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43153594": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 4621,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43153590": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 12
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43161653": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43149703": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43149702": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43149701": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 6
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43149700": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43149699": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43148127": {
+  "kind": "research",
+  "design": 24,
+  "sample_size": 1788,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43148122": {
+  "kind": "short",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 25
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43148110": {
+  "kind": "research",
+  "design": 18,
+  "sample_size": 274,
+  "practice": 14,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|screen-oncology@s2|43173451": {
+  "kind": "research",
+  "design": 8,
+  "sample_size": null,
+  "practice": 8,
+  "relevance": 18
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43180180": {
+  "title_zh": "达雷妥尤单抗联合 KRd 方案治疗新诊断多发性骨髓瘤：ADVANCE 随机临床试验",
+  "summary_zh": "开放标签 2 期 RCT 纳入 288 例新诊断多发性骨髓瘤患者，随机接受达雷妥尤单抗+KRd 或 KRd。主要终点 MRD 阴性率 54.7% vs 27.9%（校正 OR 3.18，95% CI 1.94–5.23，P<0.001）；中位随访 26.7 个月，PFS 获益（校正 HR 0.35，95% CI 0.16–0.77，P=0.009）。3/4 级中性粒细胞减少 19.9% vs 13.4%。",
+  "takeaway_zh": "达雷妥尤单抗+KRd 使 MRD 阴性率约翻倍并改善 PFS，安全性无新信号。",
+  "rationale_zh": "2 期 RCT，n=288，MRD 阴性率翻倍、PFS 改善 → 支持进一步评估"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43160379": {
+  "title_zh": "177Lu-PNT2002 对比阿比特龙或恩扎卢胺治疗 PSMA 阳性转移性雄激素通路调节耐药前列腺癌：3 期随机对照 SPLASH 试验",
+  "summary_zh": "国际 3 期开放标签 RCT 纳入 412 例 PSMA-PET 阳性、化疗初治的 mAPMR 前列腺癌患者，2:1 随机接受 177Lu-PNT2002 或 ARPI 换药。主要终点 rPFS 显著改善（HR 0.71，95% CI 0.55–0.92，P=0.0088；中位 9.5 vs 6.0 个月）；OS 无差异（HR 1.17，95% CI 0.88–1.54，P=0.2730）；≥3 级 TEAE 30.5% vs 40.0%。",
+  "takeaway_zh": "PSMA 靶向放射性配体延长 rPFS，OS 未获益，交叉治疗或影响解读。",
+  "rationale_zh": "3 期 RCT，n=412，rPFS HR 0.71 → 支持 PSMA 靶向放射配体治疗"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43160232": {
+  "title_zh": "纳武利尤单抗联合伊匹木单抗对比铂类化疗一线治疗不可切除或转移性尿路上皮癌（CheckMate 901）：随机、开放标签、3 期试验",
+  "summary_zh": "开放标签 3 期 RCT 纳入 706 例不可切除或转移性尿路上皮癌患者，1:1 随机接受纳武利尤单抗+伊匹木单抗或铂类化疗。顺铂不耐受人群 OS 19.1 vs 13.2 个月（HR 0.79，98.27% CI 0.61–1.01，P=0.025，未达预设界值 0.017）；PD-L1≥1% 人群 OS 17.2 vs 15.2 个月（HR 0.87，97.48% CI 0.61–1.23，P=0.36）。3–4 级治疗相关不良事件 48% vs 70%。",
+  "takeaway_zh": "双免疫一线未达主要终点，不支持在未选择人群中替代铂类化疗。",
+  "rationale_zh": "3 期 RCT，n=706，两个主要终点均未达到 → 不支持一线双免疫"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43159681": {
+  "title_zh": "吉西他滨膀胱内系统（gem-iDRS）联合西利单抗对比三联疗法治疗肌层浸润性膀胱癌：随机 3 期 SunRISe-2 试验",
+  "summary_zh": "开放标签 3 期 RCT 纳入 450 例不适合或拒绝根治性膀胱切除术的 cT2–T4a N0M0 肌层浸润性膀胱癌患者，1:1 随机接受 gem-iDRS+西利单抗或三联疗法。第 18 周 ORR 70.3% vs 77.6%，BI-EFS 的 HR 1.76（95% CI 1.11–2.77），有利于三联疗法；≥3 级治疗相关不良事件 26.8% vs 32.0%。",
+  "takeaway_zh": "gem-iDRS+西利单抗未优于三联疗法，保膀胱新方案未获支持。",
+  "rationale_zh": "3 期 RCT，n=450，BI-EFS HR 1.76 不利于试验组 → 三联疗法仍为对照"
+ },
+ "v3-2026-12|deepseek-chat|copy-must@c2|43164535": {
+  "title_zh": "早期 HER2 阳性乳腺癌新辅助系统治疗后达临床完全缓解省略手术：单臂确证性试验 JCOG1806（AMATERAS-BC）",
+  "summary_zh": "多中心单臂确证性试验纳入 342 例 cT1–2N0M0 HER2 阳性早期乳腺癌患者，新辅助系统治疗后达方案定义 cCR 者（195 例）省略乳腺及腋窝手术，接受全乳放疗加瘤床补量及抗 HER2 治疗。中位随访 4.3 年，3 年 DMFS 98.5%（95% CI 95.3–99.5），超过预设阈值 93.0%；3 年 OS 99.0%；局部区域复发 5 例，3 年累积发生率 1.5%。",
+  "takeaway_zh": "严格筛选 cCR 患者省略手术，3 年 DMFS 达 98.5%，局部复发率低。",
+  "rationale_zh": "单臂确证试验，n=342，3 年 DMFS 98.5% 超阈值 → 支持省略手术选项"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43154167": {
+  "title_zh": "晚期低阳性PD-L1非小细胞肺癌一线免疫联合化疗 vs 免疫单药：系统综述与重建个体数据荟萃分析",
+  "summary_zh": "纳入16项RCT共3975例PD-L1 TPS 1-49%的晚期NSCLC患者，比较免疫联合化疗与免疫单药。中位随访44.5个月，联合化疗中位OS 21.6个月 vs 单药13.1个月（HR 0.67，95% CI 0.61-0.74），5年OS率22.5% vs 11.7%。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43165736": {
+  "title_zh": "低剂量他莫昔芬治疗6个月后乳腺密度降低的长期持续性：随机临床试验二次分析",
+  "summary_zh": "KARISMA试验二次分析纳入1125例女性，6个月低剂量他莫昔芬后密度应答者中，绝经后女性密度降低持续5年（比值0.53-0.68），绝经前仅33%持续。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43148127": {
+  "title_zh": "LC-SHIELD：人工智能引导的亚洲高危从不吸烟者肺癌筛查前瞻性研究",
+  "summary_zh": "AI初筛使41.7%受检者转诊放射科，中位随访16个月检出肺癌1.9%，其中91%为I期。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43167395": {
+  "title_zh": "Brenetafusp（PRAME靶向TCR双特异性）治疗晚期实体瘤：1/2期试验剂量递增队列结果",
+  "summary_zh": "126例HLA-A*02:01阳性晚期实体瘤患者接受brenetafusp单药，未确定MTD，最常见不良事件为1-2级细胞因子释放综合征和皮疹；≥20 μg组99例中11%部分缓解、54%疾病控制。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43165169": {
+  "title_zh": "浸润性小叶癌与导管癌乳腺癌死亡的时间依赖性差异",
+  "summary_zh": "基于SEER的队列纳入616 562例I–III期乳腺癌，中位随访17.3年。ILC较IDC的5年调整BCSM更低（7.2% vs 8.7%），30年更高（24.3% vs 21.0%）；20–25年亚分布HR 1.47（95% CI 1.31–1.65）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43181379": {
+  "title_zh": "AURIGA研究最终分析：新诊断多发性骨髓瘤移植后达雷妥尤单抗联合来那度胺维持治疗",
+  "summary_zh": "3期AURIGA研究长期随访（中位58.2个月）显示，D-R较R维持显著提高MRD阴性转化率（10⁻⁵：61.6% vs 29.7%）并改善PFS（54个月率67.0% vs 52.7%；HR 0.60）。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43171547": {
+  "title_zh": "循环肿瘤细胞作为新诊断轻链型淀粉样变性的预后生物标志物",
+  "summary_zh": "前瞻性队列487例AL淀粉样变性中56%可检出CTCs，多变量分析显示CTCs对EFS和OS具独立预后价值，并在验证队列中重现。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43179919": {
+  "title_zh": "基于个体化基因组信息的急性髓系白血病复发预测",
+  "summary_zh": "多中心非随机研究纳入255例AML完全缓解患者，移植前pMRD阴性者12个月累积复发率1% vs 22%（HR 0.13），18个月OS 94% vs 75%。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43153594": {
+  "title_zh": "局部横纹肌肉瘤国际统一风险分层：北美与欧洲协作组汇总分析",
+  "summary_zh": "汇总10项试验4 621例局部横纹肌肉瘤，模型识别6个独立预后变量，将患者分为4个风险组，5年EFS分别为91.4%、78.0%、65.3%和48.5%。"
+ },
+ "v3-2026-12|deepseek-chat|copy-glance@c2|43165171": {
+  "title_zh": "糖尿病前期血糖轨迹与胰腺癌风险",
+  "summary_zh": "香港全港健康记录回顾性队列纳入 2 366 603 例成人，中位随访 7.5 年，4796 例发生胰腺癌。随访 3 年内，糖尿病前期（aHR 1.96，95% CI 1.75–2.19）与糖尿病（aHR 4.39，95% CI 3.93–4.91）均与胰腺癌风险升高相关，3 年后关联减弱。"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43155189": {
+  "title_zh": "多发性骨髓瘤的双特异性抗体靶向治疗"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43180178": {
+  "title_zh": "达雷妥尤单抗联合KRd方案治疗初诊骨髓瘤研究概要"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43165825": {
+  "title_zh": "晚期肺外神经内分泌癌：治疗应参照小细胞肺癌还是原发部位？"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43154253": {
+  "title_zh": "PERSEE还是按患者？重新思考PD-L1高表达非小细胞肺癌的治疗强化"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43148122": {
+  "title_zh": "应对日益复杂的抗Claudin18.2治疗格局"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43172212": {
+  "title_zh": "胶质瘤病毒治疗的临床应答与免疫组织及T细胞多样性相关"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43166517": {
+  "title_zh": "加勒比地区的宫颈癌"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43166516": {
+  "title_zh": "英格兰将常规开展基因组液体活检以发现癌症"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43161457": {
+  "title_zh": "肌层浸润性膀胱癌的围手术期免疫治疗"
+ },
+ "v3-2026-12|deepseek-chat|copy-express@c2|43149703": {
+  "title_zh": "三级淋巴结构需具备免疫功能方能带来免疫治疗获益"
  }
 }
