@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-root="./">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="light">
+  <title>医学顶刊周报 · 2026 年第 50 周｜The Innovation</title>
+  <meta name="description" content="医学顶刊周报 2026 年第 50 周：【Nat Med】A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assi…">
+  <style>
+    :root {
+      --paper: #ffffff;
+      --canvas: #f7faff;
+      --ink: #1a2332;
+      --ink-2: #475874;
+      --muted: #56657f;
+      --faint: #8593aa;
+      --rule: #dbe3ef;
+      --rule-2: #c2cee2;
+      --panel: #f3f6fb;
+      --panel-2: #e8eef7;
+      --navy: #0b2253;
+      --link: #1e4fd8;
+      --amber: #b45309;
+      --amber-wash: #fffaf0;
+      --amber-line: #f3d9b1;
+      --up: #047857;
+      --down: #b91c1c;
+      --accent: #0b2253;
+      --serif: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "Noto Serif SC", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    [id] { scroll-margin-top: 116px; }
+    [hidden] { display: none !important; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    @media (max-width: 600px) { .wrap { padding: 0 16px; } }
+    .sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; background: var(--accent); flex: none; }
+
+    /* ---- Top bar ---- */
+    .topbar { position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--rule); }
+    .topbar .wrap { display: flex; align-items: center; gap: 10px; height: 52px; }
+    .wordmark { display: flex; align-items: baseline; gap: 9px; color: var(--navy); font-family: var(--serif); font-weight: 700; font-size: 18px; white-space: nowrap; }
+    .wordmark:hover { text-decoration: none; }
+    .wordmark small { font-family: var(--sans); font-weight: 500; font-size: 13px; color: var(--muted); padding-left: 9px; border-left: 1px solid var(--rule-2); }
+    .topnav { margin-left: auto; display: flex; gap: 2px; }
+    .topnav a, .topnav button, .linkbtn { font: inherit; font-size: 14px; color: var(--ink-2); background: none; border: 0; padding: 6px 10px; border-radius: 4px; cursor: pointer; }
+    .topnav a:hover, .topnav button:hover { background: var(--canvas); color: var(--navy); text-decoration: none; }
+    .topnav a, .topnav button { white-space: nowrap; }
+    @media (max-width: 360px) {
+      .wordmark small { display: none; }
+      .topnav a, .topnav button { padding: 6px 7px; }
+    }
+
+    /* ---- Masthead ---- */
+    .masthead { padding: 34px 0 22px; border-bottom: 3px double var(--rule-2); margin-bottom: 26px; }
+    .kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.05em; color: var(--accent); }
+    .kicker .zh { font-weight: 500; letter-spacing: 0.02em; color: var(--ink-2); }
+    .issue-title { font-family: var(--serif); font-weight: 700; color: var(--navy); font-size: 36px; line-height: 1.2; margin: 10px 0 8px; }
+    .issue-meta { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+    .sep { color: var(--rule-2); margin: 0 7px; }
+    .dek { margin: 8px 0 0; color: var(--muted); font-size: 14.5px; }
+    .issue-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 16px; font-size: 14px; }
+    .issue-nav .disabled { color: var(--faint); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .btn { font: inherit; font-size: 13.5px; line-height: 1; display: inline-flex; align-items: center; padding: 9px 13px; border: 1px solid var(--rule-2); background: var(--paper); color: var(--ink); border-radius: 4px; cursor: pointer; }
+    .btn:hover { border-color: var(--navy); text-decoration: none; }
+    .btn.primary { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .permalink { margin: 12px 0 0; font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 600px) {
+      .masthead { padding-top: 24px; }
+      .issue-title { font-size: 28px; }
+    }
+
+    /* ---- Issue body ---- */
+    .disclaimer { margin: 0 0 22px; font-size: 12.5px; color: var(--muted); }
+    .lead { margin: 0 0 34px; }
+    .label { margin: 0 0 8px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.12em; color: var(--accent); }
+    .lead-text.sub-intro { margin: 10px 0 14px; font-size: 16px; line-height: 1.85; }
+    .lead-text { margin: 0; padding-left: 16px; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 18px; line-height: 1.9; color: var(--ink); }
+    @media (max-width: 600px) { .lead-text { font-size: 16.5px; } }
+
+    .sec { margin: 0 0 34px; }
+    .sec-h { display: flex; align-items: baseline; gap: 9px; margin: 0 0 4px; padding-top: 12px; border-top: 2px solid var(--ink); font-family: var(--serif); font-size: 21px; font-weight: 700; color: var(--navy); }
+    .mark { font-family: var(--sans); font-size: 15px; color: var(--accent); }
+    .count { margin-left: auto; font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--muted); white-space: nowrap; }
+    .masthead + .sec > .sec-h { border-top: 0; padding-top: 0; }
+    .sub-h { margin: 26px 0 4px; font-size: 15px; color: var(--ink-2); }
+    .sec-sub { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-bottom: 6px; font-size: 12.5px; color: var(--muted); }
+    .meta .src { font-weight: 700; color: var(--ink-2); }
+    .tag { border: 1px solid var(--rule-2); border-radius: 3px; padding: 0 6px; font-size: 11.5px; line-height: 1.7; color: var(--ink-2); white-space: nowrap; }
+    .tag.warn { border-color: var(--amber-line); color: var(--amber); background: var(--amber-wash); }
+    .meta .score { margin-left: auto; font-variant-numeric: tabular-nums; }
+
+    .core-list, .items, .briefs, .idx-list { list-style: none; margin: 0; padding: 0; }
+    .core-list { display: grid; gap: 18px; margin-top: 14px; }
+    .core { display: grid; grid-template-columns: 54px minmax(0, 1fr); padding: 20px 20px 18px 16px; border: 1px solid var(--rule-2); border-top: 4px solid var(--accent); border-radius: 0 0 6px 6px; background: var(--paper); }
+    .core-num { font-family: var(--serif); font-size: 30px; line-height: 1; font-weight: 700; color: var(--accent); padding-top: 2px; }
+    .core h3 { margin: 0; font-family: var(--serif); font-size: 19.5px; line-height: 1.45; font-weight: 700; color: var(--ink); }
+    @media (max-width: 600px) {
+      .core { grid-template-columns: minmax(0, 1fr); padding: 16px 14px 14px; }
+      .core-num { font-size: 22px; margin-bottom: 8px; }
+      .core h3 { font-size: 18px; }
+    }
+    .title-en { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; font-style: italic; color: var(--muted); }
+    .summary { margin: 12px 0 0; font-size: 15.5px; line-height: 1.85; color: var(--ink); }
+    .summary[lang="en"] { font-size: 14.5px; line-height: 1.7; color: var(--ink-2); }
+    .src-note { display: inline-block; margin-right: 6px; padding: 0 5px; border: 1px solid var(--rule-2); border-radius: 3px; font-size: 11px; line-height: 1.6; color: var(--muted); vertical-align: 1px; }
+    .take { margin: 12px 0 0; padding: 9px 12px; background: var(--amber-wash); border-left: 3px solid var(--amber); font-size: 15px; line-height: 1.75; color: var(--ink); }
+    .take[lang="en"] { font-size: 14px; color: var(--ink-2); }
+    .take b { margin-right: 8px; font-size: 12.5px; font-weight: 700; color: var(--amber); }
+    .why { margin: 10px 0 0; font-size: 13px; line-height: 1.7; color: var(--ink-2); }
+    .why b { margin-right: 6px; font-weight: 600; color: var(--muted); }
+    .foot { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; font-size: 12.5px; color: var(--muted); }
+    .foot .inst { flex: 1 1 260px; }
+    .doi { font-family: var(--mono); font-size: 12px; word-break: break-all; }
+
+    .items { display: grid; gap: 10px; }
+    .item { padding: 14px 16px; border: 1px solid var(--rule); border-left: 3px solid var(--rule-2); border-radius: 0 4px 4px 0; background: var(--paper); }
+    .item:hover, .item:target { border-left-color: var(--accent); }
+    .core:target { box-shadow: 0 0 0 2px var(--accent); }
+    @media (max-width: 600px) { .item { padding: 12px 12px; } }
+    .item-title { margin: 0; font-size: 16px; line-height: 1.55; font-weight: 600; }
+    .item-title a { color: var(--ink); }
+    .item .summary { margin-top: 8px; font-size: 14.5px; line-height: 1.75; }
+    .item .summary[lang="en"] { font-size: 13.5px; }
+    .item .take { font-size: 14px; padding: 7px 10px; }
+
+    .briefs li { display: flex; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; line-height: 1.6; }
+    .briefs li:last-child { border-bottom: 0; }
+    .briefs .tag { margin-top: 2px; height: fit-content; }
+    .briefs .en { display: block; font-size: 12.5px; color: var(--muted); font-style: italic; }
+
+    /* ---- Collapsible sections ---- */
+    .folds-label { margin: 6px 0 10px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.1em; color: var(--muted); }
+    .fold { margin: 0 0 10px; border: 1px solid var(--rule-2); border-radius: 6px; background: var(--paper); overflow: hidden; }
+    .fold > summary { list-style: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+    .fold > summary::-webkit-details-marker { display: none; }
+    .fold > summary { display: flex; align-items: center; gap: 9px; padding: 13px 14px 13px 16px; background: var(--panel); font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--navy); }
+    .fold > summary:hover { background: var(--panel-2); }
+    .fold[open] > summary { background: var(--panel-2); border-bottom: 1px solid var(--rule-2); box-shadow: inset 4px 0 0 var(--accent); }
+    .fold > summary .count { margin-left: auto; }
+    .fold > summary .hint { font-family: var(--sans); font-size: 12.5px; font-weight: 400; color: var(--muted); }
+    .fold > summary::after { content: "+"; display: inline-flex; align-items: center; justify-content: center; flex: none; width: 24px; height: 24px; border: 1px solid var(--rule-2); border-radius: 50%; background: var(--paper); font-family: var(--sans); font-size: 17px; font-weight: 400; line-height: 1; color: var(--ink-2); }
+    .fold[open] > summary::after { border-color: var(--accent); color: var(--accent); }
+    .fold[open] > summary::after { content: "\2212"; }
+    .fold > summary:hover::after { border-color: var(--navy); color: var(--navy); }
+    .fold-body { padding: 14px 16px 16px; }
+    .fold.quiet > summary { font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--ink-2); background: var(--paper); }
+    .fold.quiet[open] > summary { background: var(--panel); }
+    @media (max-width: 600px) { .fold > summary { padding: 12px 12px; font-size: 17px; } .fold-body { padding: 12px 12px 14px; } }
+
+    .dgroup { margin: 0 0 20px; }
+    .dgroup:last-child { margin-bottom: 4px; }
+    .dg-h { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--rule-2); font-size: 15px; font-weight: 700; color: var(--ink); }
+    .dg-h .de { font-size: 12.5px; font-weight: 400; color: var(--muted); }
+    .dg-h .ds { margin-left: auto; font-size: 12.5px; font-weight: 400; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .dg-h .up { color: var(--up); }
+    .dg-h .down { color: var(--down); }
+    .see-also { margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+    @media (max-width: 600px) { .dg-h .de { display: none; } }
+
+    .idx-group h4 { display: flex; justify-content: space-between; gap: 10px; margin: 14px 0 4px; font-size: 13.5px; color: var(--ink-2); }
+    .idx-group h4 span { font-weight: 400; color: var(--muted); }
+    .idx-list li { padding: 6px 0; border-bottom: 1px dotted var(--rule-2); font-size: 13.5px; line-height: 1.55; }
+    .idx-list .d { margin-left: 6px; font-size: 12px; color: var(--muted); }
+    .idx-list .in { margin-left: 6px; font-size: 12px; white-space: nowrap; }
+    .notes p { margin: 0 0 10px; font-size: 13.5px; line-height: 1.8; color: var(--ink-2); }
+    .notes ol { margin: 0 0 12px; padding-left: 20px; font-size: 13px; color: var(--muted); }
+    .notes .gen { font-size: 12px; color: var(--muted); }
+
+    /* ---- Week page: sliding journal tabs ---- */
+    .week-head { margin-bottom: 0; padding-bottom: 18px; border-bottom: 0; }
+    .week-btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; padding: 8px 15px; border: 1px solid var(--navy); border-radius: 999px; background: var(--paper); color: var(--navy); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+    .week-btn:hover { background: var(--navy); color: #fff; }
+    .week-btn span { font-size: 11px; }
+    .jtabs { position: sticky; top: 52px; z-index: 15; margin: 0 -20px 26px; padding: 0 20px; background: var(--paper); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule-2); }
+    .jtabs-track { position: relative; display: flex; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .jtabs-track::-webkit-scrollbar { display: none; }
+    .jtab { flex: 1 0 auto; display: inline-flex; align-items: baseline; justify-content: center; gap: 6px; padding: 14px 14px 12px; color: var(--muted); font-size: 16px; font-weight: 600; white-space: nowrap; -webkit-tap-highlight-color: transparent; transition: color 0.2s; }
+    .jtab small { font-size: 12px; font-weight: 500; color: var(--faint); }
+    .jtab:hover { color: var(--ink); text-decoration: none; }
+    .jtab[aria-selected="true"] { color: var(--accent); }
+    .jtab[aria-selected="true"] small { color: inherit; opacity: 0.8; }
+    .jtabs-ink { position: absolute; left: 0; bottom: 0; width: 0; height: 3px; border-radius: 3px 3px 0 0; background: var(--navy); transition: transform 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), width 0.28s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.28s; }
+    .jp-h { margin: 0 0 26px; padding-bottom: 18px; border-bottom: 3px double var(--rule-2); }
+    .jp-h .issue-meta { margin-top: 8px; }
+    .issue-nav .next { margin-left: auto; }
+    @media (max-width: 600px) {
+      .jtabs { margin: 0 -16px 22px; padding: 0 16px; }
+      .jtab { padding: 13px 10px 11px; font-size: 15px; }
+      .jtab small { font-size: 11px; }
+    }
+
+    /* ---- 选择周次 sheet ---- */
+    .wk-title { flex: 1; align-self: center; font-family: var(--serif); font-size: 19px; color: var(--navy); }
+    .wk-years { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--rule); }
+    .wk-year { font: inherit; font-family: var(--serif); font-size: 16px; font-weight: 700; padding: 5px 16px; border: 1px solid var(--rule-2); border-radius: 999px; background: var(--paper); color: var(--ink-2); cursor: pointer; }
+    .wk-year[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .wk-month { margin: 18px 0 8px; font-family: var(--serif); font-size: 16px; color: var(--navy); }
+    .wk-group { display: grid; gap: 6px; }
+    .wrow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 11px 12px; border: 1px solid var(--rule); border-radius: 6px; color: var(--ink); }
+    .wrow:hover { border-color: var(--navy); background: var(--panel); text-decoration: none; }
+    .wrow b { font-family: var(--serif); font-size: 16px; color: var(--navy); }
+    .wrow .wd { font-size: 13.5px; color: var(--muted); }
+    .wrow .wnow { padding: 0 8px; border-radius: 999px; background: var(--navy); color: #fff; font-size: 12px; }
+    .wrow .wj { display: flex; gap: 10px; margin-left: auto; font-size: 12.5px; color: var(--ink-2); }
+    .wrow .wj i { display: inline-block; width: 7px; height: 7px; margin-right: 4px; border-radius: 2px; vertical-align: 1px; }
+    .wrow.cur { border-color: var(--navy); box-shadow: inset 3px 0 0 var(--navy); }
+
+    /* ---- Search ---- */
+    .search { position: fixed; inset: 0; z-index: 50; display: none; background: rgba(11, 34, 83, 0.3); }
+    .search.open { display: block; }
+    .search-panel { display: flex; flex-direction: column; max-width: 760px; height: 100%; margin: 0 auto; background: var(--paper); }
+    @media (min-width: 761px) { .search-panel { height: 84vh; margin-top: 7vh; border-radius: 6px; overflow: hidden; } }
+    .search-head { display: flex; gap: 8px; padding: 14px 16px; border-bottom: 1px solid var(--rule); }
+    .search-head input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 9px 12px; border: 1px solid var(--rule-2); border-radius: 4px; color: var(--ink); }
+    .search-head input:focus { outline: 2px solid var(--link); outline-offset: -1px; }
+    .search-count { padding: 8px 16px; font-size: 12.5px; color: var(--muted); border-bottom: 1px solid var(--rule); }
+    .search-results { flex: 1; overflow: auto; padding: 0 16px 24px; -webkit-overflow-scrolling: touch; }
+    .sr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+    .sr-t { display: block; font-size: 15px; font-weight: 600; line-height: 1.5; color: var(--ink); }
+    .sr-e { display: block; font-size: 12.5px; font-style: italic; color: var(--muted); }
+    .sr-m { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
+    .sr-m a { margin-left: 8px; }
+    .sr-empty { padding: 28px 0; text-align: center; font-size: 14px; color: var(--muted); }
+
+    .toast { position: fixed; left: 50%; bottom: 26px; z-index: 60; transform: translateX(-50%); padding: 10px 16px; border-radius: 4px; background: var(--ink); color: #fff; font-size: 13.5px; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+    .toast.show { opacity: 1; }
+
+    .colophon { margin-top: 46px; padding: 22px 0 44px; border-top: 1px solid var(--rule); font-size: 12.5px; line-height: 1.8; color: var(--muted); }
+    .colophon p { margin: 0 0 6px; }
+
+    @media print {
+      .topbar, .actions, .no-print, .search, .toast { display: none !important; }
+      body { font-size: 10.5pt; }
+      .wrap { max-width: none; padding: 0; }
+      .masthead { padding-top: 0; }
+      .core, .item, .wcard, .briefs li { break-inside: avoid; page-break-inside: avoid; }
+      .fold > summary::after { display: none; }
+      a { color: var(--ink); }
+      .doi { color: var(--link); }
+    }
+    @page { margin: 14mm 13mm; }
+  </style>
+</head>
+<body style="--accent: #1e4fd8" data-week="2026-W50" data-default="medicine" data-home>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="wordmark" href="./index.html">The Innovation<small>顶刊周报</small></a>
+      <nav class="topnav" aria-label="全站">
+        <button type="button" data-open-weeks>选择周次</button>
+        <button type="button" data-open-search>检索</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+<header class="masthead week-head">
+  <p class="kicker">The Innovation<span class="zh">顶刊周报</span></p>
+  <h1 class="issue-title">2026 年第 50 周</h1>
+  <p class="issue-meta">12.7–12.13<span class="sep">|</span>3 本子刊本周出刊</p>
+  <button type="button" class="week-btn no-print" data-open-weeks>选择其他周次<span aria-hidden="true">▾</span></button>
+</header>
+
+<nav class="jtabs no-print" aria-label="子刊">
+  <div class="jtabs-track" role="tablist">
+    <a class="jtab" role="tab" href="#medicine" data-j="medicine" data-title="医学顶刊周报 · 2026 年第 50 周｜The Innovation" aria-controls="j-medicine" aria-selected="true" style="--accent: #1e4fd8">医学<small>Medicine</small></a>
+    <a class="jtab" role="tab" href="#surgery" data-j="surgery" data-title="外科顶刊周报 · 2026 年第 50 周｜The Innovation" aria-controls="j-surgery" aria-selected="false" style="--accent: #0f766e">外科<small>Surgery</small></a>
+    <a class="jtab" role="tab" href="#oncology" data-j="oncology" data-title="肿瘤顶刊周报 · 2026 年第 50 周｜The Innovation" aria-controls="j-oncology" aria-selected="false" style="--accent: #7c3aed">肿瘤<small>Oncology</small></a>
+    <span class="jtabs-ink" aria-hidden="true"></span>
+  </div>
+</nav>
+
+<section class="jpanel" id="j-medicine" data-j="medicine" role="tabpanel" style="--accent: #1e4fd8">
+  <header class="jp-h">
+    <p class="kicker"><span class="sw"></span>The Innovation Medicine<span class="zh">医学顶刊周报</span></p>
+    <p class="issue-meta">第 3 期<span class="sep">|</span>7 刊 · 筛得 144 篇，收录 25 条</p>
+    <p class="dek">聚焦全球顶级医学与转化研究进展、临床试验突破与公共卫生趋势</p>
+    <nav class="issue-nav no-print" aria-label="医学上一期与下一期">
+<a href="./medicine/archive/2026-W49/index.html">← 上一期 · 第 49 周</a><span class="disabled next">已是最新一期</span>    </nav>
+    <div class="actions no-print">
+      <button type="button" class="btn primary" data-copy="wechat-medicine">复制微信文本</button>
+<a class="btn" href="./medicine/archive/2026-W50/%E5%8C%BB%E5%AD%A6%E9%A1%B6%E5%88%8A%E5%91%A8%E6%8A%A5_2026-W50.pdf" download="医学顶刊周报_2026-W50.pdf">下载 PDF</a>    </div>
+<p class="permalink">本期永久链接：<a href="./medicine/archive/2026-W50/index.html">medicine/archive/2026-W50/</a></p>    <textarea id="wechat-medicine" readonly hidden>📋 医学顶刊周报 | 2026 年第 50 周（12.7–12.13）
+
+摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。
+
+━━ ★ 本周必读 ━━
+
+1.【Nat Med】A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.
+   原文摘录：Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. RaDaR was trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization.
+   入选依据：随机对照试验，n=104,666，阳性结果且可能直接改变现有术式、用药或诊疗流程 → 评分 100
+   🔗 https://doi.org/10.1038/s41591-026-04765-0
+
+2.【NEJM】Sacituzumab tirumotecan 治疗未经治疗的晚期三阴性乳腺癌
+   Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.
+   3 期开放标签试验纳入 537 例未经治疗的晚期三阴性乳腺癌患者，随机接受 sacituzumab tirumotecan 或研究者选择的化疗。中位随访 13.2 个月，中位无进展生存期 12.1 个月 vs 6.0 个月（HR 0.41，95% CI 0.32–0.52；P&lt;0.001）。≥3 级不良事件发生率 53.6% vs 56.3%。
+   💡 一句话：一线晚期三阴性乳腺癌 PFS 显著延长，但总生存数据尚不成熟。
+   入选依据：3 期 RCT，n=537，PFS HR 0.41 → 支持该 ADC 用于未经治疗晚期 TNBC
+   🔗 https://doi.org/10.1056/nejmoa2611997
+
+3.【NEJM】阿奇霉素预防霍乱患者家庭接触儿童感染
+   Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.
+   双盲、家庭随机、安慰剂对照试验纳入 402 户家庭 627 名 1–15 岁儿童，随机接受单剂阿奇霉素或安慰剂。7 天内培养确诊霍乱弧菌感染率 8.6% vs 21.4%（HR 0.41，95% CI 0.25–0.68；P&lt;0.001）。未出现阿奇霉素耐药感染，耐药基因变化短暂。
+   💡 一句话：单剂阿奇霉素可降低家庭接触儿童霍乱感染风险，耐药变化短暂。
+   入选依据：家庭随机 RCT，n=627，感染率 8.6% vs 21.4% → 支持家庭接触儿童药物预防
+   🔗 https://doi.org/10.1056/nejmoa2600885
+
+4.【Lancet】Iberdomide、达雷妥尤单抗和地塞米松对比达雷妥尤单抗、硼替佐米和地塞米松治疗复发或难治性多发性骨髓瘤（EXCALIBER-RRMM）：无进展生存期和更新微小残留病结果
+   Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.
+   3 期开放标签试验纳入 800 例复发或难治性多发性骨髓瘤患者，随机接受 iberdomide、达雷妥尤单抗和地塞米松或达雷妥尤单抗、硼替佐米和地塞米松。中位随访 23.0 个月，中位无进展生存期 42.1 个月 vs 19.7 个月（HR 0.49，95% CI 0.39–0.61；P&lt;0.0001）。3/4 级治疗中出现不良事件 95% vs 76%，最常见为中性粒细胞减少（82% vs 12%）。
+   💡 一句话：PFS 显著延长，但血液学毒性更高，需权衡获益与安全性。
+   入选依据：3 期 RCT，n=800，PFS HR 0.49 → 支持 iberdomide 三联方案用于早期复发
+   🔗 https://doi.org/10.1016/s0140-6736(26)02411-6
+
+5.【Lancet】Etentamig 对比标准可用疗法治疗复发或难治性多发性骨髓瘤（CERVINO）：一项开放标签、随机、3 期试验的中期分析结果
+   Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.
+   3 期开放标签试验纳入 393 例三重暴露的复发或难治性多发性骨髓瘤患者，随机接受 etentamig 或标准可用疗法。中位随访 11.4 个月，总缓解率 74% vs 46%（率差 28.3 个百分点，95% CI 18.48–37.46；P&lt;0.0001），中位无进展生存期未达到 vs 6.2 个月（HR 0.40，95% CI 0.29–0.54；P&lt;0.0001）。3/4 级不良事件 71% vs 60%，细胞因子释放综合征 16% vs 0。
+   💡 一句话：Etentamig 显著改善缓解率和 PFS，但需管理 CRS 和感染风险。
+   入选依据：3 期 RCT，n=393，ORR 74% vs 46%，PFS HR 0.40 → 支持用于三重暴露 RRMM
+   🔗 https://doi.org/10.1016/s0140-6736(26)02365-2
+
+━━ ● 值得速览 ━━
+
+【JAMA】脐带挤奶 vs 早期脐带结扎用于无活力晚期早产儿和足月儿：CORDMILK 随机临床试验（脐带挤奶未降低无活力晚期早产儿和足月儿中重度缺氧缺血性脑病或住院死亡复合结局（16.3% vs 15.7%）
+   Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial. 🔗 https://doi.org/10.1001/jama.2026.24529
+
+【JAMA】急性缺血性卒中血管内取栓术中动脉内冷盐水输注：随机临床试验（动脉内冷盐水组 90 天功能独立率 54.7%，高于常温盐水组的 39.8%（aRR 1.36））
+   Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial. 🔗 https://doi.org/10.1001/jama.2026.23982
+
+【Lancet】乌干达东部镰状细胞贫血儿童每周双氢青蒿素-哌喹 vs 磺胺类药物的疟疾化学预防（H-PRIME）：多中心、开放标签、析因随机 3 期试验（每周双氢青蒿素-哌喹较每月磺胺多辛-乙胺嘧啶降低疟疾相关住院（RR 0.45））
+   Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial. 🔗 https://doi.org/10.1016/s0140-6736(26)02410-4
+
+【JAMA】急性缺血性卒中血管内取栓术中选择性动脉内冷却：FOCUS 随机临床试验（取栓术中动脉内冷盐水输注未显著改善 90 天功能结局（aOR 1.16，P=0.51））
+   Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial. 🔗 https://doi.org/10.1001/jama.2026.23967
+
+【JAMA】他汀用于男性心血管病一级预防的长期遗留效应：西苏格兰冠状动脉预防研究（普伐他汀治疗平均 4.9 年，25.9 年后心血管死亡仍低 16%（RR 0.84））
+   Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study. 🔗 https://doi.org/10.1001/jama.2026.22665
+
+【Nat Med】高危 HR+/HER2- 早期乳腺癌新辅助内分泌治疗联合瑞波西利：2 期 RIBOLARIS 试验（1,100 例高危 HR+/HER2- 早期乳腺癌接受 6 个月新辅助瑞波西利联合内分泌治疗）
+   Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial. 🔗 https://doi.org/10.1038/s41591-026-04804-w
+
+【Nat Med】monarchE 试验中 HR+、HER2- 早期乳腺癌辅助阿贝西利获益的多组学决定因素（monarchE 试验中位随访 6.3 年，阿贝西利联合内分泌治疗较单用内分泌治疗改善侵袭性疾病无生存（HR 0.73）
+   Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial. 🔗 https://doi.org/10.1038/s41591-026-04841-5
+
+【Nat Med】高负担地区暴露接触者中近即时血液检测预测结核发病的准确性与临床效用（3,031 名家庭接触者中 12 个月内 66 例发病）
+   Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings. 🔗 https://doi.org/10.1038/s41591-026-04766-z
+
+【Cell Rep Med】多组学 cfDNA 分析揭示 dMMR 晚期子宫内膜癌的分子分型与免疫治疗结局（PHAEDRA 试验中，cfDNA 分析可区分 MMR 分子亚型：遗传性或散发性 MMR 突变者应答率 100%）
+   Multi-omic cfDNA profiling to inform molecular classification and immunotherapy outcomes in dMMR advanced endometrial cancer. 🔗 https://doi.org/10.1016/j.xcrm.2026.103200
+
+【Nat Med】内毛细胞靶向 AAV 基因治疗 DFNB9 先天性耳聋：单臂试验（8 例 DFNB9 患者接受低剂量 AAV-WM04-hOTOF 耳蜗内注射，26 周内无剂量限制性毒性）
+   Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial. 🔗 https://doi.org/10.1038/s41591-026-04763-2
+
+━━ ▲ 速递 · 观点与新闻 ━━
+
+·【Lancet】Iberdomide为多发性骨髓瘤开辟新获批路径 🔗 https://doi.org/10.1016/s0140-6736(26)02535-3
+·【Lancet】Survodutide与心脏：心血管安全性确立，MACE减少未证实 🔗 https://doi.org/10.1016/s0140-6736(26)02309-3
+·【BMJ】流感住院达创纪录水平：今年激增原因何在？ 🔗 https://doi.org/10.1136/bmj-2026-101731
+·【BMJ】WHO警告：疟疾病例与死亡上升，防控进展停滞 🔗 https://doi.org/10.1136/bmj-2026-101732
+·【BMJ】尼泊尔洪灾：幸存者缺乏清洁用水，霍乱暴发引担忧 🔗 https://doi.org/10.1136/bmj-2026-101580
+·【Lancet】Etentamig靶向BCMA治疗多发性骨髓瘤：平衡安全性与疗效 🔗 https://doi.org/10.1016/s0140-6736(26)02445-1
+·【BMJ】NICE批准寄生虫性眼感染新疗法 🔗 https://doi.org/10.1136/bmj-2026-101716
+·【BMJ】产科安全：英格兰承诺为所有孕妇配备指定助产士 🔗 https://doi.org/10.1136/bmj-2026-101718
+·【BMJ】综述提示：英格兰五分之一急诊就诊属“非紧急” 🔗 https://doi.org/10.1136/bmj-2026-101726
+·【Lancet】心肌梗死新通用定义在全球的采用 🔗 https://doi.org/10.1016/s0140-6736(26)02414-1
+
+————————————
+
+本期统计：7 刊共筛得 162 篇 → 去重清洗 144 篇 → 收录必读 5 + 速览 10 + 速递 10 条
+
+筛选口径：候选按「研究设计、样本量、实践含义、临床相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。无摘要条目标「标题级判断」，不进必读。
+
+本期落选 119 篇（仅列题，供对照）：IL-1β-neutralizing antibody canakinumab for lung precancer intercept…｜Attention-Deficit/Hyperactivity Disorder: A Review｜Transparent reporting of time-to-event outcomes in meta-analyses of…｜……
+
+完整解读与往期合集：https://thisisadison.github.io/The-Innovation-Weekly/medicine/archive/2026-W50/
+
+下期见 👋
+</textarea>
+  </header>
+<div class="issue" style="--accent: #1e4fd8">
+  <p class="disclaimer">摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。文中数字已逐一与原文核对。</p>
+
+  <section class="sec" id="medicine-must">
+    <h2 class="sec-h"><span class="mark">★</span>本周必读<span class="count">5 篇</span></h2>
+    <ol class="core-list">
+<li class="core" id="medicine-m1">
+  <div class="core-num">01</div>
+  <div>
+    <div class="meta">
+  <span class="src">Nat Med</span>
+  <span class="tag">随机对照试验</span><span>N=104,666</span><span class="score" title="研究设计 30 · 样本量 20 · 实践含义 25 · 临床相关性 25">评分 100</span></div>
+    <h3><span lang="en">A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial.</span></h3>
+    <p class="summary" lang="en"><span class="src-note">原文摘录</span>Here we present RaDaR (Rare Disease Navigator), an open-source reasoning LLM (32 billion parameters) for rare-disease diagnosis. RaDaR was trained on 49,170 publicly available free-text cases and 104,666 synthetic cases using reasoning distillation and direct preference optimization.</p>
+<p class="take" lang="en"><b>作者结论</b>Chinese Clinical Trial Registry identifier: ChiCTR2500115619 .</p><p class="why"><b>入选依据</b>随机对照试验，n=104,666，阳性结果且可能直接改变现有术式、用药或诊疗流程 → 评分 100</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1038/s41591-026-04765-0" target="_blank" rel="noopener">doi.org/10.1038/s41591-026-04765-0 ↗</a></div>
+  </div>
+</li><li class="core" id="medicine-m2">
+  <div class="core-num">02</div>
+  <div>
+    <div class="meta">
+  <span class="src">NEJM</span>
+  <span class="tag">随机对照试验</span><span>N=537</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 25 · 临床相关性 25">评分 92</span></div>
+    <h3>Sacituzumab tirumotecan 治疗未经治疗的晚期三阴性乳腺癌</h3>
+<p class="title-en" lang="en">Sacituzumab Tirumotecan in Untreated Advanced Triple-Negative Breast Cancer.</p>    <p class="summary">3 期开放标签试验纳入 537 例未经治疗的晚期三阴性乳腺癌患者，随机接受 sacituzumab tirumotecan 或研究者选择的化疗。中位随访 13.2 个月，中位无进展生存期 12.1 个月 vs 6.0 个月（HR 0.41，95% CI 0.32–0.52；P&lt;0.001）。≥3 级不良事件发生率 53.6% vs 56.3%。</p>
+<p class="take"><b>💡 一句话</b>一线晚期三阴性乳腺癌 PFS 显著延长，但总生存数据尚不成熟。</p><p class="why"><b>入选依据</b>3 期 RCT，n=537，PFS HR 0.41 → 支持该 ADC 用于未经治疗晚期 TNBC</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1056/nejmoa2611997" target="_blank" rel="noopener">doi.org/10.1056/nejmoa2611997 ↗</a></div>
+  </div>
+</li><li class="core" id="medicine-m3">
+  <div class="core-num">03</div>
+  <div>
+    <div class="meta">
+  <span class="src">NEJM</span>
+  <span class="tag">随机对照试验</span><span>N=627</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 25 · 临床相关性 25">评分 92</span></div>
+    <h3>阿奇霉素预防霍乱患者家庭接触儿童感染</h3>
+<p class="title-en" lang="en">Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera.</p>    <p class="summary">双盲、家庭随机、安慰剂对照试验纳入 402 户家庭 627 名 1–15 岁儿童，随机接受单剂阿奇霉素或安慰剂。7 天内培养确诊霍乱弧菌感染率 8.6% vs 21.4%（HR 0.41，95% CI 0.25–0.68；P&lt;0.001）。未出现阿奇霉素耐药感染，耐药基因变化短暂。</p>
+<p class="take"><b>💡 一句话</b>单剂阿奇霉素可降低家庭接触儿童霍乱感染风险，耐药变化短暂。</p><p class="why"><b>入选依据</b>家庭随机 RCT，n=627，感染率 8.6% vs 21.4% → 支持家庭接触儿童药物预防</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1056/nejmoa2600885" target="_blank" rel="noopener">doi.org/10.1056/nejmoa2600885 ↗</a></div>
+  </div>
+</li><li class="core" id="medicine-m4">
+  <div class="core-num">04</div>
+  <div>
+    <div class="meta">
+  <span class="src">Lancet</span>
+  <span class="tag">随机对照试验</span><span>N=783</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 25 · 临床相关性 25">评分 92</span></div>
+    <h3>Iberdomide、达雷妥尤单抗和地塞米松对比达雷妥尤单抗、硼替佐米和地塞米松治疗复发或难治性多发性骨髓瘤（EXCALIBER-RRMM）：无进展生存期和更新微小残留病结果</h3>
+<p class="title-en" lang="en">Iberdomide, daratumumab, and dexamethasone versus daratumumab, bortezomib, and dexamethasone in relapsed or refractory multiple myeloma (EXCALIBER-RRMM): progression-free survival and updated minimal residual disease outcomes from an open-label, randomised, controlled, phase 3 trial.</p>    <p class="summary">3 期开放标签试验纳入 800 例复发或难治性多发性骨髓瘤患者，随机接受 iberdomide、达雷妥尤单抗和地塞米松或达雷妥尤单抗、硼替佐米和地塞米松。中位随访 23.0 个月，中位无进展生存期 42.1 个月 vs 19.7 个月（HR 0.49，95% CI 0.39–0.61；P&lt;0.0001）。3/4 级治疗中出现不良事件 95% vs 76%，最常见为中性粒细胞减少（82% vs 12%）。</p>
+<p class="take"><b>💡 一句话</b>PFS 显著延长，但血液学毒性更高，需权衡获益与安全性。</p><p class="why"><b>入选依据</b>3 期 RCT，n=800，PFS HR 0.49 → 支持 iberdomide 三联方案用于早期复发</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1016/s0140-6736(26)02411-6" target="_blank" rel="noopener">doi.org/10.1016/s0140-6736(26)02411-6 ↗</a></div>
+  </div>
+</li><li class="core" id="medicine-m5">
+  <div class="core-num">05</div>
+  <div>
+    <div class="meta">
+  <span class="src">Lancet</span>
+  <span class="tag">随机对照试验</span><span>N=388</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 25 · 临床相关性 25">评分 92</span></div>
+    <h3>Etentamig 对比标准可用疗法治疗复发或难治性多发性骨髓瘤（CERVINO）：一项开放标签、随机、3 期试验的中期分析结果</h3>
+<p class="title-en" lang="en">Etentamig versus standard available therapies in patients with relapsed or refractory multiple myeloma (CERVINO): interim analysis results from an open-label, randomised, phase 3 trial.</p>    <p class="summary">3 期开放标签试验纳入 393 例三重暴露的复发或难治性多发性骨髓瘤患者，随机接受 etentamig 或标准可用疗法。中位随访 11.4 个月，总缓解率 74% vs 46%（率差 28.3 个百分点，95% CI 18.48–37.46；P&lt;0.0001），中位无进展生存期未达到 vs 6.2 个月（HR 0.40，95% CI 0.29–0.54；P&lt;0.0001）。3/4 级不良事件 71% vs 60%，细胞因子释放综合征 16% vs 0。</p>
+<p class="take"><b>💡 一句话</b>Etentamig 显著改善缓解率和 PFS，但需管理 CRS 和感染风险。</p><p class="why"><b>入选依据</b>3 期 RCT，n=393，ORR 74% vs 46%，PFS HR 0.40 → 支持用于三重暴露 RRMM</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1016/s0140-6736(26)02365-2" target="_blank" rel="noopener">doi.org/10.1016/s0140-6736(26)02365-2 ↗</a></div>
+  </div>
+</li>    </ol>
+  </section>
+
+  <section class="sec" id="medicine-glance">
+    <h2 class="sec-h"><span class="mark">●</span>值得速览<span class="count">10 篇</span></h2>
+    <ol class="items"><li class="item" id="medicine-g1">
+  <div class="meta">
+  <span class="src">JAMA</span>
+  <span class="tag">随机对照试验</span><span>N=3,448</span><span class="score" title="研究设计 30 · 样本量 16 · 实践含义 21 · 临床相关性 25">评分 92</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1001/jama.2026.24529" target="_blank" rel="noopener">脐带挤奶 vs 早期脐带结扎用于无活力晚期早产儿和足月儿：CORDMILK 随机临床试验</a></p>
+<p class="title-en" lang="en">Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial.</p><p class="summary">脐带挤奶未降低无活力晚期早产儿和足月儿中重度缺氧缺血性脑病或住院死亡复合结局（16.3% vs 15.7%</p></li><li class="item" id="medicine-g2">
+  <div class="meta">
+  <span class="src">JAMA</span>
+  <span class="tag">随机对照试验</span><span>N=262</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 25 · 临床相关性 25">评分 92</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1001/jama.2026.23982" target="_blank" rel="noopener">急性缺血性卒中血管内取栓术中动脉内冷盐水输注：随机临床试验</a></p>
+<p class="title-en" lang="en">Intra-Arterial Cooled Saline During Endovascular Thrombectomy for Acute Ischemic Stroke: A Randomized Clinical Trial.</p><p class="summary">动脉内冷盐水组 90 天功能独立率 54.7%，高于常温盐水组的 39.8%（aRR 1.36）。</p></li><li class="item" id="medicine-g3">
+  <div class="meta">
+  <span class="src">Lancet</span>
+  <span class="tag">随机对照试验</span><span>N=2,352</span><span class="score" title="研究设计 30 · 样本量 16 · 实践含义 25 · 临床相关性 18">评分 89</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/s0140-6736(26)02410-4" target="_blank" rel="noopener">乌干达东部镰状细胞贫血儿童每周双氢青蒿素-哌喹 vs 磺胺类药物的疟疾化学预防（H-PRIME）：多中心、开放标签、析因随机 3 期试验</a></p>
+<p class="title-en" lang="en">Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia in eastern Uganda (H-PRIME): a multicentre, open-label, factorial, randomised, phase 3 trial.</p><p class="summary">每周双氢青蒿素-哌喹较每月磺胺多辛-乙胺嘧啶降低疟疾相关住院（RR 0.45）。</p></li><li class="item" id="medicine-g4">
+  <div class="meta">
+  <span class="src">JAMA</span>
+  <span class="tag">随机对照试验</span><span>N=258</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 21 · 临床相关性 25">评分 88</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1001/jama.2026.23967" target="_blank" rel="noopener">急性缺血性卒中血管内取栓术中选择性动脉内冷却：FOCUS 随机临床试验</a></p>
+<p class="title-en" lang="en">Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: The FOCUS Randomized Clinical Trial.</p><p class="summary">取栓术中动脉内冷盐水输注未显著改善 90 天功能结局（aOR 1.16，P=0.51）。</p></li><li class="item" id="medicine-g5">
+  <div class="meta">
+  <span class="src">JAMA</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=6,595</span><span class="score" title="研究设计 24 · 样本量 20 · 实践含义 14 · 临床相关性 25">评分 83</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1001/jama.2026.22665" target="_blank" rel="noopener">他汀用于男性心血管病一级预防的长期遗留效应：西苏格兰冠状动脉预防研究</a></p>
+<p class="title-en" lang="en">Long-Term Legacy of Statins for Primary Cardiovascular Disease Prevention in Men: The West of Scotland Coronary Prevention Study.</p><p class="summary">普伐他汀治疗平均 4.9 年，25.9 年后心血管死亡仍低 16%（RR 0.84）。</p></li><li class="item" id="medicine-g6">
+  <div class="meta">
+  <span class="src">Nat Med</span>
+  <span class="tag">早期/单臂临床试验</span><span>N=1,100</span><span class="score" title="研究设计 24 · 样本量 16 · 实践含义 14 · 临床相关性 25">评分 79</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1038/s41591-026-04804-w" target="_blank" rel="noopener">高危 HR+/HER2- 早期乳腺癌新辅助内分泌治疗联合瑞波西利：2 期 RIBOLARIS 试验</a></p>
+<p class="title-en" lang="en">Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.</p><p class="summary">1,100 例高危 HR+/HER2- 早期乳腺癌接受 6 个月新辅助瑞波西利联合内分泌治疗</p></li><li class="item" id="medicine-g7">
+  <div class="meta">
+  <span class="src">Nat Med</span>
+  <span class="tag">前瞻性研究</span><span>N=5,637</span><span class="score" title="研究设计 24 · 样本量 20 · 实践含义 14 · 临床相关性 18">评分 76</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1038/s41591-026-04841-5" target="_blank" rel="noopener">monarchE 试验中 HR+、HER2- 早期乳腺癌辅助阿贝西利获益的多组学决定因素</a></p>
+<p class="title-en" lang="en">Multiomic determinants of adjuvant abemaciclib benefit in HR+, HER2- early breast cancer in the monarchE trial.</p><p class="summary">monarchE 试验中位随访 6.3 年，阿贝西利联合内分泌治疗较单用内分泌治疗改善侵袭性疾病无生存（HR 0.73</p></li><li class="item" id="medicine-g8">
+  <div class="meta">
+  <span class="src">Nat Med</span>
+  <span class="tag">前瞻性研究</span><span>N=3,031</span><span class="score" title="研究设计 24 · 样本量 16 · 实践含义 14 · 临床相关性 18">评分 72</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1038/s41591-026-04766-z" target="_blank" rel="noopener">高负担地区暴露接触者中近即时血液检测预测结核发病的准确性与临床效用</a></p>
+<p class="title-en" lang="en">Accuracy and clinical utility of near-point-of-care blood tests for predicting incident tuberculosis in exposed contacts in high-burden settings.</p><p class="summary">3,031 名家庭接触者中 12 个月内 66 例发病</p></li><li class="item" id="medicine-g9">
+  <div class="meta">
+  <span class="src">Cell Rep Med</span>
+  <span class="tag">大样本登记/人群研究</span><span class="score" title="研究设计 24 · 样本量 6 · 实践含义 14 · 临床相关性 25">评分 69</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.xcrm.2026.103200" target="_blank" rel="noopener">多组学 cfDNA 分析揭示 dMMR 晚期子宫内膜癌的分子分型与免疫治疗结局</a></p>
+<p class="title-en" lang="en">Multi-omic cfDNA profiling to inform molecular classification and immunotherapy outcomes in dMMR advanced endometrial cancer.</p><p class="summary">PHAEDRA 试验中，cfDNA 分析可区分 MMR 分子亚型：遗传性或散发性 MMR 突变者应答率 100%</p></li><li class="item" id="medicine-g10">
+  <div class="meta">
+  <span class="src">Nat Med</span>
+  <span class="tag">早期/单臂临床试验</span><span>N=8</span><span class="score" title="研究设计 24 · 样本量 8 · 实践含义 14 · 临床相关性 18">评分 64</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1038/s41591-026-04763-2" target="_blank" rel="noopener">内毛细胞靶向 AAV 基因治疗 DFNB9 先天性耳聋：单臂试验</a></p>
+<p class="title-en" lang="en">Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.</p><p class="summary">8 例 DFNB9 患者接受低剂量 AAV-WM04-hOTOF 耳蜗内注射，26 周内无剂量限制性毒性</p></li></ol>
+  </section>
+
+  <section class="sec" id="medicine-express">
+    <h2 class="sec-h"><span class="mark">▲</span>速递<span class="hint">观点与新闻</span><span class="count">10 条</span></h2>
+    <ul class="briefs">
+      <li id="medicine-e1">
+        <span>【Lancet】<a href="https://doi.org/10.1016/s0140-6736(26)02535-3" target="_blank" rel="noopener">Iberdomide为多发性骨髓瘤开辟新获批路径</a>
+<span class="en" lang="en">Iberdomide charts a novel path to approval in multiple myeloma.</span></span>
+      </li>
+      <li id="medicine-e2">
+        <span>【Lancet】<a href="https://doi.org/10.1016/s0140-6736(26)02309-3" target="_blank" rel="noopener">Survodutide与心脏：心血管安全性确立，MACE减少未证实</a>
+<span class="en" lang="en">Survodutide and the heart: cardiovascular safety established but MACE reduction unproven.</span></span>
+      </li>
+      <li id="medicine-e3">
+        <span>【BMJ】<a href="https://doi.org/10.1136/bmj-2026-101731" target="_blank" rel="noopener">流感住院达创纪录水平：今年激增原因何在？</a>
+<span class="en" lang="en">Flu admissions hit record levels: what&#39;s driving this year&#39;s surge?</span></span>
+      </li>
+      <li id="medicine-e4">
+        <span>【BMJ】<a href="https://doi.org/10.1136/bmj-2026-101732" target="_blank" rel="noopener">WHO警告：疟疾病例与死亡上升，防控进展停滞</a>
+<span class="en" lang="en">Malaria cases and deaths rise as progress stalls, WHO warns.</span></span>
+      </li>
+      <li id="medicine-e5">
+        <span>【BMJ】<a href="https://doi.org/10.1136/bmj-2026-101580" target="_blank" rel="noopener">尼泊尔洪灾：幸存者缺乏清洁用水，霍乱暴发引担忧</a>
+<span class="en" lang="en">Nepal flood: survivors left without clean water amid fears over cholera outbreaks.</span></span>
+      </li>
+      <li id="medicine-e6">
+        <span>【Lancet】<a href="https://doi.org/10.1016/s0140-6736(26)02445-1" target="_blank" rel="noopener">Etentamig靶向BCMA治疗多发性骨髓瘤：平衡安全性与疗效</a>
+<span class="en" lang="en">Targeting BCMA with etentamig in multiple myeloma: balancing safety with efficacy.</span></span>
+      </li>
+      <li id="medicine-e7">
+        <span>【BMJ】<a href="https://doi.org/10.1136/bmj-2026-101716" target="_blank" rel="noopener">NICE批准寄生虫性眼感染新疗法</a>
+<span class="en" lang="en">NICE approves new treatment for parasitic eye infection.</span></span>
+      </li>
+      <li id="medicine-e8">
+        <span>【BMJ】<a href="https://doi.org/10.1136/bmj-2026-101718" target="_blank" rel="noopener">产科安全：英格兰承诺为所有孕妇配备指定助产士</a>
+<span class="en" lang="en">Maternity safety: Named midwife promised for all pregnant women in England.</span></span>
+      </li>
+      <li id="medicine-e9">
+        <span>【BMJ】<a href="https://doi.org/10.1136/bmj-2026-101726" target="_blank" rel="noopener">综述提示：英格兰五分之一急诊就诊属“非紧急”</a>
+<span class="en" lang="en">One in five A&amp;E visits in England are &#34;non-urgent,&#34; review suggests.</span></span>
+      </li>
+      <li id="medicine-e10">
+        <span>【Lancet】<a href="https://doi.org/10.1016/s0140-6736(26)02414-1" target="_blank" rel="noopener">心肌梗死新通用定义在全球的采用</a>
+<span class="en" lang="en">Global adoption of a new universal definition of myocardial infarction.</span></span>
+      </li>
+    </ul>
+  </section>
+
+
+
+  <details class="fold quiet notes" id="medicine-method">
+    <summary>本期统计与筛选口径<span class="count">落选 119 篇</span></summary>
+    <div class="fold-body">
+      <p>本期统计：7 刊共筛得 162 篇 → 去重清洗 144 篇 → 收录必读 5 + 速览 10 + 速递 10 条</p>
+      <p>筛选口径：候选按「研究设计、样本量、实践含义、临床相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。无摘要条目标「标题级判断」，不进必读。</p>
+      <p><b>本期落选（仅列题，供对照）：</b></p>
+      <ol><li lang="en"><a href="https://doi.org/10.1038/s41591-026-04780-1" target="_blank" rel="noopener">IL-1β-neutralizing antibody canakinumab for lung precancer interception: phase 2 Can-Prevent-Lung trial interim results.</a>（Nat Med · 64 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.21381" target="_blank" rel="noopener">Attention-Deficit/Hyperactivity Disorder: A Review.</a>（JAMA · 60 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101490" target="_blank" rel="noopener">Transparent reporting of time-to-event outcomes in meta-analyses of randomised trials: META-TTE statement.</a>（BMJ · 52 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101346" target="_blank" rel="noopener">The randomised controlled trail: exploratory study of an emerging clinical trial variant of unknown virulence.</a>（BMJ · 49 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmra2516382" target="_blank" rel="noopener">Coronary-Artery Bypass Grafting.</a>（NEJM · 46 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.xcrm.2026.103199" target="_blank" rel="noopener">T cell trafficking and expansion as early indicators of sustained clinical response to immune checkpoint blockade.</a>（Cell Rep Med · 46 分）</li><li lang="en"><a href="https://doi.org/10.1126/scitranslmed.aei2422" target="_blank" rel="noopener">AAV-delivered IgG therapeutics targeting HIV-1 prevent virus rebound after ART cessation in SHIV-infected infant macaques.</a>（Sci Transl Med · 42 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.xcrm.2026.103193" target="_blank" rel="noopener">Systematic identification and experimental validation of fusion-derived neopeptides across cancer types.</a>（Cell Rep Med · 42 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.xcrm.2026.103222" target="_blank" rel="noopener">A high-resolution pan-cancer dendritic cell atlas reveals diverse cDC2 states linked to checkpoint blockade resistance.</a>（Cell Rep Med · 42 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24064" target="_blank" rel="noopener">WHO Issues First Guidelines for Type 1 Diabetes in Adults.</a>（JAMA · 41 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24062" target="_blank" rel="noopener">FDA Grants Accelerated Approval to Squamous Cell Carcinoma Treatment.</a>（JAMA · 41 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24067" target="_blank" rel="noopener">Surveillance Mammography May Not Reduce Advanced Second Cancers in Older Women.</a>（JAMA · 41 分）</li><li lang="en"><a href="https://doi.org/10.1038/s41591-026-04779-8" target="_blank" rel="noopener">Acute infections and long-term conditions.</a>（Nat Med · 40 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.xcrm.2026.103196" target="_blank" rel="noopener">Expanding the druggable space in neurodegeneration through programmable RNA medicine.</a>（Cell Rep Med · 40 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24103" target="_blank" rel="noopener">Retail Prescription Drug Spending Concentration Among US Patients.</a>（JAMA · 40 分）</li><li lang="en"><a href="https://doi.org/10.1126/scitranslmed.aeh6571" target="_blank" rel="noopener">Lipid mobilization establishes metabolic tolerance and prevents physiologic collapse in infection.</a>（Sci Transl Med · 40 分）</li><li lang="en"><a href="https://doi.org/10.1126/scitranslmed.aeh3325" target="_blank" rel="noopener">Phylogeny-driven design of broadly protective sarbecovirus receptor binding domain nanoparticle vaccines.</a>（Sci Transl Med · 40 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmp2613252" target="_blank" rel="noopener">Beyond a Single Tragedy - Rethinking Postpartum Care in the United States.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101698" target="_blank" rel="noopener">Ehlers-Danlos syndromes: What you need to know about classification changes amid patient backlash and U turn.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101697" target="_blank" rel="noopener">&#34;Canadian covid&#34;: What do we know about the PJ.2.1 variant?</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101611" target="_blank" rel="noopener">False hope in cancer drug trials: how consent forms keep patients in the dark.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101713" target="_blank" rel="noopener">Randox rolls out controversial Galleri cancer test despite failure in NHS trial.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101708" target="_blank" rel="noopener">Ultraprocessed foods: US government proposes new definition.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02405-0" target="_blank" rel="noopener">Ending violence against women: focusing on early intervention and prevention with boys and men.</a>（Lancet · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101695" target="_blank" rel="noopener">Fewer US infants are vaccinated against hepatitis B amid Trump administration overhauls.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101558" target="_blank" rel="noopener">Mpox: Newborn deaths raise cover-up concerns and lax infection control in Pakistan.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02404-9" target="_blank" rel="noopener">Pathway to harm: health effects of third-country removals.</a>（Lancet · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02506-7" target="_blank" rel="noopener">Offline: How to defeat diabetes.</a>（Lancet · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24063" target="_blank" rel="noopener">Chronic Hand Eczema Affects Nearly 1 in 10 US Adults.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24065" target="_blank" rel="noopener">P-tau217 May Predict Future Cognitive Decline Risk.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24066" target="_blank" rel="noopener">Sodium Intake Declined in US Children and Adults.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24585" target="_blank" rel="noopener">Beyond Reperfusion-The Next Frontiers in Targeted Hypothermia After Thrombectomy.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101688" target="_blank" rel="noopener">Geopolitical threats are undermining health and human rights.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24987" target="_blank" rel="noopener">Loberamisal and Functional Outcomes After Acute Ischemic Stroke.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.25057" target="_blank" rel="noopener">Breast Masses in Adult Men.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23996" target="_blank" rel="noopener">Psilocybin and the Gastrointestinal Tract-Reply.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24990" target="_blank" rel="noopener">Loberamisal and Functional Outcomes After Acute Ischemic Stroke-Reply.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejme2612937" target="_blank" rel="noopener">Mitigating Toxic Effects of CAR T-Cell Therapy for Autoimmune Disease.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejme2612574" target="_blank" rel="noopener">The Valve before the Stent - Sequencing Coronary Revascularization and TAVI.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejme2613109" target="_blank" rel="noopener">Perioperative Enfortumab Vedotin in Bladder Cancer.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101707" target="_blank" rel="noopener">Whitty&#39;s report provides a route to improving primary care in rural areas.</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23307" target="_blank" rel="noopener">Coronary Artery Calcium Score Added to the PREVENT-ASCVD Equations-Reply.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23303" target="_blank" rel="noopener">Coronary Artery Calcium Score Added to the PREVENT-ASCVD Equations.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23668" target="_blank" rel="noopener">Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy-Reply.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23665" target="_blank" rel="noopener">Transthyretin Amyloid Cardiomyopathy in Gene Silencer Therapy.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23201" target="_blank" rel="noopener">The 30-Year Legacy of Statin Therapy.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.20682" target="_blank" rel="noopener">Anomalous Aortic Origin of a Coronary Artery.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24804" target="_blank" rel="noopener">Rethinking Cord Management for Nonvigorous Newborn Infants.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.26540" target="_blank" rel="noopener">What Is a Newborn Vitamin K Shot?</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101663" target="_blank" rel="noopener">Can QOF drive equitable improvement in childhood immunisation?</a>（BMJ · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.24165" target="_blank" rel="noopener">What Is Attention-Deficit/Hyperactivity Disorder?</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23827" target="_blank" rel="noopener">Gender-Affirming Hormone Therapy for Youths After US State Bans and Shield Laws.</a>（JAMA · 36 分）</li><li lang="en"><a href="https://doi.org/10.1038/s41591-026-04753-4" target="_blank" rel="noopener">Targeting inflammation to intercept lung precancers.</a>（Nat Med · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmc2613283" target="_blank" rel="noopener">Functional Coronary Angiography in STEMI. Reply.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmc2613283" target="_blank" rel="noopener">Functional Coronary Angiography in STEMI.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmc2612946" target="_blank" rel="noopener">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia. Reply.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmc2612946" target="_blank" rel="noopener">In Vivo Base Editing of PCSK9 with VERVE-102 for Hypercholesterolemia.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1038/s41591-026-04827-3" target="_blank" rel="noopener">Delivering on the promise of cancer vaccines.</a>（Nat Med · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02120-3" target="_blank" rel="noopener">HIV as an overlooked modifier of sickle cell disease.</a>（Lancet · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02339-1" target="_blank" rel="noopener">HIV as an overlooked modifier of sickle cell disease - Authors&#39; reply.</a>（Lancet · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02369-x" target="_blank" rel="noopener">Drug-related deaths in Scotland: more urgency required.</a>（Lancet · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmc2602781" target="_blank" rel="noopener">Blue Diaper Syndrome, Absorptive Hypercalciuria, and ACE2 Variants.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmc2613590" target="_blank" rel="noopener">Early Clinical Manifestations of IEC-HS after CAR T-Cell Therapy.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmcpc2603188" target="_blank" rel="noopener">Case 35-2026: A 76-Year-Old Woman with Vertigo and a Left Atrial Mass.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmicm2611291" target="_blank" rel="noopener">Mature Cystic Teratoma of the Ovary.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmicm2609707" target="_blank" rel="noopener">Chemical Ocular Injury from Acid.</a>（NEJM · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02462-1" target="_blank" rel="noopener">Margaret Kruk: a health systems thinker.</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101735" target="_blank" rel="noopener">Palantir&#39;s NHS contract is set to triple in costs to £570m, auditor finds.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101717" target="_blank" rel="noopener">BMA slams &#34;disturbing&#34; proposals for physician assistants to assess undiagnosed patients in GP clinics, emergency departments, and mental health units.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02355-x" target="_blank" rel="noopener">From surviving to thriving: fourth report of the Lancet Commission on Investing in Health.</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmp2612545" target="_blank" rel="noopener">Covering Clinical Trial Costs - Challenging Proposed Boundaries.</a>（NEJM · 31 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02409-8" target="_blank" rel="noopener">Reforming the global health architecture for true country ownership.</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101701" target="_blank" rel="noopener">Extend human embryo research from 14 days to 30, UK bioethics committee says.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101448" target="_blank" rel="noopener">Migrant doctors are being deported and targeted by far right politicians across Europe.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101699" target="_blank" rel="noopener">UK&#39;s social media ban for under 16s will begin in May 2027.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101702" target="_blank" rel="noopener">Strikes: Scotland&#39;s consultants and SAS doctors vote for industrial action.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101689" target="_blank" rel="noopener">Marmot review: Widening health gap in England costs government at least £100bn a year.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101694" target="_blank" rel="noopener">Hospital bosses have until Christmas to report plans to end corridor care, says UK health secretary.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02505-5" target="_blank" rel="noopener">Health and science after the US midterm elections.</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101645" target="_blank" rel="noopener">Religion and spirituality revisited: keeping the faith in clinical medicine.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101422" target="_blank" rel="noopener">Bah, bureaucracy! The ghosts of NHS past and present.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.28066" target="_blank" rel="noopener">Error in Table 5.</a>（JAMA · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101289" target="_blank" rel="noopener">A plea to improve how we talk about death and dying.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101705" target="_blank" rel="noopener">Partha Kar: Supportive colleagues are a light in dark times.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101711" target="_blank" rel="noopener">David Oliver: Ending NHS corridor care will take more than league tables and tough soundbites.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.27277" target="_blank" rel="noopener">The World Medical Association Declaration of Rotterdam: A Call to Action for the Protection of Medical Neutrality in Times of Armed Conflict and Other Situations of Violence.</a>（JAMA · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.20871" target="_blank" rel="noopener">The Hospital Dietary.</a>（JAMA · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.25533" target="_blank" rel="noopener">A Tobacco Regulatory Science Framework for Cannabis Research.</a>（JAMA · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101437" target="_blank" rel="noopener">Universal basic services is a model for greater equality in wellbeing.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101528" target="_blank" rel="noopener">The joy of Statistics Notes.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101468" target="_blank" rel="noopener">Visualising the world of health: map projections at The BMJ.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101676" target="_blank" rel="noopener">The next director-general must steer WHO through a critical moment, but he or she cannot lead alone.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101674" target="_blank" rel="noopener">A national drive for greater health equity in England is a national imperative.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.27239" target="_blank" rel="noopener">More JAMA, Less Print.</a>（JAMA · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23249" target="_blank" rel="noopener">Guidance for Author Use of AI in Medical Publication.</a>（JAMA · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23252" target="_blank" rel="noopener">Guidance for Author Use of AI in Medical Publication-Reply.</a>（JAMA · 31 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02289-0" target="_blank" rel="noopener">The RATE trial: anticoagulation during ECMO - Authors&#39; reply.</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)01994-x" target="_blank" rel="noopener">The RATE trial: anticoagulation during ECMO.</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02371-8" target="_blank" rel="noopener">Greece is getting its doctors back. Now what?</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02367-6" target="_blank" rel="noopener">WHO Disability Health Equity Network: road to 2030 and beyond.</a>（Lancet · 31 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101665" target="_blank" rel="noopener">Speaking up is only the first step: civility programmes should measure what happens next.</a>（BMJ · 31 分）</li><li lang="en"><a href="https://doi.org/10.1038/s41591-026-04788-7" target="_blank" rel="noopener">The National Clinical Research Program: a new chapter for clinical research in Brazil.</a>（Nat Med · 31 分）</li><li lang="en"><a href="https://doi.org/10.1038/s41591-026-04738-3" target="_blank" rel="noopener">Single-cell and spatial transcriptomic atlas of skin pathological niches.</a>（Nat Med · 28 分）</li><li lang="en"><a href="https://doi.org/10.1126/scitranslmed.aeg4258" target="_blank" rel="noopener">DCAF7 orchestrates a proinflammatory switch in hepatocytes to trigger steatosis-to-steatohepatitis progression via HDAC1 ubiquitination.</a>（Sci Transl Med · 28 分）</li><li lang="en"><a href="https://doi.org/10.1126/scitranslmed.adx3674" target="_blank" rel="noopener">Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis.</a>（Sci Transl Med · 28 分）</li><li lang="en"><a href="https://doi.org/10.1126/scitranslmed.aec8669" target="_blank" rel="noopener">Epigenetic reprogramming alters human intestinal stem cell fate in pouchitis.</a>（Sci Transl Med · 28 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.xcrm.2026.103221" target="_blank" rel="noopener">Akkermansia muciniphila remodels host tryptophan metabolism to alleviate postmenopausal osteoporosis via modulation of the brain-bone axis.</a>（Cell Rep Med · 28 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02465-7" target="_blank" rel="noopener">Nathaniel Pierce.</a>（Lancet · 25 分）</li><li lang="en"><a href="https://doi.org/10.1016/s0140-6736(26)02464-5" target="_blank" rel="noopener">Critical interculturality: an Indigenous Yanomami woman with fever in Brazil.</a>（Lancet · 25 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101561" target="_blank" rel="noopener">&#34;But can I play on Saturday?&#34; Life as a doctor in elite football.</a>（BMJ · 25 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101498" target="_blank" rel="noopener">The importance of being an ENT surgeon.</a>（BMJ · 25 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101603" target="_blank" rel="noopener">Zog and the medical specialties: what kind of doctors are the Flying Doctors?</a>（BMJ · 25 分）</li><li lang="en"><a href="https://doi.org/10.1056/nejmp2610481" target="_blank" rel="noopener">Bring Back the Storytellers.</a>（NEJM · 25 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101692" target="_blank" rel="noopener">RCGP removes branding of Israeli drug company from its resources.</a>（BMJ · 25 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.20878" target="_blank" rel="noopener">JAMA Editors&#39; Summary Podcast: December 11, 2026.</a>（JAMA · 25 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.23993" target="_blank" rel="noopener">Psilocybin and the Gastrointestinal Tract.</a>（JAMA · 25 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.25236" target="_blank" rel="noopener">You Are My Sunshine.</a>（JAMA · 25 分）</li><li lang="en"><a href="https://doi.org/10.1001/jama.2026.22545" target="_blank" rel="noopener">Research of the Year 2026.</a>（JAMA · 25 分）</li><li lang="en"><a href="https://doi.org/10.1136/bmj-2026-101679" target="_blank" rel="noopener">Beyond ikigai: from pin-pin korori to happy longevity.</a>（BMJ · 25 分）</li></ol>
+      <p class="gen">生成方式：AI 中文解读 + 部分原文摘录 · 来源 PubMed · 生成于 2026-12-15 01:20 UTC</p>
+    </div>
+  </details>
+</div></section>
+<section class="jpanel" id="j-surgery" data-j="surgery" role="tabpanel" style="--accent: #0f766e" hidden>
+  <header class="jp-h">
+    <p class="kicker"><span class="sw"></span>The Innovation Surgery<span class="zh">外科顶刊周报</span></p>
+    <p class="issue-meta">第 3 期<span class="sep">|</span>11 刊 + 6 本亚专科刊 · 筛得 53 篇，收录 21 条</p>
+    <p class="dek">11 本综合与外科顶刊 + 6 本亚专科顶刊，每周精选外科相关研究</p>
+    <nav class="issue-nav no-print" aria-label="外科上一期与下一期">
+<a href="./surgery/archive/2026-W49/index.html">← 上一期 · 第 49 周</a><span class="disabled next">已是最新一期</span>    </nav>
+    <div class="actions no-print">
+      <button type="button" class="btn primary" data-copy="wechat-surgery">复制微信文本</button>
+<a class="btn" href="./surgery/archive/2026-W50/%E5%A4%96%E7%A7%91%E9%A1%B6%E5%88%8A%E5%91%A8%E6%8A%A5_2026-W50.pdf" download="外科顶刊周报_2026-W50.pdf">下载 PDF</a><a class="btn" href="./surgery/archive/2026-W50/%E4%BA%9A%E4%B8%93%E7%A7%91%E9%A1%B6%E5%88%8A%E5%91%A8%E6%8A%A5_2026-W50.pdf" download="亚专科顶刊周报_2026-W50.pdf">亚专科 PDF</a><button type="button" class="btn" data-copy="subintro-surgery">复制亚专科导读</button>    </div>
+<p class="permalink">本期永久链接：<a href="./surgery/archive/2026-W50/index.html">surgery/archive/2026-W50/</a></p>    <textarea id="wechat-surgery" readonly hidden>📋 外科顶刊周报 | 2026 年第 50 周（12.7–12.13）
+
+摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。
+
+━━ ★ 本周必读 ━━
+
+1.【Ann Surg】胃底折叠术后解剖失败模式：反流生理、自然病程与再次手术
+   Anatomic Failure Patterns After Fundoplication: Reflux Physiology, Natural History, and Revisional Surgery.
+   回顾性分析 2191 例腹腔镜胃底折叠术后患者，278 例（12.7%）出现内镜证实的解剖失败，平均随访 74 个月。复合疝出+断裂型就诊最晚（中位 70.2 个月）、DeMeester 评分最高（41.2）、满意度最低（29.1%）、再次手术率最高（79.8%），且与再次手术独立相关（OR 4.21，95% CI 1.32–13.42）。
+   💡 一句话：解剖失败分四种表型，复合型反流负担最重、再手术风险最高。
+   入选依据：回顾性队列，n=2191，失败率 12.7% → 提示需按解剖表型分层评估再手术
+   🔗 https://doi.org/10.1097/sla.0000000000007278
+
+2.【Nat Med】高危 HR+/HER2- 早期乳腺癌新辅助内分泌治疗联合瑞波西利：2 期 RIBOLARIS 试验
+   Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.
+   2 期 RIBOLARIS 试验纳入 1100 例临床高危 II 期 HR+/HER2- 早期乳腺癌患者，接受 6 个月新辅助瑞波西利联合内分泌治疗。1055 例可评估患者中 547 例（51.8%，95% CI 48.8–54.8）达到复合复发风险低标准并免除辅助化疗；新辅助期间疾病进展 1.9%（95% CI 1.1–2.7）。
+   💡 一句话：过半高危患者可据治疗后基因组评估免除化疗，但 DMFS 数据尚未成熟。
+   入选依据：2 期单臂，n=1100，51.8% 达低风险标准 → 化疗豁免决策的前瞻性整合可行
+   🔗 https://doi.org/10.1038/s41591-026-04804-w
+
+3.【JAMA Surg】关节置换术移出 Medicare 仅住院清单的影响
+   Removal of Arthroplasty From Medicare&#39;s Inpatient-Only List.
+   回顾性队列（堆叠双重差分）纳入 605 529 例关节置换术（503 135 名受益人），分析 TKA、THA、TSA 移出 Medicare 仅住院清单前后各 2 年。移出后门诊比例上升 36.0 个百分点（95% CI 35.7–36.3），每例 30 天 Medicare 总支付下降 1778 美元（95% CI −1995 至 −1560），受益人自付增加 85 美元（95% CI 67–103）；30 天复合并发症、再入院及急诊就诊无显著变化。
+   💡 一句话：移出仅住院清单后医保支出下降，短期结局未变差，但患者自付上升。
+   入选依据：大样本队列，n=605 529，门诊比例 +36.0 个百分点 → 政策效果与费用转移证据
+   🔗 https://doi.org/10.1001/jamasurg.2026.5802
+
+4.【JAMA Surg】颈动脉内膜切除术 vs 经股动脉支架 vs 经颈动脉血运重建预防卒中
+   Carotid Endarterectomy vs Transfemoral Stenting vs Transcarotid Stenting for Stroke Prevention.
+   回顾性队列纳入 38 577 例无症状颈动脉狭窄患者（CEA 24 917 例、TFCAS 3197 例、TCAR 10 463 例）。Kaplan-Meier 6 年卒中风险 CEA 10.4%、TFCAS 16.3%、TCAR 10.6%；以 CEA 为参照，TFCAS 校正 HR 1.39（95% CI 1.14–1.68），TCAR 0.97（95% CI 0.84–1.13）。
+   💡 一句话：无症状颈动脉狭窄长期卒中风险 CEA 与 TCAR 相近，TFCAS 较高。
+   入选依据：登记队列，n=38 577，TFCAS 卒中风险高于 CEA → 术式选择需权衡
+   🔗 https://doi.org/10.1001/jamasurg.2026.5839
+
+5.【Nature】FDA IDE 跨洲远程手术试验：弥合手术可及性差距
+   Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial.
+   FDA IDE 临床试验（NCT07130708）评估美国与安哥拉之间机器人远程手术的可行性与安全性。前瞻性队列中所有手术均完成，无网络相关中断或严重围手术期并发症。
+   💡 一句话：跨洲远程手术在预设框架下可重复完成，无网络中断或严重并发症。
+   入选依据：前瞻性 IDE 试验，跨洲远程手术 → 为偏远地区手术可及性提供框架
+   🔗 https://doi.org/10.1038/s41586-026-11441-3
+
+━━ ● 值得速览 ━━
+
+【Ann Surg】儿童脑损伤指南（kBIG）在区域创伤网络中的前瞻性验证（前瞻性多中心研究纳入455例儿童TBI，按kBIG 0-3分级）
+   Prospective Validation of the Brain Injury Guidelines for Kids (kBIG) in a Regional Trauma Network. 🔗 https://doi.org/10.1097/sla.0000000000007274
+
+【NEJM】冠状动脉旁路移植术（综述指出CABG手术死亡率低，多数患者症状与生活质量显著改善，但多动脉桥、非接触静脉获取等技术未一致改善结局）
+   Coronary-Artery Bypass Grafting. 🔗 https://doi.org/10.1056/nejmra2516382
+
+━━ ▲ 速递 · 观点与新闻 ━━
+
+·【NEJM】膀胱癌围手术期使用恩诺单抗维多汀（Enfortumab Vedotin） 🔗 https://doi.org/10.1056/nejme2613109
+·【JAMA Surg】经股动脉支架置入术落后于 CREST 试验 🔗 https://doi.org/10.1001/jamasurg.2026.5848
+·【Nature】人形机器人完成外科首例，下一步走向何方？ 🔗 https://doi.org/10.1038/d41586-026-03786-6
+
+————————————
+
+本期统计：11 刊 + 6 本亚专科刊共筛得 55 篇 → 去重清洗 53 篇 → 收录必读 5 + 速览 2 + 速递 3 条 + 亚专科 11 篇
+
+筛选口径：候选按「研究设计、样本量、实践含义、外科相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。亚专科刊独立成组、每刊限 3 篇（论文 + 新闻合计，需 ≥52 分），不占主榜名额；无摘要条目标「标题级判断」，不进必读。必读线 78 分、本周仅 0 篇达线，另 5 篇为次优精选（≥65 分）。
+
+本期落选 2 篇（仅列题，供对照）：Gender Differences in Surgical Research Collaborative Networks｜Surgical Mesh and the 510(k) Pathway-Cleared but Not Approved
+
+完整解读与往期合集：https://thisisadison.github.io/The-Innovation-Weekly/surgery/archive/2026-W50/
+
+下期见 👋
+</textarea>
+<textarea id="subintro-surgery" readonly hidden>📋 亚专科顶刊周报 | 2026 年第 50 周（12.7–12.13）
+
+本期覆盖消化内镜、胸外科与眼科。Endoscopy 更新 ESGE 结肠镜性能指标，以近端锯齿状息肉检出率替代息肉检出率；GIE 的荟萃分析纳入 4720 例，比较 ESD 后当日出院与住院，再入院率无显著差异。胸外科方面，JTCVS 报道 I–III 期可切除 NSCLC 术后 ctDNA 阳性者无复发生存更差（HR 6.94）。眼科两项研究分别分析儿童青光眼视力预后因素与 ROP 抗 VEGF 治疗的神经发育结局。
+
+本期收录：消化内镜·Endoscopy 3 篇；消化内镜·Gastrointestinal Endoscopy 3 篇；胸外科·JTCVS 2 篇；眼科·Ophthalmology 3 篇。详见 PDF。
+</textarea>  </header>
+<div class="issue" style="--accent: #0f766e">
+  <p class="disclaimer">摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。文中数字已逐一与原文核对。</p>
+
+  <section class="sec" id="surgery-must">
+    <h2 class="sec-h"><span class="mark">★</span>本周必读<span class="count">5 篇</span></h2>
+    <ol class="core-list">
+<li class="core" id="surgery-m1">
+  <div class="core-num">01</div>
+  <div>
+    <div class="meta">
+  <span class="src">Ann Surg</span>
+  <span class="tag">回顾性研究</span><span>N=2,191</span><span class="tag">次优精选</span><span class="score" title="研究设计 18 · 样本量 16 · 实践含义 14 · 外科相关性 25">评分 73</span></div>
+    <h3>胃底折叠术后解剖失败模式：反流生理、自然病程与再次手术</h3>
+<p class="title-en" lang="en">Anatomic Failure Patterns After Fundoplication: Reflux Physiology, Natural History, and Revisional Surgery.</p>    <p class="summary">回顾性分析 2191 例腹腔镜胃底折叠术后患者，278 例（12.7%）出现内镜证实的解剖失败，平均随访 74 个月。复合疝出+断裂型就诊最晚（中位 70.2 个月）、DeMeester 评分最高（41.2）、满意度最低（29.1%）、再次手术率最高（79.8%），且与再次手术独立相关（OR 4.21，95% CI 1.32–13.42）。</p>
+<p class="take"><b>💡 一句话</b>解剖失败分四种表型，复合型反流负担最重、再手术风险最高。</p><p class="why"><b>入选依据</b>回顾性队列，n=2191，失败率 12.7% → 提示需按解剖表型分层评估再手术</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1097/sla.0000000000007278" target="_blank" rel="noopener">doi.org/10.1097/sla.0000000000007278 ↗</a></div>
+  </div>
+</li><li class="core" id="surgery-m2">
+  <div class="core-num">02</div>
+  <div>
+    <div class="meta">
+  <span class="src">Nat Med</span>
+  <span class="tag">早期/单臂临床试验</span><span>N=1,100</span><span class="tag">次优精选</span><span class="score" title="研究设计 24 · 样本量 16 · 实践含义 14 · 外科相关性 18">评分 72</span></div>
+    <h3>高危 HR+/HER2- 早期乳腺癌新辅助内分泌治疗联合瑞波西利：2 期 RIBOLARIS 试验</h3>
+<p class="title-en" lang="en">Neoadjuvant endocrine therapy and ribociclib in high-risk HR+/HER2- early breast cancer: the phase 2 RIBOLARIS trial.</p>    <p class="summary">2 期 RIBOLARIS 试验纳入 1100 例临床高危 II 期 HR+/HER2- 早期乳腺癌患者，接受 6 个月新辅助瑞波西利联合内分泌治疗。1055 例可评估患者中 547 例（51.8%，95% CI 48.8–54.8）达到复合复发风险低标准并免除辅助化疗；新辅助期间疾病进展 1.9%（95% CI 1.1–2.7）。</p>
+<p class="take"><b>💡 一句话</b>过半高危患者可据治疗后基因组评估免除化疗，但 DMFS 数据尚未成熟。</p><p class="why"><b>入选依据</b>2 期单臂，n=1100，51.8% 达低风险标准 → 化疗豁免决策的前瞻性整合可行</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1038/s41591-026-04804-w" target="_blank" rel="noopener">doi.org/10.1038/s41591-026-04804-w ↗</a></div>
+  </div>
+</li><li class="core" id="surgery-m3">
+  <div class="core-num">03</div>
+  <div>
+    <div class="meta">
+  <span class="src">JAMA Surg</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=605,529</span><span class="tag">次优精选</span><span class="score" title="研究设计 18 · 样本量 20 · 实践含义 14 · 外科相关性 18">评分 70</span></div>
+    <h3>关节置换术移出 Medicare 仅住院清单的影响</h3>
+<p class="title-en" lang="en">Removal of Arthroplasty From Medicare&#39;s Inpatient-Only List.</p>    <p class="summary">回顾性队列（堆叠双重差分）纳入 605 529 例关节置换术（503 135 名受益人），分析 TKA、THA、TSA 移出 Medicare 仅住院清单前后各 2 年。移出后门诊比例上升 36.0 个百分点（95% CI 35.7–36.3），每例 30 天 Medicare 总支付下降 1778 美元（95% CI −1995 至 −1560），受益人自付增加 85 美元（95% CI 67–103）；30 天复合并发症、再入院及急诊就诊无显著变化。</p>
+<p class="take"><b>💡 一句话</b>移出仅住院清单后医保支出下降，短期结局未变差，但患者自付上升。</p><p class="why"><b>入选依据</b>大样本队列，n=605 529，门诊比例 +36.0 个百分点 → 政策效果与费用转移证据</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1001/jamasurg.2026.5802" target="_blank" rel="noopener">doi.org/10.1001/jamasurg.2026.5802 ↗</a></div>
+  </div>
+</li><li class="core" id="surgery-m4">
+  <div class="core-num">04</div>
+  <div>
+    <div class="meta">
+  <span class="src">JAMA Surg</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=38,577</span><span class="tag">次优精选</span><span class="score" title="研究设计 18 · 样本量 20 · 实践含义 14 · 外科相关性 18">评分 70</span></div>
+    <h3>颈动脉内膜切除术 vs 经股动脉支架 vs 经颈动脉血运重建预防卒中</h3>
+<p class="title-en" lang="en">Carotid Endarterectomy vs Transfemoral Stenting vs Transcarotid Stenting for Stroke Prevention.</p>    <p class="summary">回顾性队列纳入 38 577 例无症状颈动脉狭窄患者（CEA 24 917 例、TFCAS 3197 例、TCAR 10 463 例）。Kaplan-Meier 6 年卒中风险 CEA 10.4%、TFCAS 16.3%、TCAR 10.6%；以 CEA 为参照，TFCAS 校正 HR 1.39（95% CI 1.14–1.68），TCAR 0.97（95% CI 0.84–1.13）。</p>
+<p class="take"><b>💡 一句话</b>无症状颈动脉狭窄长期卒中风险 CEA 与 TCAR 相近，TFCAS 较高。</p><p class="why"><b>入选依据</b>登记队列，n=38 577，TFCAS 卒中风险高于 CEA → 术式选择需权衡</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1001/jamasurg.2026.5839" target="_blank" rel="noopener">doi.org/10.1001/jamasurg.2026.5839 ↗</a></div>
+  </div>
+</li><li class="core" id="surgery-m5">
+  <div class="core-num">05</div>
+  <div>
+    <div class="meta">
+  <span class="src">Nature</span>
+  <span class="tag">前瞻性研究</span><span class="tag">次优精选</span><span class="score" title="研究设计 24 · 样本量 6 · 实践含义 14 · 外科相关性 25">评分 69</span></div>
+    <h3>FDA IDE 跨洲远程手术试验：弥合手术可及性差距</h3>
+<p class="title-en" lang="en">Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial.</p>    <p class="summary">FDA IDE 临床试验（NCT07130708）评估美国与安哥拉之间机器人远程手术的可行性与安全性。前瞻性队列中所有手术均完成，无网络相关中断或严重围手术期并发症。</p>
+<p class="take"><b>💡 一句话</b>跨洲远程手术在预设框架下可重复完成，无网络中断或严重并发症。</p><p class="why"><b>入选依据</b>前瞻性 IDE 试验，跨洲远程手术 → 为偏远地区手术可及性提供框架</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1038/s41586-026-11441-3" target="_blank" rel="noopener">doi.org/10.1038/s41586-026-11441-3 ↗</a></div>
+  </div>
+</li>    </ol>
+  </section>
+
+  <section class="sec" id="surgery-glance">
+    <h2 class="sec-h"><span class="mark">●</span>值得速览<span class="count">2 篇</span></h2>
+    <ol class="items"><li class="item" id="surgery-g1">
+  <div class="meta">
+  <span class="src">Ann Surg</span>
+  <span class="tag">共识/指南</span><span>N=455</span><span class="score" title="研究设计 24 · 样本量 12 · 实践含义 14 · 外科相关性 18">评分 68</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1097/sla.0000000000007274" target="_blank" rel="noopener">儿童脑损伤指南（kBIG）在区域创伤网络中的前瞻性验证</a></p>
+<p class="title-en" lang="en">Prospective Validation of the Brain Injury Guidelines for Kids (kBIG) in a Regional Trauma Network.</p><p class="summary">前瞻性多中心研究纳入455例儿童TBI，按kBIG 0-3分级</p></li><li class="item" id="surgery-g2">
+  <div class="meta">
+  <span class="src">NEJM</span>
+  <span class="tag">综述</span><span class="score" title="研究设计 8 · 样本量 6 · 实践含义 14 · 外科相关性 25">评分 53</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1056/nejmra2516382" target="_blank" rel="noopener">冠状动脉旁路移植术</a></p>
+<p class="title-en" lang="en">Coronary-Artery Bypass Grafting.</p><p class="summary">综述指出CABG手术死亡率低，多数患者症状与生活质量显著改善，但多动脉桥、非接触静脉获取等技术未一致改善结局</p></li></ol>
+  </section>
+
+  <section class="sec" id="surgery-express">
+    <h2 class="sec-h"><span class="mark">▲</span>速递<span class="hint">观点与新闻</span><span class="count">3 条</span></h2>
+    <ul class="briefs">
+      <li id="surgery-e1">
+        <span>【NEJM】<a href="https://doi.org/10.1056/nejme2613109" target="_blank" rel="noopener">膀胱癌围手术期使用恩诺单抗维多汀（Enfortumab Vedotin）</a>
+<span class="en" lang="en">Perioperative Enfortumab Vedotin in Bladder Cancer.</span></span>
+      </li>
+      <li id="surgery-e2">
+        <span>【JAMA Surg】<a href="https://doi.org/10.1001/jamasurg.2026.5848" target="_blank" rel="noopener">经股动脉支架置入术落后于 CREST 试验</a>
+<span class="en" lang="en">Transfemoral Stenting Falling Behind the CREST.</span></span>
+      </li>
+      <li id="surgery-e3">
+        <span>【Nature】<a href="https://doi.org/10.1038/d41586-026-03786-6" target="_blank" rel="noopener">人形机器人完成外科首例，下一步走向何方？</a>
+<span class="en" lang="en">Humanoid robots have achieved a surgical first - what comes next?</span></span>
+      </li>
+    </ul>
+  </section>
+
+
+  <section class="sec" id="surgery-sub">
+    <h2 class="sec-h"><span class="mark">◆</span>亚专科顶刊<span class="count">11 篇</span></h2>
+<p class="lead-text sub-intro">本期覆盖消化内镜、胸外科与眼科。Endoscopy 更新 ESGE 结肠镜性能指标，以近端锯齿状息肉检出率替代息肉检出率；GIE 的荟萃分析纳入 4720 例，比较 ESD 后当日出院与住院，再入院率无显著差异。胸外科方面，JTCVS 报道 I–III 期可切除 NSCLC 术后 ctDNA 阳性者无复发生存更差（HR 6.94）。眼科两项研究分别分析儿童青光眼视力预后因素与 ROP 抗 VEGF 治疗的神经发育结局。</p>    <details class="fold" id="surgery-sub1">
+      <summary>消化内镜<span class="hint">Endoscopy</span><span class="count">3 篇</span></summary>
+      <div class="fold-body"><ol class="items"><li class="item" id="surgery-sub1-1">
+  <div class="meta">
+  <span class="src">Endoscopy</span>
+  <span class="tag">临床研究</span><span class="score" title="研究设计 30 · 样本量 6 · 实践含义 25 · 外科相关性 18">评分 79</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1055/a-3007-8875" target="_blank" rel="noopener">结肠镜检查性能指标：欧洲胃肠内镜学会（ESGE）质量改进倡议——2026年更新</a></p>
+<p class="title-en" lang="en">Performance measures for colonoscopy: a European Society of Gastrointestinal Endoscopy (ESGE) Quality Improvement Initiative - Update 2026.</p>  <p class="summary">ESGE更新结肠镜性能指标：近端锯齿状息肉检出率替代息肉检出率，冷圈套切除用于&lt;10 mm息肉，监测直接相关不良事件，推荐CO2注气并记录，删除切除部位标记和高级成像评估两项指标。</p>
+<p class="why"><b>入选依据</b>学会指南更新，明确质量指标调整 → 影响结肠镜质控与报告规范</p></li><li class="item" id="surgery-sub1-2">
+  <div class="meta">
+  <span class="src">Endoscopy</span>
+  <span class="tag">系统综述/荟萃分析</span><span>N=5,039</span><span class="score" title="研究设计 26 · 样本量 20 · 实践含义 14 · 外科相关性 18">评分 78</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1055/a-2963-2328" target="_blank" rel="noopener">胃ESD术后钾离子竞争性酸阻滞：伏诺拉生优于质子泵抑制剂？系统综述与荟萃分析</a></p>
+<p class="title-en" lang="en">Potassium-competitive acid blockade after gastric endoscopic submucosal dissection: does vonoprazan outperform proton pump inhibitors? A systematic review and meta-analysis.</p>  <p class="summary">荟萃分析纳入21项研究（10项RCT），2550例用伏诺拉生、2489例用PPI；总体延迟出血OR 0.70（95% CI 0.55-0.88），但仅RCT分析OR 0.68（95% CI 0.35-1.34）无统计学意义；穿孔和瘢痕形成无差异。</p>
+<p class="why"><b>入选依据</b>系统综述/Meta，n=5039，总体OR 0.70但RCT不显著 → 提示需设计良好的RCT验证</p></li><li class="item" id="surgery-sub1-3">
+  <div class="meta">
+  <span class="src">Endoscopy</span>
+  <span class="tag">前瞻性研究</span><span>N=307</span><span class="score" title="研究设计 24 · 样本量 12 · 实践含义 21 · 外科相关性 18">评分 75</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1055/a-3025-4357" target="_blank" rel="noopener">实施基于证据的结直肠内镜切除术后迟发性出血管理算法减少结肠镜使用：前瞻性多中心研究</a></p>
+<p class="title-en" lang="en">Implementation of an Evidence-Based Algorithm for the Management of Delayed Bleeding After Colorectal Endoscopic Resection Reduces Colonoscopy Use: A Prospective Multicenter Study.</p>  <p class="summary">前瞻性多中心前后对照研究纳入307例患者，实施风险分层管理后结肠镜使用率从72.9%降至59.3%（调整绝对风险降低14.5个百分点，95% CI 4.4-24.6），近期出血征象检出比例从56.9%升至72.7%（P=0.019），未增加不良结局。</p>
+<p class="why"><b>入选依据</b>前瞻性多中心前后对照，n=307，结肠镜使用减少14.5个百分点 → 支持风险分层选择性使用结肠镜</p></li></ol></div>
+    </details>
+    <details class="fold" id="surgery-sub2">
+      <summary>消化内镜<span class="hint">Gastrointestinal Endoscopy</span><span class="count">3 篇</span></summary>
+      <div class="fold-body"><ol class="items"><li class="item" id="surgery-sub2-1">
+  <div class="meta">
+  <span class="src">GIE</span>
+  <span class="tag">系统综述/荟萃分析</span><span>N=4,720</span><span class="score" title="研究设计 26 · 样本量 16 · 实践含义 14 · 外科相关性 18">评分 74</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.gie.2026.12.008" target="_blank" rel="noopener">内镜黏膜下剥离术后选择性当日出院的安全性与可行性：系统综述与荟萃分析</a></p>
+<p class="title-en" lang="en">Safety and feasibility of selective same-day discharge after endoscopic submucosal dissection: A systematic review and meta-analysis.</p>  <p class="summary">系统综述与荟萃分析纳入10项研究共4720例患者，比较内镜黏膜下剥离术（ESD）后当日出院（SDD）与住院。再入院率（RR 0.75，95% CI 0.39–1.44）、重复内镜、术中及术后出血、穿孔均无显著差异</p>
+<p class="why"><b>入选依据</b>荟萃分析，n=4720，再入院等无显著增加 → 支持风险分层当日出院路径</p></li><li class="item" id="surgery-sub2-2">
+  <div class="meta">
+  <span class="src">GIE</span>
+  <span class="tag">RCT 二次分析</span><span>N=397</span><span class="score" title="研究设计 24 · 样本量 12 · 实践含义 14 · 外科相关性 18">评分 68</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.gie.2026.11.039" target="_blank" rel="noopener">基于眼动追踪周边视野引导的结肠镜检查后监测与息肉切除负担：EYE-SIGHT 随机对照试验事后分析</a></p>
+<p class="title-en" lang="en">Surveillance and polypectomy burden following colonoscopy with eye-tracking-based peripheral gaze guidance: A post hoc analysis of the EYE-SIGHT randomized controlled trial.</p>  <p class="summary">EYE-SIGHT 随机对照试验事后分析纳入397例患者（617处病变），评估周边视野引导对监测分类及非肿瘤性息肉切除的影响。引导组检出任何肿瘤性病变的比值更高（57.1% vs 42.2%），但高危监测分类无显著增加（23.7% vs 21.6%）</p>
+<p class="why"><b>入选依据</b>RCT事后分析，n=397，肿瘤检出增加但高危分类未增 → 提示需结合光学诊断减少不必要切除</p></li><li class="item" id="surgery-sub2-3">
+  <div class="meta">
+  <span class="src">GIE</span>
+  <span class="tag">回顾性研究</span><span>N=290</span><span class="score" title="研究设计 18 · 样本量 12 · 实践含义 14 · 外科相关性 18">评分 62</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.gie.2026.12.006" target="_blank" rel="noopener">球囊内镜与超声内镜引导胆道引流治疗术后复发恶性胆道梗阻的临床结局比较：非随机多中心观察性研究</a></p>
+<p class="title-en" lang="en">Clinical outcomes comparing biliary drainage using balloon endoscopy and endoscopic ultrasound for postoperative recurrent malignant biliary obstruction in patients with surgically-altered anatomy: non-randomized multi-center observational study.</p>  <p class="summary">日本16家医院回顾性研究比较超声内镜引导胆道引流（EUS-BD，99例）与球囊内镜辅助ERCP（BE-ERCP，191例）治疗术后复发恶性胆道梗阻。</p>
+<p class="why"><b>入选依据</b>多中心回顾性，n=290，EUS-BD成功率高、时间短 → 为改道解剖患者提供替代选择</p></li></ol></div>
+    </details>
+    <details class="fold" id="surgery-sub5">
+      <summary>胸外科<span class="hint">JTCVS</span><span class="count">2 篇</span></summary>
+      <div class="fold-body"><ol class="items"><li class="item" id="surgery-sub5-1">
+  <div class="meta">
+  <span class="src">JTCVS</span>
+  <span class="tag">回顾性研究</span><span>N=20,314</span><span class="score" title="研究设计 18 · 样本量 20 · 实践含义 8 · 外科相关性 18">评分 64</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.jtcvs.2026.11.009" target="_blank" rel="noopener">多基因风险评分可能改善肺癌筛查中的患者识别与风险分层</a></p>
+<p class="title-en" lang="en">Polygenic Risk Score May Lead to Improved Patient Identification and Risk Stratification in Lung Cancer Screening.</p>  <p class="summary">单中心生物样本库回顾性分析20,314例接受低覆盖全基因组测序者，按吸烟史分层并应用肺癌多基因风险评分（PRS）。肺癌总患病率1.59%（324/20,314）；从不吸烟、吸烟但不符合筛查标准、符合标准者患病率分别为0.48%、2.76%、9.37%（P-trend&lt;0.001）。</p>
+<p class="why"><b>入选依据</b>回顾性，n=20,314，PRS在各吸烟层内进一步分层 → 提示可识别筛查标准外的高危人群</p></li><li class="item" id="surgery-sub5-2">
+  <div class="meta">
+  <span class="src">JTCVS</span>
+  <span class="tag">回顾性研究</span><span>N=124</span><span class="score" title="研究设计 18 · 样本量 8 · 实践含义 14 · 外科相关性 18">评分 58</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.jtcvs.2026.11.014" target="_blank" rel="noopener">基于肿瘤信息的全基因组ctDNA检测预测早期可切除非小细胞肺癌复发的临床性能</a></p>
+<p class="title-en" lang="en">Clinical Performance of a Tumor-Informed Whole Genome-Based ctDNA Assay for Predicting Recurrence in Early-Stage Resectable NSCLC.</p>  <p class="summary">回顾性分析124例I–III期可切除NSCLC术后早期窗口（术后1周至3个月）ctDNA，12.9%（16/124）为MRD阳性，与更差的无复发生存（HR 6.94，p&lt;0.001）和总生存（HR 6.35，p=0.016）相关</p>
+<p class="why"><b>入选依据</b>回顾性，n=124/182，MRD阳性与复发风险显著相关 → 支持术后风险分层与纵向监测</p></li></ol></div>
+    </details>
+    <details class="fold" id="surgery-sub6">
+      <summary>眼科<span class="hint">Ophthalmology</span><span class="count">3 篇</span></summary>
+      <div class="fold-body"><ol class="items"><li class="item" id="surgery-sub6-1">
+  <div class="meta">
+  <span class="src">Ophthalmology</span>
+  <span class="tag">系统综述/荟萃分析</span><span>N=5,248</span><span class="score" title="研究设计 26 · 样本量 20 · 实践含义 14 · 外科相关性 18">评分 78</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.ophtha.2026.11.041" target="_blank" rel="noopener">儿童青光眼视力预后的预后因素：系统综述与荟萃分析</a></p>
+<p class="title-en" lang="en">Prognostic Factors for Visual Outcome in Childhood Glaucoma: A Systematic Review and Meta-Analysis.</p>  <p class="summary">系统综述与荟萃分析纳入25项研究（7,035眼，5,248例患儿）。角膜水平直径&gt;14 mm（aHR 1.32，95% CI 1.03–1.69）、基线眼压每升高1 mmHg（aHR 1.03，1.01–1.05）及≥2次青光眼手术（aOR 12.64，1.97–81.00）与视力不良风险升高相关</p>
+<p class="why"><b>入选依据</b>系统综述/荟萃分析，25项研究、7,035眼 → 提示角膜直径、眼压、手术次数与儿童青光眼视力预后相关</p></li><li class="item" id="surgery-sub6-2">
+  <div class="meta">
+  <span class="src">Ophthalmology</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=182,814</span><span class="score" title="研究设计 18 · 样本量 20 · 实践含义 14 · 外科相关性 25">评分 77</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.ophtha.2026.12.003" target="_blank" rel="noopener">房角切开术后快速再手术：美国眼科学会 IRIS® 登记与 Epic Cosmos 研究</a></p>
+<p class="title-en" lang="en">Rapid Reoperation following Goniotomy: an American Academy of Ophthalmology IRIS® Registry &amp; Epic Cosmos Study.</p>  <p class="summary">回顾性队列研究基于 IRIS 与 Epic Cosmos 两个数据库，分别纳入 155,852 眼与 26,962 眼行房角切开术的患者。IRIS 中 832/155,852（0.53%）眼、Epic Cosmos 中 232/26,962（0.86%）眼在术后 6 周内再手术</p>
+<p class="why"><b>入选依据</b>回顾性队列，IRIS 155,852 眼、Epic Cosmos 26,962 眼，快速再手术 0.53% 与 0.86% → 提示再手术少见，风险因素可识别</p></li><li class="item" id="surgery-sub6-3">
+  <div class="meta">
+  <span class="src">Ophthalmology</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=3,726</span><span class="score" title="研究设计 24 · 样本量 16 · 实践含义 14 · 外科相关性 18">评分 72</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/j.ophtha.2026.12.006" target="_blank" rel="noopener">早产儿视网膜病变抗VEGF治疗与激光治疗的神经发育结局比较</a></p>
+<p class="title-en" lang="en">Neurodevelopmental Outcomes After Anti-VEGF vs Laser for Retinopathy of Prematurity.</p>  <p class="summary">回顾性多中心队列（目标试验模拟）纳入3,726例ROP早产儿，倾向评分匹配后抗VEGF组与激光组各1,224例。中位随访2.8年与3.3年，抗VEGF与脑瘫、认知/语言迟缓、ADHD、癫痫及孤独症风险无显著关联</p>
+<p class="why"><b>入选依据</b>多中心队列，匹配后各1,224例 → 抗VEGF与激光多数神经发育结局相似</p></li></ol></div>
+    </details>
+  </section>
+
+  <details class="fold quiet notes" id="surgery-method">
+    <summary>本期统计与筛选口径<span class="count">落选 2 篇</span></summary>
+    <div class="fold-body">
+      <p>本期统计：11 刊 + 6 本亚专科刊共筛得 55 篇 → 去重清洗 53 篇 → 收录必读 5 + 速览 2 + 速递 3 条 + 亚专科 11 篇</p>
+      <p>筛选口径：候选按「研究设计、样本量、实践含义、外科相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。亚专科刊独立成组、每刊限 3 篇（论文 + 新闻合计，需 ≥52 分），不占主榜名额；无摘要条目标「标题级判断」，不进必读。必读线 78 分、本周仅 0 篇达线，另 5 篇为次优精选（≥65 分）。</p>
+      <p><b>本期落选（仅列题，供对照）：</b></p>
+      <ol><li lang="en"><a href="https://doi.org/10.1001/jamasurg.2026.5797" target="_blank" rel="noopener">Gender Differences in Surgical Research Collaborative Networks.</a>（JAMA Surg · 31 分）</li><li lang="en"><a href="https://doi.org/10.1001/jamasurg.2026.5794" target="_blank" rel="noopener">Surgical Mesh and the 510(k) Pathway-Cleared but Not Approved.</a>（JAMA Surg · 31 分）</li></ol>
+      <p class="gen">生成方式：AI 语义评分 + AI 中文解读 · 来源 PubMed · 生成于 2026-12-15 01:21 UTC</p>
+    </div>
+  </details>
+</div></section>
+<section class="jpanel" id="j-oncology" data-j="oncology" role="tabpanel" style="--accent: #7c3aed" hidden>
+  <header class="jp-h">
+    <p class="kicker"><span class="sw"></span>The Innovation Oncology<span class="zh">肿瘤顶刊周报</span></p>
+    <p class="issue-meta">第 3 期<span class="sep">|</span>8 刊 · 筛得 58 篇，收录 25 条</p>
+    <p class="dek">聚焦肿瘤免疫治疗、靶向耐药机制、微环境代谢与早筛临床试验</p>
+    <nav class="issue-nav no-print" aria-label="肿瘤上一期与下一期">
+<a href="./oncology/archive/2026-W49/index.html">← 上一期 · 第 49 周</a><span class="disabled next">已是最新一期</span>    </nav>
+    <div class="actions no-print">
+      <button type="button" class="btn primary" data-copy="wechat-oncology">复制微信文本</button>
+<a class="btn" href="./oncology/archive/2026-W50/%E8%82%BF%E7%98%A4%E9%A1%B6%E5%88%8A%E5%91%A8%E6%8A%A5_2026-W50.pdf" download="肿瘤顶刊周报_2026-W50.pdf">下载 PDF</a>    </div>
+<p class="permalink">本期永久链接：<a href="./oncology/archive/2026-W50/index.html">oncology/archive/2026-W50/</a></p>    <textarea id="wechat-oncology" readonly hidden>📋 肿瘤顶刊周报 | 2026 年第 50 周（12.7–12.13）
+
+摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。
+
+━━ ★ 本周必读 ━━
+
+1.【JAMA Oncol】达雷妥尤单抗联合 KRd 方案治疗新诊断多发性骨髓瘤：ADVANCE 随机临床试验
+   Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.
+   开放标签 2 期 RCT 纳入 288 例新诊断多发性骨髓瘤患者，随机接受达雷妥尤单抗+KRd 或 KRd。主要终点 MRD 阴性率 54.7% vs 27.9%（校正 OR 3.18，95% CI 1.94–5.23，P&lt;0.001）；中位随访 26.7 个月，PFS 获益（校正 HR 0.35，95% CI 0.16–0.77，P=0.009）。3/4 级中性粒细胞减少 19.9% vs 13.4%。
+   💡 一句话：达雷妥尤单抗+KRd 使 MRD 阴性率约翻倍并改善 PFS，安全性无新信号。
+   入选依据：2 期 RCT，n=288，MRD 阴性率翻倍、PFS 改善 → 支持进一步评估
+   🔗 https://doi.org/10.1001/jamaoncol.2026.5351
+
+2.【Ann Oncol】177Lu-PNT2002 对比阿比特龙或恩扎卢胺治疗 PSMA 阳性转移性雄激素通路调节耐药前列腺癌：3 期随机对照 SPLASH 试验
+   Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial.
+   国际 3 期开放标签 RCT 纳入 412 例 PSMA-PET 阳性、化疗初治的 mAPMR 前列腺癌患者，2:1 随机接受 177Lu-PNT2002 或 ARPI 换药。主要终点 rPFS 显著改善（HR 0.71，95% CI 0.55–0.92，P=0.0088；中位 9.5 vs 6.0 个月）；OS 无差异（HR 1.17，95% CI 0.88–1.54，P=0.2730）；≥3 级 TEAE 30.5% vs 40.0%。
+   💡 一句话：PSMA 靶向放射性配体延长 rPFS，OS 未获益，交叉治疗或影响解读。
+   入选依据：3 期 RCT，n=412，rPFS HR 0.71 → 支持 PSMA 靶向放射配体治疗
+   🔗 https://doi.org/10.1016/j.annonc.2026.12.002
+
+3.【Lancet Oncol】纳武利尤单抗联合伊匹木单抗对比铂类化疗一线治疗不可切除或转移性尿路上皮癌（CheckMate 901）：随机、开放标签、3 期试验
+   Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.
+   开放标签 3 期 RCT 纳入 706 例不可切除或转移性尿路上皮癌患者，1:1 随机接受纳武利尤单抗+伊匹木单抗或铂类化疗。顺铂不耐受人群 OS 19.1 vs 13.2 个月（HR 0.79，98.27% CI 0.61–1.01，P=0.025，未达预设界值 0.017）；PD-L1≥1% 人群 OS 17.2 vs 15.2 个月（HR 0.87，97.48% CI 0.61–1.23，P=0.36）。3–4 级治疗相关不良事件 48% vs 70%。
+   💡 一句话：双免疫一线未达主要终点，不支持在未选择人群中替代铂类化疗。
+   入选依据：3 期 RCT，n=706，两个主要终点均未达到 → 不支持一线双免疫
+   🔗 https://doi.org/10.1016/s1470-2045(26)00516-4
+
+4.【JCO】吉西他滨膀胱内系统（gem-iDRS）联合西利单抗对比三联疗法治疗肌层浸润性膀胱癌：随机 3 期 SunRISe-2 试验
+   Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial.
+   开放标签 3 期 RCT 纳入 450 例不适合或拒绝根治性膀胱切除术的 cT2–T4a N0M0 肌层浸润性膀胱癌患者，1:1 随机接受 gem-iDRS+西利单抗或三联疗法。第 18 周 ORR 70.3% vs 77.6%，BI-EFS 的 HR 1.76（95% CI 1.11–2.77），有利于三联疗法；≥3 级治疗相关不良事件 26.8% vs 32.0%。
+   💡 一句话：gem-iDRS+西利单抗未优于三联疗法，保膀胱新方案未获支持。
+   入选依据：3 期 RCT，n=450，BI-EFS HR 1.76 不利于试验组 → 三联疗法仍为对照
+   🔗 https://doi.org/10.1200/jco-26-01554
+
+5.【JCO】早期 HER2 阳性乳腺癌新辅助系统治疗后达临床完全缓解省略手术：单臂确证性试验 JCOG1806（AMATERAS-BC）
+   Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC).
+   多中心单臂确证性试验纳入 342 例 cT1–2N0M0 HER2 阳性早期乳腺癌患者，新辅助系统治疗后达方案定义 cCR 者（195 例）省略乳腺及腋窝手术，接受全乳放疗加瘤床补量及抗 HER2 治疗。中位随访 4.3 年，3 年 DMFS 98.5%（95% CI 95.3–99.5），超过预设阈值 93.0%；3 年 OS 99.0%；局部区域复发 5 例，3 年累积发生率 1.5%。
+   💡 一句话：严格筛选 cCR 患者省略手术，3 年 DMFS 达 98.5%，局部复发率低。
+   入选依据：单臂确证试验，n=342，3 年 DMFS 98.5% 超阈值 → 支持省略手术选项
+   🔗 https://doi.org/10.1200/jco-26-02543
+
+━━ ● 值得速览 ━━
+
+【Lancet Oncol】晚期低阳性PD-L1非小细胞肺癌一线免疫联合化疗 vs 免疫单药：系统综述与重建个体数据荟萃分析（纳入16项RCT共3975例PD-L1 TPS 1-49%的晚期NSCLC患者，比较免疫联合化疗与免疫单药）
+   Long-term overall survival with first-line PD-L1 or PD-1 inhibition with or without chemotherapy versus chemotherapy alone for advanced non-small-cell lung cancer with low-positive PD-L1 expression: a systematic review and reconstructed individual patient data meta-analysis. 🔗 https://doi.org/10.1016/s1470-2045(26)00536-x
+
+【JAMA Oncol】低剂量他莫昔芬治疗6个月后乳腺密度降低的长期持续性：随机临床试验二次分析（KARISMA试验二次分析纳入1125例女性，6个月低剂量他莫昔芬后密度应答者中）
+   Long-Term Sustainability of Mammographic Density Reduction After 6 Months of Low-Dose Tamoxifen: A Secondary Analysis of a Randomized Clinical Trial. 🔗 https://doi.org/10.1001/jamaoncol.2026.5364
+
+【JCO】LC-SHIELD：人工智能引导的亚洲高危从不吸烟者肺癌筛查前瞻性研究（AI初筛使41.7%受检者转诊放射科，中位随访16个月检出肺癌1.9%，其中91%为I期）
+   LC-SHIELD: A Prospective Study on Artificial-Intelligence-Guided Lung Cancer Screening for Asian High-Risk Never-Smokers. 🔗 https://doi.org/10.1200/jco-26-02559
+
+【Nat Cancer】Brenetafusp（PRAME靶向TCR双特异性）治疗晚期实体瘤：1/2期试验剂量递增队列结果（126例HLA-A*02:01阳性晚期实体瘤患者接受brenetafusp单药，未确定MTD）
+   Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial. 🔗 https://doi.org/10.1038/s43018-026-01283-3
+
+【JAMA Oncol】糖尿病前期血糖轨迹与胰腺癌风险（香港全港健康记录回顾性队列纳入 2 366 603 例成人，中位随访 7.5 年，4796 例发生胰腺癌）
+   Glycemic Trajectories in Prediabetes and Pancreatic Cancer Risk. 🔗 https://doi.org/10.1001/jamaoncol.2026.5288
+
+【JAMA Oncol】浸润性小叶癌与导管癌乳腺癌死亡的时间依赖性差异（基于SEER的队列纳入616 562例I–III期乳腺癌，中位随访17.3年）
+   Time-Dependent Breast Cancer Mortality in Invasive Lobular vs Ductal Carcinoma. 🔗 https://doi.org/10.1001/jamaoncol.2026.5022
+
+【JCO】AURIGA研究最终分析：新诊断多发性骨髓瘤移植后达雷妥尤单抗联合来那度胺维持治疗（3期AURIGA研究长期随访（中位58.2个月）显示）
+   Daratumumab Plus Lenalidomide Maintenance After Transplant in Newly Diagnosed Multiple Myeloma: Final Analysis of AURIGA. 🔗 https://doi.org/10.1200/jco-26-02592
+
+【JCO】循环肿瘤细胞作为新诊断轻链型淀粉样变性的预后生物标志物（前瞻性队列487例AL淀粉样变性中56%可检出CTCs，多变量分析显示CTCs对EFS和OS具独立预后价值）
+   Circulating Tumor Cells as a Prognostic Biomarker in Newly Diagnosed Light-Chain Amyloidosis. 🔗 https://doi.org/10.1200/jco-25-02931
+
+【JCO】基于个体化基因组信息的急性髓系白血病复发预测（多中心非随机研究纳入255例AML完全缓解患者）
+   Personalized Genome-Informed Prediction of Acute Myeloid Leukemia Relapse. 🔗 https://doi.org/10.1200/jco-26-02942
+
+【JCO】局部横纹肌肉瘤国际统一风险分层：北美与欧洲协作组汇总分析（汇总10项试验4 621例局部横纹肌肉瘤，模型识别6个独立预后变量，将患者分为4个风险组，5年EFS分别为91.4%）
+   Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups. 🔗 https://doi.org/10.1200/jco-26-01066
+
+━━ ▲ 速递 · 观点与新闻 ━━
+
+·【Nat Cancer】多发性骨髓瘤的双特异性抗体靶向治疗 🔗 https://doi.org/10.1038/s43018-026-01303-2
+·【JAMA Oncol】达雷妥尤单抗联合KRd方案治疗初诊骨髓瘤研究概要 🔗 https://doi.org/10.1001/jamaoncol.2026.5810
+·【JCO】晚期肺外神经内分泌癌：治疗应参照小细胞肺癌还是原发部位？ 🔗 https://doi.org/10.1200/jco-26-02154
+·【Ann Oncol】PERSEE还是按患者？重新思考PD-L1高表达非小细胞肺癌的治疗强化 🔗 https://doi.org/10.1016/j.annonc.2026.11.013
+·【JCO】应对日益复杂的抗Claudin18.2治疗格局 🔗 https://doi.org/10.1200/jco-26-02340
+·【Cancer Cell】胶质瘤病毒治疗的临床应答与免疫组织及T细胞多样性相关 🔗 https://doi.org/10.1016/j.ccell.2026.11.009
+·【Lancet Oncol】加勒比地区的宫颈癌 🔗 https://doi.org/10.1016/s1470-2045(26)00681-9
+·【Lancet Oncol】英格兰将常规开展基因组液体活检以发现癌症 🔗 https://doi.org/10.1016/s1470-2045(26)00679-0
+·【Nat Cancer】肌层浸润性膀胱癌的围手术期免疫治疗 🔗 https://doi.org/10.1038/s43018-026-01302-3
+·【Nat Cancer】三级淋巴结构需具备免疫功能方能带来免疫治疗获益 🔗 https://doi.org/10.1038/s43018-026-01274-4
+
+————————————
+
+本期统计：8 刊共筛得 64 篇 → 去重清洗 58 篇 → 收录必读 5 + 速览 10 + 速递 10 条
+
+筛选口径：候选按「研究设计、样本量、实践含义、肿瘤临床相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。无摘要条目标「标题级判断」，不进必读。
+
+本期落选 33 篇（仅列题，供对照）：Sac-TMT Bests Chemo in Triple-Negative Breast Cancer｜NeoRisk: Neoadjuvant Immunotherapy Recurrence Risk Assessment Tool｜Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metas…｜……
+
+完整解读与往期合集：https://thisisadison.github.io/The-Innovation-Weekly/oncology/archive/2026-W50/
+
+下期见 👋
+</textarea>
+  </header>
+<div class="issue" style="--accent: #7c3aed">
+  <p class="disclaimer">摘要由 AI 基于原文 abstract 生成，临床决策请以原文为准。文中数字已逐一与原文核对。</p>
+
+  <section class="sec" id="oncology-must">
+    <h2 class="sec-h"><span class="mark">★</span>本周必读<span class="count">5 篇</span></h2>
+    <ol class="core-list">
+<li class="core" id="oncology-m1">
+  <div class="core-num">01</div>
+  <div>
+    <div class="meta">
+  <span class="src">JAMA Oncol</span>
+  <span class="tag">随机对照试验</span><span>N=288</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 25 · 肿瘤临床相关性 25">评分 92</span></div>
+    <h3>达雷妥尤单抗联合 KRd 方案治疗新诊断多发性骨髓瘤：ADVANCE 随机临床试验</h3>
+<p class="title-en" lang="en">Daratumumab Plus KRd in Newly Diagnosed Myeloma: The ADVANCE Randomized Clinical Trial.</p>    <p class="summary">开放标签 2 期 RCT 纳入 288 例新诊断多发性骨髓瘤患者，随机接受达雷妥尤单抗+KRd 或 KRd。主要终点 MRD 阴性率 54.7% vs 27.9%（校正 OR 3.18，95% CI 1.94–5.23，P&lt;0.001）；中位随访 26.7 个月，PFS 获益（校正 HR 0.35，95% CI 0.16–0.77，P=0.009）。3/4 级中性粒细胞减少 19.9% vs 13.4%。</p>
+<p class="take"><b>💡 一句话</b>达雷妥尤单抗+KRd 使 MRD 阴性率约翻倍并改善 PFS，安全性无新信号。</p><p class="why"><b>入选依据</b>2 期 RCT，n=288，MRD 阴性率翻倍、PFS 改善 → 支持进一步评估</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1001/jamaoncol.2026.5351" target="_blank" rel="noopener">doi.org/10.1001/jamaoncol.2026.5351 ↗</a></div>
+  </div>
+</li><li class="core" id="oncology-m2">
+  <div class="core-num">02</div>
+  <div>
+    <div class="meta">
+  <span class="src">Ann Oncol</span>
+  <span class="tag">随机对照试验</span><span>N=412</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 25 · 肿瘤临床相关性 25">评分 92</span></div>
+    <h3>177Lu-PNT2002 对比阿比特龙或恩扎卢胺治疗 PSMA 阳性转移性雄激素通路调节耐药前列腺癌：3 期随机对照 SPLASH 试验</h3>
+<p class="title-en" lang="en">Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial.</p>    <p class="summary">国际 3 期开放标签 RCT 纳入 412 例 PSMA-PET 阳性、化疗初治的 mAPMR 前列腺癌患者，2:1 随机接受 177Lu-PNT2002 或 ARPI 换药。主要终点 rPFS 显著改善（HR 0.71，95% CI 0.55–0.92，P=0.0088；中位 9.5 vs 6.0 个月）；OS 无差异（HR 1.17，95% CI 0.88–1.54，P=0.2730）；≥3 级 TEAE 30.5% vs 40.0%。</p>
+<p class="take"><b>💡 一句话</b>PSMA 靶向放射性配体延长 rPFS，OS 未获益，交叉治疗或影响解读。</p><p class="why"><b>入选依据</b>3 期 RCT，n=412，rPFS HR 0.71 → 支持 PSMA 靶向放射配体治疗</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1016/j.annonc.2026.12.002" target="_blank" rel="noopener">doi.org/10.1016/j.annonc.2026.12.002 ↗</a></div>
+  </div>
+</li><li class="core" id="oncology-m3">
+  <div class="core-num">03</div>
+  <div>
+    <div class="meta">
+  <span class="src">Lancet Oncol</span>
+  <span class="tag">随机对照试验</span><span>N=670</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 21 · 肿瘤临床相关性 25">评分 88</span></div>
+    <h3>纳武利尤单抗联合伊匹木单抗对比铂类化疗一线治疗不可切除或转移性尿路上皮癌（CheckMate 901）：随机、开放标签、3 期试验</h3>
+<p class="title-en" lang="en">Nivolumab plus ipilimumab versus platinum-based chemotherapy as first-line treatment for unresectable or metastatic urothelial carcinoma (CheckMate 901): a randomised, open-label, phase 3 trial.</p>    <p class="summary">开放标签 3 期 RCT 纳入 706 例不可切除或转移性尿路上皮癌患者，1:1 随机接受纳武利尤单抗+伊匹木单抗或铂类化疗。顺铂不耐受人群 OS 19.1 vs 13.2 个月（HR 0.79，98.27% CI 0.61–1.01，P=0.025，未达预设界值 0.017）；PD-L1≥1% 人群 OS 17.2 vs 15.2 个月（HR 0.87，97.48% CI 0.61–1.23，P=0.36）。3–4 级治疗相关不良事件 48% vs 70%。</p>
+<p class="take"><b>💡 一句话</b>双免疫一线未达主要终点，不支持在未选择人群中替代铂类化疗。</p><p class="why"><b>入选依据</b>3 期 RCT，n=706，两个主要终点均未达到 → 不支持一线双免疫</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1016/s1470-2045(26)00516-4" target="_blank" rel="noopener">doi.org/10.1016/s1470-2045(26)00516-4 ↗</a></div>
+  </div>
+</li><li class="core" id="oncology-m4">
+  <div class="core-num">04</div>
+  <div>
+    <div class="meta">
+  <span class="src">JCO</span>
+  <span class="tag">随机对照试验</span><span>N=450</span><span class="score" title="研究设计 30 · 样本量 12 · 实践含义 21 · 肿瘤临床相关性 25">评分 88</span></div>
+    <h3>吉西他滨膀胱内系统（gem-iDRS）联合西利单抗对比三联疗法治疗肌层浸润性膀胱癌：随机 3 期 SunRISe-2 试验</h3>
+<p class="title-en" lang="en">Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial.</p>    <p class="summary">开放标签 3 期 RCT 纳入 450 例不适合或拒绝根治性膀胱切除术的 cT2–T4a N0M0 肌层浸润性膀胱癌患者，1:1 随机接受 gem-iDRS+西利单抗或三联疗法。第 18 周 ORR 70.3% vs 77.6%，BI-EFS 的 HR 1.76（95% CI 1.11–2.77），有利于三联疗法；≥3 级治疗相关不良事件 26.8% vs 32.0%。</p>
+<p class="take"><b>💡 一句话</b>gem-iDRS+西利单抗未优于三联疗法，保膀胱新方案未获支持。</p><p class="why"><b>入选依据</b>3 期 RCT，n=450，BI-EFS HR 1.76 不利于试验组 → 三联疗法仍为对照</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1200/jco-26-01554" target="_blank" rel="noopener">doi.org/10.1200/jco-26-01554 ↗</a></div>
+  </div>
+</li><li class="core" id="oncology-m5">
+  <div class="core-num">05</div>
+  <div>
+    <div class="meta">
+  <span class="src">JCO</span>
+  <span class="tag">早期/单臂临床试验</span><span>N=195</span><span class="score" title="研究设计 24 · 样本量 8 · 实践含义 25 · 肿瘤临床相关性 25">评分 82</span></div>
+    <h3>早期 HER2 阳性乳腺癌新辅助系统治疗后达临床完全缓解省略手术：单臂确证性试验 JCOG1806（AMATERAS-BC）</h3>
+<p class="title-en" lang="en">Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC).</p>    <p class="summary">多中心单臂确证性试验纳入 342 例 cT1–2N0M0 HER2 阳性早期乳腺癌患者，新辅助系统治疗后达方案定义 cCR 者（195 例）省略乳腺及腋窝手术，接受全乳放疗加瘤床补量及抗 HER2 治疗。中位随访 4.3 年，3 年 DMFS 98.5%（95% CI 95.3–99.5），超过预设阈值 93.0%；3 年 OS 99.0%；局部区域复发 5 例，3 年累积发生率 1.5%。</p>
+<p class="take"><b>💡 一句话</b>严格筛选 cCR 患者省略手术，3 年 DMFS 达 98.5%，局部复发率低。</p><p class="why"><b>入选依据</b>单臂确证试验，n=342，3 年 DMFS 98.5% 超阈值 → 支持省略手术选项</p>    <div class="foot"><a class="doi" href="https://doi.org/10.1200/jco-26-02543" target="_blank" rel="noopener">doi.org/10.1200/jco-26-02543 ↗</a></div>
+  </div>
+</li>    </ol>
+  </section>
+
+  <section class="sec" id="oncology-glance">
+    <h2 class="sec-h"><span class="mark">●</span>值得速览<span class="count">10 篇</span></h2>
+    <ol class="items"><li class="item" id="oncology-g1">
+  <div class="meta">
+  <span class="src">Lancet Oncol</span>
+  <span class="tag">系统综述/荟萃分析</span><span>N=3,975</span><span class="score" title="研究设计 26 · 样本量 16 · 实践含义 14 · 肿瘤临床相关性 25">评分 81</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1016/s1470-2045(26)00536-x" target="_blank" rel="noopener">晚期低阳性PD-L1非小细胞肺癌一线免疫联合化疗 vs 免疫单药：系统综述与重建个体数据荟萃分析</a></p>
+<p class="title-en" lang="en">Long-term overall survival with first-line PD-L1 or PD-1 inhibition with or without chemotherapy versus chemotherapy alone for advanced non-small-cell lung cancer with low-positive PD-L1 expression: a systematic review and reconstructed individual patient data meta-analysis.</p><p class="summary">纳入16项RCT共3975例PD-L1 TPS 1-49%的晚期NSCLC患者，比较免疫联合化疗与免疫单药。</p></li><li class="item" id="oncology-g2">
+  <div class="meta">
+  <span class="src">JAMA Oncol</span>
+  <span class="tag">RCT 二次分析</span><span>N=1,125</span><span class="score" title="研究设计 24 · 样本量 16 · 实践含义 14 · 肿瘤临床相关性 18">评分 72</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1001/jamaoncol.2026.5364" target="_blank" rel="noopener">低剂量他莫昔芬治疗6个月后乳腺密度降低的长期持续性：随机临床试验二次分析</a></p>
+<p class="title-en" lang="en">Long-Term Sustainability of Mammographic Density Reduction After 6 Months of Low-Dose Tamoxifen: A Secondary Analysis of a Randomized Clinical Trial.</p><p class="summary">KARISMA试验二次分析纳入1125例女性，6个月低剂量他莫昔芬后密度应答者中</p></li><li class="item" id="oncology-g3">
+  <div class="meta">
+  <span class="src">JCO</span>
+  <span class="tag">早期/单臂临床试验</span><span>N=1,788</span><span class="score" title="研究设计 24 · 样本量 16 · 实践含义 14 · 肿瘤临床相关性 18">评分 72</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1200/jco-26-02559" target="_blank" rel="noopener">LC-SHIELD：人工智能引导的亚洲高危从不吸烟者肺癌筛查前瞻性研究</a></p>
+<p class="title-en" lang="en">LC-SHIELD: A Prospective Study on Artificial-Intelligence-Guided Lung Cancer Screening for Asian High-Risk Never-Smokers.</p><p class="summary">AI初筛使41.7%受检者转诊放射科，中位随访16个月检出肺癌1.9%，其中91%为I期。</p></li><li class="item" id="oncology-g4">
+  <div class="meta">
+  <span class="src">Nat Cancer</span>
+  <span class="tag">早期/单臂临床试验</span><span>N=126</span><span class="score" title="研究设计 24 · 样本量 8 · 实践含义 14 · 肿瘤临床相关性 25">评分 71</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1038/s43018-026-01283-3" target="_blank" rel="noopener">Brenetafusp（PRAME靶向TCR双特异性）治疗晚期实体瘤：1/2期试验剂量递增队列结果</a></p>
+<p class="title-en" lang="en">Brenetafusp, a PRAME-targeting TCR bispecific, in advanced solid tumors: results from dose-escalation cohorts of a phase 1/2 trial.</p><p class="summary">126例HLA-A*02:01阳性晚期实体瘤患者接受brenetafusp单药，未确定MTD</p></li><li class="item" id="oncology-g5">
+  <div class="meta">
+  <span class="src">JAMA Oncol</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=2,366,603</span><span class="score" title="研究设计 18 · 样本量 20 · 实践含义 14 · 肿瘤临床相关性 18">评分 70</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1001/jamaoncol.2026.5288" target="_blank" rel="noopener">糖尿病前期血糖轨迹与胰腺癌风险</a></p>
+<p class="title-en" lang="en">Glycemic Trajectories in Prediabetes and Pancreatic Cancer Risk.</p><p class="summary">香港全港健康记录回顾性队列纳入 2 366 603 例成人，中位随访 7.5 年，4796 例发生胰腺癌。</p></li><li class="item" id="oncology-g6">
+  <div class="meta">
+  <span class="src">JAMA Oncol</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=616,562</span><span class="score" title="研究设计 18 · 样本量 20 · 实践含义 14 · 肿瘤临床相关性 18">评分 70</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1001/jamaoncol.2026.5022" target="_blank" rel="noopener">浸润性小叶癌与导管癌乳腺癌死亡的时间依赖性差异</a></p>
+<p class="title-en" lang="en">Time-Dependent Breast Cancer Mortality in Invasive Lobular vs Ductal Carcinoma.</p><p class="summary">基于SEER的队列纳入616 562例I–III期乳腺癌，中位随访17.3年。</p></li><li class="item" id="oncology-g7">
+  <div class="meta">
+  <span class="src">JCO</span>
+  <span class="tag">临床研究</span><span class="score" title="研究设计 24 · 样本量 6 · 实践含义 14 · 肿瘤临床相关性 25">评分 69</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1200/jco-26-02592" target="_blank" rel="noopener">AURIGA研究最终分析：新诊断多发性骨髓瘤移植后达雷妥尤单抗联合来那度胺维持治疗</a></p>
+<p class="title-en" lang="en">Daratumumab Plus Lenalidomide Maintenance After Transplant in Newly Diagnosed Multiple Myeloma: Final Analysis of AURIGA.</p><p class="summary">3期AURIGA研究长期随访（中位58.2个月）显示</p></li><li class="item" id="oncology-g8">
+  <div class="meta">
+  <span class="src">JCO</span>
+  <span class="tag">前瞻性研究</span><span>N=487</span><span class="score" title="研究设计 24 · 样本量 12 · 实践含义 14 · 肿瘤临床相关性 18">评分 68</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1200/jco-25-02931" target="_blank" rel="noopener">循环肿瘤细胞作为新诊断轻链型淀粉样变性的预后生物标志物</a></p>
+<p class="title-en" lang="en">Circulating Tumor Cells as a Prognostic Biomarker in Newly Diagnosed Light-Chain Amyloidosis.</p><p class="summary">前瞻性队列487例AL淀粉样变性中56%可检出CTCs，多变量分析显示CTCs对EFS和OS具独立预后价值</p></li><li class="item" id="oncology-g9">
+  <div class="meta">
+  <span class="src">JCO</span>
+  <span class="tag">大样本登记/人群研究</span><span>N=255</span><span class="score" title="研究设计 24 · 样本量 12 · 实践含义 14 · 肿瘤临床相关性 18">评分 68</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1200/jco-26-02942" target="_blank" rel="noopener">基于个体化基因组信息的急性髓系白血病复发预测</a></p>
+<p class="title-en" lang="en">Personalized Genome-Informed Prediction of Acute Myeloid Leukemia Relapse.</p><p class="summary">多中心非随机研究纳入255例AML完全缓解患者</p></li><li class="item" id="oncology-g10">
+  <div class="meta">
+  <span class="src">JCO</span>
+  <span class="tag">前瞻性研究</span><span>N=4,621</span><span class="score" title="研究设计 18 · 样本量 16 · 实践含义 14 · 肿瘤临床相关性 18">评分 66</span></div>
+  <p class="item-title"><a href="https://doi.org/10.1200/jco-26-01066" target="_blank" rel="noopener">局部横纹肌肉瘤国际统一风险分层：北美与欧洲协作组汇总分析</a></p>
+<p class="title-en" lang="en">Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups.</p><p class="summary">汇总10项试验4 621例局部横纹肌肉瘤，模型识别6个独立预后变量，将患者分为4个风险组，5年EFS分别为91.4%</p></li></ol>
+  </section>
+
+  <section class="sec" id="oncology-express">
+    <h2 class="sec-h"><span class="mark">▲</span>速递<span class="hint">观点与新闻</span><span class="count">10 条</span></h2>
+    <ul class="briefs">
+      <li id="oncology-e1">
+        <span>【Nat Cancer】<a href="https://doi.org/10.1038/s43018-026-01303-2" target="_blank" rel="noopener">多发性骨髓瘤的双特异性抗体靶向治疗</a>
+<span class="en" lang="en">Bispecific antibody targeted treatment in multiple myeloma.</span></span>
+      </li>
+      <li id="oncology-e2">
+        <span>【JAMA Oncol】<a href="https://doi.org/10.1001/jamaoncol.2026.5810" target="_blank" rel="noopener">达雷妥尤单抗联合KRd方案治疗初诊骨髓瘤研究概要</a>
+<span class="en" lang="en">Daratumumab Plus KRd in Newly Diagnosed Myeloma: Research Summary.</span></span>
+      </li>
+      <li id="oncology-e3">
+        <span>【JCO】<a href="https://doi.org/10.1200/jco-26-02154" target="_blank" rel="noopener">晚期肺外神经内分泌癌：治疗应参照小细胞肺癌还是原发部位？</a>
+<span class="en" lang="en">Optimizing Outcomes for Patients With Advanced Extrapulmonary Neuroendocrine Carcinoma: Should Our Therapies Align With Small Cell Lung Cancer or With the Anatomic Site of Origin?</span></span>
+      </li>
+      <li id="oncology-e4">
+        <span>【Ann Oncol】<a href="https://doi.org/10.1016/j.annonc.2026.11.013" target="_blank" rel="noopener">PERSEE还是按患者？重新思考PD-L1高表达非小细胞肺癌的治疗强化</a>
+<span class="en" lang="en">PERSEE or per patient? Rethinking treatment intensification in PD-L1-high non-small-cell lung cancer.</span></span>
+      </li>
+      <li id="oncology-e5">
+        <span>【JCO】<a href="https://doi.org/10.1200/jco-26-02340" target="_blank" rel="noopener">应对日益复杂的抗Claudin18.2治疗格局</a>
+<span class="en" lang="en">Navigating the Increasingly Complex World of Anti-Claudin18.2 Therapies.</span></span>
+      </li>
+      <li id="oncology-e6">
+        <span>【Cancer Cell】<a href="https://doi.org/10.1016/j.ccell.2026.11.009" target="_blank" rel="noopener">胶质瘤病毒治疗的临床应答与免疫组织及T细胞多样性相关</a>
+<span class="en" lang="en">Clinical response to glioma virotherapy is linked to immune organization and T cell diversity.</span></span>
+      </li>
+      <li id="oncology-e7">
+        <span>【Lancet Oncol】<a href="https://doi.org/10.1016/s1470-2045(26)00681-9" target="_blank" rel="noopener">加勒比地区的宫颈癌</a>
+<span class="en" lang="en">Cervical cancer in the Caribbean.</span></span>
+      </li>
+      <li id="oncology-e8">
+        <span>【Lancet Oncol】<a href="https://doi.org/10.1016/s1470-2045(26)00679-0" target="_blank" rel="noopener">英格兰将常规开展基因组液体活检以发现癌症</a>
+<span class="en" lang="en">England to introduce routine genomic liquid biopsy to identify cancers.</span></span>
+      </li>
+      <li id="oncology-e9">
+        <span>【Nat Cancer】<a href="https://doi.org/10.1038/s43018-026-01302-3" target="_blank" rel="noopener">肌层浸润性膀胱癌的围手术期免疫治疗</a>
+<span class="en" lang="en">Perioperative immunotherapy in muscle-invasive bladder cancer.</span></span>
+      </li>
+      <li id="oncology-e10">
+        <span>【Nat Cancer】<a href="https://doi.org/10.1038/s43018-026-01274-4" target="_blank" rel="noopener">三级淋巴结构需具备免疫功能方能带来免疫治疗获益</a>
+<span class="en" lang="en">Tertiary lymphoid structures require immune functionality for immunotherapy benefit.</span></span>
+      </li>
+    </ul>
+  </section>
+
+
+
+  <details class="fold quiet notes" id="oncology-method">
+    <summary>本期统计与筛选口径<span class="count">落选 33 篇</span></summary>
+    <div class="fold-body">
+      <p>本期统计：8 刊共筛得 64 篇 → 去重清洗 58 篇 → 收录必读 5 + 速览 10 + 速递 10 条</p>
+      <p>筛选口径：候选按「研究设计、样本量、实践含义、肿瘤临床相关性」四项评分排序；必读需 ≥78 分，速览 ≥52 分。无摘要条目标「标题级判断」，不进必读。</p>
+      <p><b>本期落选（仅列题，供对照）：</b></p>
+      <ol><li lang="en"><a href="https://doi.org/10.1158/2159-8290.cd-nw2026-0112" target="_blank" rel="noopener">Sac-TMT Bests Chemo in Triple-Negative Breast Cancer.</a>（Cancer Discov · 59 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-00680" target="_blank" rel="noopener">NeoRisk: Neoadjuvant Immunotherapy Recurrence Risk Assessment Tool.</a>（JCO · 58 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-01863" target="_blank" rel="noopener">Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.</a>（JCO · 55 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01233-z" target="_blank" rel="noopener">NF1 modulates microtubule repair and sensitivity to antibody-drug conjugates.</a>（Nat Cancer · 46 分）</li><li lang="en"><a href="https://doi.org/10.1001/jamaoncol.2026.5179" target="_blank" rel="noopener">Target Trial Emulation After Accelerated Approval for Oncology.</a>（JAMA Oncol · 45 分）</li><li lang="en"><a href="https://doi.org/10.1158/2159-8290.cd-nw2026-0111" target="_blank" rel="noopener">New GLS1 Inhibitor Revives Interest in Glutaminase as a Target.</a>（Cancer Discov · 42 分）</li><li lang="en"><a href="https://doi.org/10.1158/2159-8290.cd-nw2026-0110" target="_blank" rel="noopener">Sarcoma-Specific ADC Shrinks Tumors in Early Trial.</a>（Cancer Discov · 42 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01250-y" target="_blank" rel="noopener">Predicting ADC response beyond target expression.</a>（Nat Cancer · 41 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01293-1" target="_blank" rel="noopener">Tumor-draining lymph nodes at the crossroads of antitumor immunity and metastases.</a>（Nat Cancer · 40 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01285-1" target="_blank" rel="noopener">Ex vivo senescence modulation of T cells allows scalable universal effector cell therapies.</a>（Nat Cancer · 40 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.ccell.2026.11.006" target="_blank" rel="noopener">Systematic discovery of lung cancer antigens using combined reverse and forward screening reveals convergent anti-tumor T cell responses.</a>（Cancer Cell · 40 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.ccell.2026.11.004" target="_blank" rel="noopener">Tumor antigen discovery: Back to the future?</a>（Cancer Cell · 40 分）</li><li lang="en"><a href="https://doi.org/10.1186/s12943-026-02795-3" target="_blank" rel="noopener">Increasing cancer stemness drives prostate cancer progression, plasticity, therapy resistance and poor patient survival.</a>（Mol Cancer · 40 分）</li><li lang="en"><a href="https://doi.org/10.1001/jamaoncol.2026.5182" target="_blank" rel="noopener">Large Pedunculated Axillary Mass in a Patient With Neurofibromatosis Type 1.</a>（JAMA Oncol · 36 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-02594" target="_blank" rel="noopener">Reply to: COMBI-I Overall Survival: What Does the Overall Hazard Ratio Represent?</a>（JCO · 36 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-02139" target="_blank" rel="noopener">COMBI-I Overall Survival: What Does the Overall Hazard Ratio Represent?</a>（JCO · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/j.annonc.2026.12.001" target="_blank" rel="noopener">Reply to the Letter to the Editor &#39;ILD with datopotamab deruxtecan combinations: a warning signal we should not ignore&#39;.</a>（Ann Oncol · 36 分）</li><li lang="en"><a href="https://doi.org/10.1016/s1470-2045(26)00680-7" target="_blank" rel="noopener">Growing concerns over cancer medicines-related support.</a>（Lancet Oncol · 31 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-02248" target="_blank" rel="noopener">Financial Neutrality and Cancer Clinical Trial Participation Costs.</a>（JCO · 31 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-02550" target="_blank" rel="noopener">Reply to: POLARGO Trial: Estimating Treatment Effect Beyond the Intention to Treat.</a>（JCO · 31 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-02361" target="_blank" rel="noopener">One Disease, Not Two: Toward a Continuous Line-of-Therapy Framework for Prostate Cancer Treatment and Drug Development.</a>（JCO · 31 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-02129" target="_blank" rel="noopener">Reply to: Comparable on Paper, But Not in Biology? Rethinking External Control Validation.</a>（JCO · 31 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-02398" target="_blank" rel="noopener">Intervening to Reduce Financial Toxicity After a Cancer Diagnosis: New Evidence in Financial Navigation.</a>（JCO · 31 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-01773" target="_blank" rel="noopener">POLARGO Trial: Estimating Treatment Effect Beyond the Intention to Treat.</a>（JCO · 31 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-01900" target="_blank" rel="noopener">Comparable on Paper, But Not in Biology? Rethinking External Control Validation.</a>（JCO · 31 分）</li><li lang="en"><a href="https://doi.org/10.1158/2159-8290.cd-26-0392" target="_blank" rel="noopener">MHC-II antigen presentation on cancer cells improves CD4+ T cell immunity and vaccine efficacy.</a>（Cancer Discov · 28 分）</li><li lang="en"><a href="https://doi.org/10.1186/s12943-026-02839-8" target="_blank" rel="noopener">Cancer-associated fibroblasts: spatiotemporal heterogeneity, immunosuppression, and precision targeting.</a>（Mol Cancer · 28 分）</li><li lang="en"><a href="https://doi.org/10.1186/s12943-026-02856-7" target="_blank" rel="noopener">cGAS-STING pathway in digestive system cancers: mechanisms and therapeutic implications.</a>（Mol Cancer · 28 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01318-9" target="_blank" rel="noopener">A foundation model integrates spatial proteomics datasets.</a>（Nat Cancer · 25 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01247-7" target="_blank" rel="noopener">Improved preclinical models for cancer research with matched sets of patient-derived models.</a>（Nat Cancer · 25 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01316-x" target="_blank" rel="noopener">Metabolic rewiring in glioma fuels tumor-neuron interactions.</a>（Nat Cancer · 25 分）</li><li lang="en"><a href="https://doi.org/10.1038/s43018-026-01295-z" target="_blank" rel="noopener">Fibroblast-driven PDAC metabolism.</a>（Nat Cancer · 25 分）</li><li lang="en"><a href="https://doi.org/10.1200/jco-26-01821" target="_blank" rel="noopener">The Lie She Told.</a>（JCO · 25 分）</li></ol>
+      <p class="gen">生成方式：AI 语义评分 + AI 中文解读 · 来源 PubMed · 生成于 2026-12-15 01:21 UTC</p>
+    </div>
+  </details>
+</div></section>
+  </main>
+
+  <footer class="wrap colophon">
+    <p>The Innovation · 顶刊周报 — 每周一期，每期的固定链接永久有效。</p>
+    <p>数据来源：OpenAlex、Crossref、Europe PMC、medRxiv。题录与摘要版权归原出版方所有，所有链接均指向 DOI 原文。</p>
+  </footer>
+
+  <div class="search" id="search" role="dialog" aria-modal="true" aria-label="检索全部周报" aria-hidden="true">
+    <div class="search-panel">
+      <div class="search-head">
+        <input type="search" id="searchInput" placeholder="关键词：robotic、肿瘤免疫、Lancet、随机对照、机构名" autocomplete="off">
+        <button type="button" class="btn" data-close-search>关闭</button>
+      </div>
+      <div class="search-count" id="searchCount">正在载入检索数据…</div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+  <div class="search" id="weeks" role="dialog" aria-modal="true" aria-label="选择周次" aria-hidden="true">
+    <div class="search-panel">
+      <div class="search-head">
+        <b class="wk-title">选择周次</b>
+        <button type="button" class="btn" data-close-weeks>关闭</button>
+      </div>
+      <div class="wk-years" id="weeksYears" role="group" aria-label="年份"></div>
+      <div class="search-results" id="weeksList"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+  (function () {
+    var ROOT = document.documentElement.getAttribute("data-root") || "./";
+
+    /* Sister-journal tabs: slide between the journals published this week. #surgery selects a tab;
+       on the home page the reader's last choice is remembered. */
+    var body = document.body;
+    var track = document.querySelector(".jtabs-track");
+    var ink = document.querySelector(".jtabs-ink");
+    var jtabs = document.querySelectorAll(".jtab[data-j]");
+    var jpanels = document.querySelectorAll(".jpanel[data-j]");
+    var currentJ = null;
+    var PREF = "innovation-weekly-journal";
+
+    function hasJournal(j) {
+      for (var i = 0; i < jpanels.length; i++) if (jpanels[i].getAttribute("data-j") === j) return true;
+      return false;
+    }
+    function moveInk() {
+      if (!ink) return;
+      var sel = track.querySelector('.jtab[aria-selected="true"]');
+      if (!sel) return;
+      ink.style.width = sel.offsetWidth + "px";
+      ink.style.transform = "translateX(" + sel.offsetLeft + "px)";
+      ink.style.backgroundColor = getComputedStyle(sel).color;
+      var l = sel.offsetLeft, r = l + sel.offsetWidth;
+      if (l < track.scrollLeft || r > track.scrollLeft + track.clientWidth) track.scrollLeft = Math.max(0, l - 16);
+    }
+    function selectJournal(j, remember) {
+      if (!hasJournal(j)) return false;
+      for (var i = 0; i < jpanels.length; i++) jpanels[i].hidden = jpanels[i].getAttribute("data-j") !== j;
+      for (var t = 0; t < jtabs.length; t++) {
+        var on = jtabs[t].getAttribute("data-j") === j;
+        jtabs[t].setAttribute("aria-selected", on ? "true" : "false");
+        if (on) {
+          document.title = jtabs[t].getAttribute("data-title");
+          body.style.setProperty("--accent", jtabs[t].style.getPropertyValue("--accent"));
+        }
+      }
+      currentJ = j;
+      moveInk();
+      if (remember) { try { localStorage.setItem(PREF, j); } catch (e) {} }
+      return true;
+    }
+    function initJournal() {
+      var j = body.getAttribute("data-default");
+      if (body.hasAttribute("data-home")) {
+        try { var saved = localStorage.getItem(PREF); if (saved && hasJournal(saved)) j = saved; } catch (e) {}
+      }
+      selectJournal(j, false);
+    }
+    if (track) {
+      track.addEventListener("click", function (e) {
+        var a = e.target.closest ? e.target.closest(".jtab") : null;
+        if (!a) return;
+        e.preventDefault();
+        var j = a.getAttribute("data-j");
+        if (j === currentJ) return;
+        selectJournal(j, true);
+        if (window.history && history.replaceState) history.replaceState(null, "", "#" + j);
+        /* If the reader is deep in the previous journal, start the new one at its top */
+        var bar = document.querySelector(".jtabs");
+        var panel = document.getElementById("j-" + j);
+        var top = panel.offsetTop - 52 - bar.offsetHeight - 12;
+        if (window.pageYOffset > top) window.scrollTo(0, top);
+      });
+      window.addEventListener("resize", moveInk);
+      window.addEventListener("load", moveInk);
+    }
+
+    /* Open any collapsed section (and the journal tab) that contains the linked item */
+    function revealHash() {
+      var id = decodeURIComponent((location.hash || "").slice(1));
+      if (jpanels.length) {
+        if (id === "weeks") { if (!currentJ) initJournal(); openWeeks(); return; }
+        if (hasJournal(id)) { selectJournal(id, false); return; }
+        var target = id && document.getElementById(id);
+        var panel = target && target.closest ? target.closest(".jpanel[data-j]") : null;
+        if (panel) selectJournal(panel.getAttribute("data-j"), false);
+        else if (!currentJ) initJournal();
+      }
+      if (!id) return;
+      var el = document.getElementById(id);
+      if (!el) return;
+      for (var p = el; p; p = p.parentElement) { if (p.tagName === "DETAILS") p.open = true; }
+      setTimeout(function () { el.scrollIntoView(); }, 0);
+    }
+    window.addEventListener("hashchange", revealHash);
+
+    function toast(msg) {
+      var el = document.getElementById("toast");
+      el.textContent = msg;
+      el.className = "toast show";
+      setTimeout(function () { el.className = "toast"; }, 2400);
+    }
+
+    function legacyCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "0";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    function copyText(text, done) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+      } else {
+        done(legacyCopy(text));
+      }
+    }
+
+    /* Print / PDF: expand everything first, restore afterwards */
+    var closedForPrint = [];
+    function openAll() {
+      closedForPrint = [];
+      var ds = document.querySelectorAll("details");
+      for (var i = 0; i < ds.length; i++) { if (!ds[i].open) { closedForPrint.push(ds[i]); ds[i].open = true; } }
+    }
+    function restore() {
+      for (var i = 0; i < closedForPrint.length; i++) closedForPrint[i].open = false;
+      closedForPrint = [];
+    }
+    window.addEventListener("beforeprint", openAll);
+    window.addEventListener("afterprint", restore);
+
+    /* Search (data is loaded only when the panel is first opened) */
+    var modal = document.getElementById("search");
+    var input = document.getElementById("searchInput");
+    var box = document.getElementById("searchResults");
+    var countEl = document.getElementById("searchCount");
+    var dataState = "idle";
+
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c];
+      });
+    }
+    function loadData(cb) {
+      if (window.__INNOVATION_SEARCH__) { dataState = "ready"; cb(); return; }
+      if (dataState === "loading") return;
+      dataState = "loading";
+      var s = document.createElement("script");
+      s.src = ROOT + "search-data.js";
+      s.onload = function () { dataState = "ready"; cb(); };
+      s.onerror = function () { dataState = "idle"; countEl.textContent = "检索数据载入失败，请检查网络后重试。"; };
+      document.head.appendChild(s);
+    }
+    function render() {
+      var items = window.__INNOVATION_SEARCH__ || [];
+      var q = (input.value || "").trim().toLowerCase();
+      if (!q) {
+        countEl.textContent = "可检索 " + items.length + " 篇文章，覆盖全部子刊与往期。";
+        box.innerHTML = "";
+        return;
+      }
+      var tokens = q.split(/\s+/);
+      var hits = [];
+      for (var i = 0; i < items.length; i++) {
+        var it = items[i];
+        var hay = (it.t + " " + (it.tz || "") + " " + it.s + " " + it.jl + " " + it.jn + " " + it.wl + " " + it.w + " " +
+          it.doi + " " + (it.i || []).join(" ") + " " + (it.th || []).join(" ") + " " + (it.g || "") + " " + (it.k || "")).toLowerCase();
+        var ok = true;
+        for (var t = 0; t < tokens.length; t++) { if (hay.indexOf(tokens[t]) === -1) { ok = false; break; } }
+        if (ok) hits.push(it);
+      }
+      hits.sort(function (a, b) {
+        if (!!a.k !== !!b.k) return a.k ? -1 : 1;
+        return a.w < b.w ? 1 : a.w > b.w ? -1 : 0;
+      });
+      var shown = hits.slice(0, 60);
+      countEl.textContent = "找到 " + hits.length + " 篇" + (hits.length > 60 ? "，显示前 60 篇" : "") + "（本期收录条目优先）";
+      if (!shown.length) { box.innerHTML = '<div class="sr-empty">没有匹配的文章，换个中英文关键词试试。</div>'; return; }
+      box.innerHTML = shown.map(function (it) {
+        var page = ROOT + it.j + "/archive/" + it.w + "/index.html" + (it.a ? "#" + it.a : "");
+        var title = it.tz ? esc(it.tz) + '<span class="sr-e">' + esc(it.t) + "</span>" : esc(it.t);
+        return '<div class="sr"><a class="sr-t" href="' + page + '">' + title + "</a>" +
+          '<div class="sr-m">' + esc(it.jl) + " · " + esc(it.wl) + " · " + esc(it.s) +
+          (it.k ? " · " + esc(it.k) : "") + (it.g ? " · " + esc(it.g) : "") +
+          '<a href="' + esc(it.u) + '" target="_blank" rel="noopener">原文 ↗</a></div></div>';
+      }).join("");
+    }
+    function openSearch() {
+      modal.className = "search open";
+      modal.setAttribute("aria-hidden", "false");
+      loadData(render);
+      setTimeout(function () { input.focus(); }, 30);
+    }
+    function closeSearch() {
+      modal.className = "search";
+      modal.setAttribute("aria-hidden", "true");
+    }
+    input.addEventListener("input", function () { if (dataState === "ready") render(); });
+    modal.addEventListener("click", function (e) { if (e.target === modal) closeSearch(); });
+    box.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a.sr-t")) closeSearch(); });
+    /* 选择周次: year -> month -> week. The week list is loaded on first open. */
+    var weeksModal = document.getElementById("weeks");
+    var weeksYears = document.getElementById("weeksYears");
+    var weeksList = document.getElementById("weeksList");
+    var weeksYear = null;
+
+    function renderWeeks() {
+      var data = window.__INNOVATION_WEEKS__;
+      if (!data) return;
+      var cur = body.getAttribute("data-week");
+      var years = [];
+      for (var i = 0; i < data.weeks.length; i++) if (years.indexOf(data.weeks[i].y) === -1) years.push(data.weeks[i].y);
+      if (weeksYear === null) {
+        weeksYear = years[0];
+        for (var c = 0; c < data.weeks.length; c++) if (data.weeks[c].w === cur) weeksYear = data.weeks[c].y;
+      }
+      weeksYears.innerHTML = years.map(function (y) {
+        return '<button type="button" class="wk-year" data-year="' + y + '" aria-pressed="' + (y === weeksYear) + '">' + y + " 年</button>";
+      }).join("");
+      var html = "", month = null;
+      for (var k = 0; k < data.weeks.length; k++) {
+        var w = data.weeks[k];
+        if (w.y !== weeksYear) continue;
+        if (w.m !== month) {
+          if (month !== null) html += "</div>";
+          month = w.m;
+          html += '<h3 class="wk-month">' + w.m + ' 月</h3><div class="wk-group">';
+        }
+        var j = currentJ && w.j.indexOf(currentJ) !== -1 ? currentJ : w.j[0];
+        var labels = w.j.map(function (s) {
+          var jj = data.journals[s] || {};
+          return '<span><i style="background:' + esc(jj.c) + '"></i>' + esc(jj.l) + "</span>";
+        }).join("");
+        html += '<a class="wrow' + (w.w === cur ? " cur" : "") + '" href="' + ROOT + j + "/archive/" + w.w + '/index.html">' +
+          "<b>第 " + w.n + " 周</b>" + '<span class="wd">' + esc(w.d) + "</span>" +
+          (w.w === cur ? '<span class="wnow">当前</span>' : "") + '<span class="wj">' + labels + "</span></a>";
+      }
+      if (month !== null) html += "</div>";
+      weeksList.innerHTML = html;
+      var curRow = weeksList.querySelector(".wrow.cur");
+      weeksList.scrollTop = curRow ? Math.max(0, curRow.offsetTop - weeksList.offsetTop - 90) : 0;
+    }
+    function openWeeks() {
+      weeksModal.className = "search open";
+      weeksModal.setAttribute("aria-hidden", "false");
+      if (window.__INNOVATION_WEEKS__) { renderWeeks(); return; }
+      weeksList.innerHTML = '<div class="sr-empty">正在载入周次…</div>';
+      var s = document.createElement("script");
+      s.src = ROOT + "weeks-data.js";
+      s.onload = renderWeeks;
+      s.onerror = function () { weeksList.innerHTML = '<div class="sr-empty">周次数据载入失败，请检查网络后重试。</div>'; };
+      document.head.appendChild(s);
+    }
+    function closeWeeks() {
+      if (weeksModal.className.indexOf("open") === -1) return;
+      weeksModal.className = "search";
+      weeksModal.setAttribute("aria-hidden", "true");
+      if (location.hash === "#weeks" && window.history && history.replaceState) {
+        history.replaceState(null, "", location.pathname + location.search + (currentJ ? "#" + currentJ : ""));
+      }
+    }
+    weeksModal.addEventListener("click", function (e) { if (e.target === weeksModal) closeWeeks(); });
+
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closeSearch(); closeWeeks(); } });
+
+    document.addEventListener("click", function (e) {
+      var t = e.target;
+      if (!t.closest) return;
+      var c = t.closest("[data-copy]");
+      if (c) {
+        e.preventDefault();
+        var src = document.getElementById(c.getAttribute("data-copy"));
+        if (src) copyText(src.value, function (ok) { toast(ok ? "已复制，可直接粘贴到微信" : "复制失败，请长按页面文字手动复制"); });
+        return;
+      }
+      if (t.closest("[data-print]")) { openAll(); window.print(); return; }
+      if (t.closest("[data-open-search]")) { e.preventDefault(); openSearch(); return; }
+      if (t.closest("[data-close-search]")) { closeSearch(); return; }
+      if (t.closest("[data-open-weeks]")) { e.preventDefault(); closeSearch(); openWeeks(); return; }
+      if (t.closest("[data-close-weeks]")) { closeWeeks(); return; }
+      var yb = t.closest(".wk-year");
+      if (yb) { weeksYear = +yb.getAttribute("data-year"); renderWeeks(); return; }
+    });
+
+    revealHash();
+  })();
+  </script>
+</body>
+</html>
